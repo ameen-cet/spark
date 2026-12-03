@@ -5,8 +5,9 @@ from typing import Optional, Tuple
 
 import torch
 import torch.nn as nn
+from safetensors.torch import load_file
 
-from .model_hubast_500_new import Hubert
+from .jasper_backbone import Jasper
 import logging
 
 logger = logging.getLogger(__name__)
@@ -18,14 +19,10 @@ class JasperEncoder(nn.Module):
     def __init__(self, checkpoint_path: Optional[str] = None, num_layers: int = 12, **kwargs):
         super().__init__()
 
-        self.model = Hubert()
+        self.model = Jasper()
 
         ckpt_path = checkpoint_path or os.environ.get("SPARK_JASPER", _CHECKPOINT_PATH)
-        if ckpt_path.endswith(".safetensors"):
-            from safetensors.torch import load_file
-            backbone = load_file(ckpt_path)
-        else:
-            backbone = torch.load(ckpt_path, map_location="cpu")["hubert"]
+        backbone = load_file(ckpt_path)
         load_info = self.model.load_state_dict(backbone, strict=False)
 
         logger.debug(f"JASPER missing keys: {load_info.missing_keys}")

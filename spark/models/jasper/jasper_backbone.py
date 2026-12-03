@@ -9,7 +9,7 @@ import torch.nn.functional as F
 from .utils import *
 
 
-class Hubert(nn.Module):
+class Jasper(nn.Module):
     def __init__(self, num_label_embeddings: int = 500, mask: bool = True):
         super().__init__()
         self._mask = mask
@@ -130,8 +130,8 @@ class Hubert(nn.Module):
         x, mask = self.encode(x)
         logits_ast = self.logits_ast(x)
         x = self.proj(x)
-        logits_hubert = self.logits(x)
-        return logits_hubert, logits_ast, mask
+        logits_jasper = self.logits(x)
+        return logits_jasper, logits_ast, mask
 
 
 class FeatureExtractor(nn.Module):
