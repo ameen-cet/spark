@@ -1,8 +1,4 @@
-"""Print paper-ready numbers from eval_fixed/results_v2/<TAG>/ (or $RESULTS_DIR).
-
-    python summarize.py --tag spark_joint
-    python summarize.py --tag spark_joint --tag stage1 --tag stage2   # side by side (ASR)
-"""
+"""Print the results of evaluation runs."""
 
 import argparse
 import glob

@@ -1,3 +1,5 @@
+"""Audio loading."""
+
 import torch
 import torch.nn as nn
 import torchaudio
@@ -23,11 +25,6 @@ def load_audio(
         waveform = torchaudio.functional.resample(waveform, sr, target_sr)
 
     if waveform.size(1) > max_samples:
-        # Deterministic front crop. In this pipeline load_audio is only reached
-        # from TinyALM._load_one_audio (inference/generate); training goes
-        # through utils_new.load_audio_new, which keeps its random crop as
-        # augmentation. A random crop at eval made MMAU predictions
-        # nondeterministic and could drop the very segment a question asks about.
         waveform = waveform[:, :max_samples]
     else:
         temp = torch.zeros(1, max_samples)

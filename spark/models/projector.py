@@ -1,3 +1,5 @@
+"""Audio projector."""
+
 import torch
 import torch.nn as nn
 
@@ -13,14 +15,6 @@ def init_bn(bn):
     bn.weight.data.fill_(1.)
 
 class Projector(nn.Module):
-    """speech_only variant: adds a final LayerNorm (output_norm) so projected
-    audio tokens start out at roughly the same L2-norm scale as the decoder's
-    text token embeddings, instead of the unconstrained scale linear2 alone
-    would produce (measured at ~15.6 vs. text embeddings' ~2.7-3.2 -- a ~5-6x
-    mismatch). output_norm's weight is initialized to target_norm/sqrt(d_out)
-    so the average output norm starts near target_norm rather than the
-    sqrt(d_out) a default-initialized LayerNorm would produce.
-    """
 
     def __init__(self, d_in: int = 1024, d_out: int = 128, target_norm: float = 3.0):
         super().__init__()

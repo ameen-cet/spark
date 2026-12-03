@@ -1,15 +1,4 @@
-"""ASR WER with both fixes: true audio lengths (no padding treated as audio) and
-long-form decoding (clips > 16 s are split at silences into <= 16 s chunks
-instead of being truncated).
-
-Sets (select with --sets):
-    librispeech  LibriSpeech test-clean           2,620 utts
-    mls          MLS English FULL official test   3,769 utts (old eval: 2,341, <=16 s only)
-    ljspeech     LJSpeech held-out split            524 utts (no official test split)
-
-Output json per run: per_group WER (and sub/del/ins), overall and split into
-<=16 s / >16 s utterances, plus every hypothesis.
-"""
+"""Word error rate of a SPARK checkpoint on LibriSpeech, MLS and LJSpeech."""
 
 import argparse
 import json
@@ -23,15 +12,13 @@ from tqdm import tqdm
 from common import (REPO, SR, build_model, generate, load_full, logger, setup_logging,
                     split_at_silence)
 
-# Manifests (audio path, prompt, reference). Paths are $LIBRISPEECH_ROOT/..., $MLS_ROOT/...,
-# $LJSPEECH_ROOT/...; the per-utterance prompt is the one used for the paper numbers.
 SETS = {
     "librispeech": (f"{REPO}/data/asr_librispeech_test_clean.json", "librispeech-asr"),
     "mls":         (f"{REPO}/data/asr_mls_english_test.json", "mls-asr"),
     "ljspeech":    (f"{REPO}/data/asr_ljspeech_heldout.json", "ljspeech-asr"),
 }
 
-from wer import error_rate, normalize_words as words  # noqa: E402
+from wer import error_rate, normalize_words as words
 
 
 def edit_counts(ref, hyp):

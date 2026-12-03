@@ -1,3 +1,5 @@
+"""JASPER building blocks."""
+
 import torch
 import copy
 import random
@@ -5,9 +7,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from torch.nn import LayerNorm
-# from transformers import AutoTokenizer
 from typing import List, Optional, Tuple
-# from transformers import WavLMModel, RobertaModel
 import numpy as np
 import random
 
@@ -21,21 +21,19 @@ def compute_mask_indices(
     mask = torch.zeros((batch_size, sequence_length), dtype=torch.bool, device=device)
 
     for batch_idx in range(batch_size):
-        # target_masked_frames = int(sequence_length * mask_prob)  # Compute total frames to be masked
-        masked_frames = 0  # Track masked frame count
+        masked_frames = 0
         current_frame = 0
         while current_frame < sequence_length:
-            if random.random() < mask_prob:  # Decide whether to mask this position
+            if random.random() < mask_prob:
                 mask_length = 8 if random.random() < 0.8 else 16 
                 if current_frame + mask_length > sequence_length:
-                    break  # Stop if we can't fit an 8 or 16-length mask
+                    break
                 mask[batch_idx, current_frame:current_frame + mask_length] = True
-                masked_frames += mask_length  # Update masked frame count
+                masked_frames += mask_length
 
-                # Move forward exactly by `mask_length`
                 current_frame += mask_length  
             else:
-                current_frame += 8  # Skip forward in steps of 8
+                current_frame += 8
 
     return mask
     
@@ -56,21 +54,19 @@ def get_masked_frames_and_values(mask: torch.Tensor):
         masked_indices = []
         values = []
         
-        for frame_idx in range(0, mask.shape[1], 8):  # Check every 8th frame
-            if mask[batch_idx, frame_idx]:  # If the frame is masked
-                masked_indices.append(frame_idx)  # Store masked frame index
+        for frame_idx in range(0, mask.shape[1], 8):
+            if mask[batch_idx, frame_idx]:
+                masked_indices.append(frame_idx)
                 
-                start_value = frame_idx // 8  # Compute correct mapping
+                start_value = frame_idx // 8
                 value_set = [start_value + 50 * i for i in range(8)]
-                values.extend(value_set)  # Flatten into a single list
+                values.extend(value_set)
 
         batch_masked_indices.append(masked_indices)
         batch_values.append(values)
 
-    # Find max length to pad shorter batches
     max_indices_len = max(len(indices) for indices in batch_masked_indices)
     max_values_len = max(len(values) for values in batch_values)
-    # Create padded tensors
     masked_indices_tensor = torch.full((batch_size, max_indices_len), -1, dtype=torch.int64)
     values_tensor = torch.full((batch_size, max_values_len), -1, dtype=torch.int64)
 

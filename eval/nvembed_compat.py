@@ -1,26 +1,4 @@
-"""Make NV-Embed-v2 (used by the official MMAU-Pro evaluator) run on transformers 4.55.
-
-NV-Embed-v2's remote code targets transformers==4.42.4 (per its model card). On
-4.55 its BidirectionalMistralModel.forward fails at
-`past_key_values.get_usable_length` and, even if that call is patched, is still
-WRONG: 4.55's MistralDecoderLayer returns a tensor (not a tuple) and expects the
-rotary `position_embeddings` from the caller, so the original loop would take
-`layer_outputs[0]` (the first batch item) and never apply RoPE.
-
-apply() replaces that forward with an equivalent for the new API:
-  * bidirectional (non-causal) attention with the padding mask only, as the
-    original `_prepare_4d_attention_mask` path;
-  * RoPE from the model's own rotary_emb, positions 0..T-1;
-  * no KV cache (embedding model, single forward);
-  * final RMSNorm, BaseModelOutputWithPast(last_hidden_state=...).
-
-Verified against the scores published on the NV-Embed-v2 model card
-(verify() below): [[87.43, 0.46], [0.97, 86.04]] -- reproduced to within 7.6e-6
-(float32, CPU, transformers 4.55).
-
-Usage: import nvembed_compat; nvembed_compat.apply()  -- before the evaluator
-loads the model (run_mmau_pro_official.py does this).
-"""
+"""Lets NV-Embed-v2 run under transformers 4.55 without changing its outputs."""
 
 import torch
 
@@ -40,7 +18,7 @@ def _compat_forward(self, input_ids=None, attention_mask=None, position_ids=None
         position_ids = torch.arange(seq, device=inputs_embeds.device).unsqueeze(0).expand(bsz, -1)
     mask4d = None
     if attention_mask is not None:
-        mask4d = _prepare_4d_attention_mask(attention_mask, inputs_embeds.dtype)   # padding only, not causal
+        mask4d = _prepare_4d_attention_mask(attention_mask, inputs_embeds.dtype)
     position_embeddings = self.rotary_emb(inputs_embeds, position_ids)
 
     hidden = inputs_embeds
@@ -53,16 +31,6 @@ def _compat_forward(self, input_ids=None, attention_mask=None, position_ids=None
 
 
 def apply():
-    """Patch NV-Embed-v2 right after it is loaded.
-
-    The class is NOT pre-imported: loading the remote module ourselves creates a
-    second copy of its config classes, their AutoModel registration no longer
-    matches, and transformers falls back to scanning every model type (which
-    fails on an unrelated old-timm import). Instead AutoModel.from_pretrained is
-    wrapped, and the loaded embedding model's class gets the compatible forward;
-    methods are looked up on the class at call time, so this covers the instance
-    the evaluator already holds.
-    """
     from transformers import AutoModel
     if getattr(AutoModel, "_nvembed_compat", False):
         return
@@ -82,8 +50,7 @@ def apply():
     AutoModel._nvembed_compat = True
 
 
-def verify(device="cpu", dtype=torch.float32):   # the official evaluator loads NV-Embed in float32
-    """Reproduce the model-card example scores."""
+def verify(device="cpu", dtype=torch.float32):
     import torch.nn.functional as F
     from transformers import AutoModel
     apply()

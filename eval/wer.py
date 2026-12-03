@@ -1,5 +1,5 @@
-"""WER normalisation and edit counts used for every WER in the paper
-(lower-case, punctuation except apostrophes removed, Levenshtein alignment)."""
+"""Text normalisation and word error rate."""
+
 import re
 import string
 from typing import List, Sequence, Tuple
@@ -13,12 +13,8 @@ def normalize_words(text: str) -> List[str]:
     return text.split() if text else []
 
 
-
-# ── edit distance ───────────────────────────────────────────────────────
 def edit_distance_counts(ref: Sequence[str], hyp: Sequence[str]) -> Tuple[int, int, int]:
-    """Standard Levenshtein alignment; returns (substitutions, insertions, deletions)."""
     n, m = len(ref), len(hyp)
-    # dp[i][j] = min edit cost to turn hyp[:j] into ref[:i]
     dp = [[0] * (m + 1) for _ in range(n + 1)]
     for i in range(n + 1):
         dp[i][0] = i
@@ -30,12 +26,11 @@ def edit_distance_counts(ref: Sequence[str], hyp: Sequence[str]) -> Tuple[int, i
                 dp[i][j] = dp[i - 1][j - 1]
             else:
                 dp[i][j] = 1 + min(
-                    dp[i - 1][j - 1],  # substitution
-                    dp[i][j - 1],      # insertion (extra hyp token)
-                    dp[i - 1][j],      # deletion (missing ref token)
+                    dp[i - 1][j - 1],
+                    dp[i][j - 1],
+                    dp[i - 1][j],
                 )
 
-    # backtrack to split the single edit count into S/I/D
     i, j = n, m
     subs = ins = dels = 0
     while i > 0 or j > 0:

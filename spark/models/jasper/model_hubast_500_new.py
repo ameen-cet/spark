@@ -1,3 +1,5 @@
+"""JASPER backbone."""
+
 import copy
 from typing import List, Optional, Tuple
 import random
@@ -5,7 +7,6 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from .utils import *
-# from utils import *
 
 
 class Hubert(nn.Module):
@@ -91,12 +92,6 @@ class Hubert(nn.Module):
 
     @staticmethod
     def get_feat_extract_output_lengths(input_lengths: torch.Tensor) -> torch.Tensor:
-        """Map raw waveform sample counts to the FeatureExtractor's output frame count.
-
-        Mirrors FeatureExtractor's conv stack exactly (kernel, stride pairs below) so the
-        returned lengths tell us how many of the output frames correspond to real audio
-        versus zero-padding, instead of assuming every frame is valid.
-        """
         conv_kernel_strides = [(10, 5), (3, 2), (3, 2), (3, 2), (3, 2), (2, 2), (2, 2)]
         lengths = input_lengths.clone().to(torch.long)
         for kernel_size, stride in conv_kernel_strides:
@@ -108,12 +103,6 @@ class Hubert(nn.Module):
         wavs: torch.Tensor,
         input_lengths: Optional[torch.Tensor] = None,
     ) -> Tuple[torch.Tensor, Optional[torch.Tensor]]:
-        """Run the frozen feature stack and return per-layer hidden states plus a
-        frame-level validity mask (True = real audio, False = padding-derived frame).
-
-        When input_lengths is None the returned mask is None and every frame is treated
-        as valid, matching the previous behaviour.
-        """
         self.eval()
         with torch.no_grad():
             x = self.feature_extractor(wavs)

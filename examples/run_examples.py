@@ -1,10 +1,5 @@
-"""Run the examples in examples.json through the released checkpoints, write every
-answer to outputs.json, and write examples/README.md from the answers listed in
-selected.json (the answers are copied from the model output, unedited).
+"""Run the examples through the released checkpoints and write the examples page."""
 
-  python examples/run_examples.py --device cpu
-  python examples/run_examples.py --examples other.json --audio_dir other_audio --out other_outputs.json --no_page
-"""
 import argparse
 import json
 import os
@@ -14,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "eval"))
 
-MODELS = [  # (name, file, which examples): the stage-1 model only transcribes
+MODELS = [
     ("SPARK-360M stage 2 (S1-deep)", "spark-360m-s1deep-stage2.safetensors", "all"),
     ("SPARK-360M single-stage", "spark-360m-single-stage.safetensors", "all"),
     ("SPARK-360M stage 1 (ASR only)", "spark-360m-s1deep-stage1.safetensors", "asr"),

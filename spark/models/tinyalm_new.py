@@ -1,3 +1,5 @@
+"""SPARK: frozen JASPER encoder, projector and SmolLM2 decoder."""
+
 import inspect
 from typing import List, Optional, Sequence, Tuple, Union
 
@@ -18,33 +20,6 @@ Sample = Tuple[AudioInput, str]
 
 
 class TinyALM(nn.Module):
-    """Tiny audio-language model.
-
-    The decoder is used as a causal LM over a sequence of embeddings:
-
-        [projected audio tokens] [SEP] [prompt text tokens] [target text tokens]
-
-    During training, the loss is applied only to target text tokens. During
-    inference, the prefix [audio + SEP + prompt] is returned and used for
-    autoregressive generation.
-
-    Fixes vs. tinyalm.py:
-      - Explicit position_ids are computed from the full attention mask (skipping
-        padded positions) instead of relying on the decoder's default
-        torch.arange(seq_len) behaviour. Because the prompt/instruction is
-        right-padded to the batch's longest instruction *before* being
-        concatenated with the target answer, padded positions previously sat in
-        the middle of the sequence (between prompt and target) rather than at the
-        very end. Since the underlying Llama-style model does not skip padding
-        when assigning RoPE position ids, every target token's position used to
-        drift by a batch-composition-dependent amount. Deriving position_ids from
-        cumsum(attention_mask) makes padded slots get skipped in the numbering, so
-        real tokens always get contiguous, content-determined positions.
-      - audio_lengths is actually threaded into a length-aware encoder (see
-        encoder_new.py / jasper_new.py) instead of being silently dropped.
-      - sep_token_id is configurable (default resolved by the decoder) instead of
-        colliding with the EOS/stop token.
-    """
 
     def __init__(
         self,
@@ -76,9 +51,6 @@ class TinyALM(nn.Module):
         self.downsampler = Downsampler(downsample_factor)
         self.audio_downsampler = AudioDownSampler(downsample_factor)
 
-    # ---------------------------------------------------------------------
-    # Helpers
-    # ---------------------------------------------------------------------
     def _model_device(self) -> torch.device:
         return next(self.parameters()).device
 
@@ -96,12 +68,6 @@ class TinyALM(nn.Module):
 
     @staticmethod
     def _position_ids_from_mask(mask: torch.Tensor) -> torch.Tensor:
-        """Position ids that skip masked-out (padded) positions.
-
-        Real tokens get contiguous positions in content order regardless of where
-        padding sits in the sequence; padded slots get a harmless clamped value
-        since they're excluded from attention anyway.
-        """
         position_ids = mask.to(torch.long).cumsum(dim=-1) - 1
         return position_ids.clamp(min=0)
 
@@ -110,12 +76,6 @@ class TinyALM(nn.Module):
         audio: torch.Tensor,
         audio_lengths: Optional[torch.Tensor] = None,
     ) -> Tuple[torch.Tensor, torch.Tensor]:
-        """Encode audio while staying backward-compatible with alternate encoders.
-
-        The default ALMEncoder (encoder_new.py) accepts audio_lengths directly and
-        uses them to build a real validity mask. This inspect-based dispatch is
-        kept so a differently-shaped custom encoder still works without lengths.
-        """
         if audio_lengths is not None:
             try:
                 sig = inspect.signature(self.encoder.forward)
@@ -129,11 +89,6 @@ class TinyALM(nn.Module):
         return self.encoder(audio)
 
     def _load_one_audio(self, audio_path_or_paths: AudioInput) -> torch.Tensor:
-        """Load one audio item and clip it to max_duration.
-
-        audio_path_or_paths can be either a single path or a list/tuple of paths
-        that will be concatenated.
-        """
         if isinstance(audio_path_or_paths, (list, tuple)):
             wav = load_and_concatenate_audios(audio_path_or_paths, self.sample_rate)
         else:
@@ -189,9 +144,6 @@ class TinyALM(nn.Module):
         filtered_logits.scatter_(dim=-1, index=sorted_indices, src=filtered_sorted_logits)
         return filtered_logits
 
-    # ---------------------------------------------------------------------
-    # Forward
-    # ---------------------------------------------------------------------
     def forward(
         self,
         input_ids: Optional[torch.Tensor] = None,
@@ -300,9 +252,6 @@ class TinyALM(nn.Module):
             labels=labels,
         )
 
-    # ---------------------------------------------------------------------
-    # Generation
-    # ---------------------------------------------------------------------
     @torch.no_grad()
     def generate(
         self,
@@ -316,7 +265,6 @@ class TinyALM(nn.Module):
         strategy: str = "greedy",
         show_progress: bool = True,
     ) -> List[str]:
-        """Generate text for a batch of (audio_path_or_paths, prompt) samples."""
         self.eval()
 
         if len(samples) == 0:
@@ -381,7 +329,6 @@ class TinyALM(nn.Module):
         strategy: str = "greedy",
         show_progress: bool = True,
     ) -> List[str]:
-        """Autoregressive generation from prefix embeddings."""
         self.eval()
 
         if embed is None:

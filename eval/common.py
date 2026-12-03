@@ -1,26 +1,4 @@
-"""Shared model loading, audio loading and scoring for eval_fixed/.
-
-THE FIX
--------
-The old evaluation path (TinyALM._load_one_audio -> data/utils.load_audio)
-zero-pads every clip shorter than max_audio_duration up to the full window
-and then reports that padded length as the audio length. The encoder and the
-downsampler therefore treat several seconds of digital silence as real
-audio. Training never does this: utils_new.load_audio_new returns the true
-length and padding is masked. On MMAU test-mini 63% of clips are under 16 s
-(26% of the window is padding on average), so every SPARK benchmark number
-and every old WER was computed under a train/eval mismatch.
-
-load_waveform() below returns the audio WITHOUT padding, so the length passed
-to the model is the real one -- identical to training. Everything else
-(prompt format, option scoring, 16 s front crop, greedy decoding) is kept
-exactly as in the scripts that produced the published numbers, so any change
-in a score is attributable to the fix alone.
-
-Model code is imported from foundation/src (identical to speech_only/src);
-every published checkpoint (layer-weighted JASPER, concat-4 downsampler,
-projector with output_norm) loads with strict=True.
-"""
+"""Model loading, audio loading and decoding shared by the evaluation scripts."""
 
 import io
 import logging
@@ -34,27 +12,21 @@ import torch
 import torch.nn.functional as F
 import torchaudio
 
-# Repository root (the folder that holds spark/, eval/, data/, checkpoints/).
 REPO = os.environ.get("SPARK_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 if REPO not in sys.path:
     sys.path.insert(0, REPO)
 
-from spark.models.tinyalm_new import TinyALM  # noqa: E402
-from spark.models.infer_utils import (  # noqa: E402
+from spark.models.tinyalm_new import TinyALM
+from spark.models.infer_utils import (
     build_tokenizer,
     resolve_sep_token_id,
     set_decoder_pad_token_id,
 )
 
-# Prefix of the frozen JASPER backbone inside TinyALM. The released SPARK checkpoints
-# leave these weights out; they come from checkpoints/jasper_backbone.safetensors.
 JASPER_PREFIX = "encoder.encoder.model."
 
 
 def load_spark_weights(model, checkpoint: str):
-    """Load a released SPARK checkpoint (.safetensors, JASPER backbone excluded) or an
-    original training checkpoint (.pt with a 'model' state dict). Every key other than
-    the frozen JASPER backbone must be present and match."""
     if checkpoint.endswith(".safetensors"):
         from safetensors.torch import load_file
         state = load_file(checkpoint)
@@ -68,7 +40,6 @@ def load_spark_weights(model, checkpoint: str):
 
 
 def resolve_path(p):
-    """Manifests store audio paths as $MMAU_ROOT/..., $LIBRISPEECH_ROOT/... etc."""
     if isinstance(p, str):
         out = os.path.expandvars(p)
         if "$" in out:
@@ -78,7 +49,6 @@ def resolve_path(p):
 
 SR = 16000
 LETTERS = string.ascii_uppercase
-# training's load_and_concatenate_audios inserts this much silence between clips
 MULTI_AUDIO_GAP_S = 2.0
 
 logger = logging.getLogger("eval_fixed")
@@ -94,7 +64,6 @@ def setup_logging(log_path: str):
     logger.setLevel(logging.INFO)
 
 
-# ----------------------------------------------------------------- model
 def build_model(checkpoint: str, decoder_model: str = "HuggingFaceTB/SmolLM2-135M",
                 d_out: int = 576, d_in: int = 3072, downsample_factor: int = 4,
                 max_audio_s: float = 16.0, max_input_tokens: int = 256,
@@ -116,12 +85,10 @@ def build_model(checkpoint: str, decoder_model: str = "HuggingFaceTB/SmolLM2-135
     return model, tokenizer, device
 
 
-# ----------------------------------------------------------------- audio
 AudioSrc = Union[str, bytes, dict, Sequence]
 
 
 def _load_mono(src) -> torch.Tensor:
-    """path | raw bytes | {'bytes':..} | {'array','sampling_rate'} -> 1-D float tensor at SR."""
     if isinstance(src, dict):
         if src.get("array") is not None:
             wav = torch.as_tensor(src["array"], dtype=torch.float32).reshape(1, -1)
@@ -140,7 +107,6 @@ def _load_mono(src) -> torch.Tensor:
 
 
 def load_full(src: AudioSrc) -> torch.Tensor:
-    """Whole audio (multi-clip sources joined with the training gap), no crop, no pad."""
     if isinstance(src, (list, tuple)) and not isinstance(src, (bytes, bytearray)):
         parts = [_load_mono(s) for s in src]
         gap = torch.zeros(int(MULTI_AUDIO_GAP_S * SR))
@@ -154,26 +120,21 @@ def load_full(src: AudioSrc) -> torch.Tensor:
 
 
 def load_waveform(src: AudioSrc, max_audio_s: float = 16.0) -> torch.Tensor:
-    """Front-crop to the training window. NO zero-padding: the returned length is
-    the real audio length, which is what the model is told."""
     wav = load_full(src)
     return wav[: int(max_audio_s * SR)]
 
 
-# ----------------------------------------------------------------- text
 def strip_letter(choice: str) -> str:
     return re.sub(r"^[A-Za-z][\.\)]\s*", "", str(choice).strip())
 
 
 def format_mcq(question: str, choices: Sequence[str]):
-    """Same prompt / answer format as speech_only/infer_mmau_score.py."""
     stripped = [strip_letter(c) for c in choices]
     prompt = f"{question}\n" + "\n".join(f"{LETTERS[i]}. {c}" for i, c in enumerate(stripped))
     options = [f"{LETTERS[i]}. {c}" for i, c in enumerate(stripped)]
     return prompt, options, stripped
 
 
-# ----------------------------------------------------------------- model calls
 @torch.no_grad()
 def encode_prefix(model, tokenizer, waveforms: List[torch.Tensor], prompts: List[str], device):
     lengths = torch.tensor([w.numel() for w in waveforms], dtype=torch.long)
@@ -190,8 +151,6 @@ def encode_prefix(model, tokenizer, waveforms: List[torch.Tensor], prompts: List
 @torch.no_grad()
 def score_options(model, tokenizer, waveform: torch.Tensor, prompt: str,
                   option_texts: List[str], device, norm: str = "mean") -> List[float]:
-    """Length-normalised log-likelihood of each option given [audio][SEP][prompt].
-    Identical to speech_only/infer_mmau_score.py except for the audio length."""
     prefix, prefix_mask = encode_prefix(model, tokenizer, [waveform], [prompt], device)
     n, plen = len(option_texts), prefix.size(1)
     opt = tokenizer(text=option_texts, add_special_tokens=True, padding=True, return_tensors="pt")
@@ -218,12 +177,8 @@ def generate(model, tokenizer, waveforms: List[torch.Tensor], prompts: List[str]
     return [t.strip() for t in out]
 
 
-# ----------------------------------------------------------------- long-form ASR
 def split_at_silence(wav: torch.Tensor, max_chunk_s: float = 16.0, min_chunk_s: float = 8.0,
                      min_tail_s: float = 1.0, frame_s: float = 0.02) -> List[torch.Tensor]:
-    """Chunks <= max_chunk_s, each cut at the quietest frame in
-    [start+min_chunk_s, start+max_chunk_s], never leaving a tail < min_tail_s
-    (a ~70 ms tail of near-silence makes the decoder hallucinate)."""
     n, max_len = wav.numel(), int(max_chunk_s * SR)
     if n <= max_len:
         return [wav]

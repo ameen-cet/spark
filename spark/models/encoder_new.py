@@ -1,22 +1,18 @@
+"""Frozen JASPER encoder."""
+
 from typing import Optional, Tuple
 
 import torch
 import torch.nn as nn
-# from .jasper.jasper_new import JasperEncoder
 from .jasper.jasper_layersum_new import JasperEncoder
 
 class ALMEncoder(nn.Module):
-    """Wraps JasperEncoder and threads real audio_lengths through instead of
-    silently discarding them (see jasper_new.JasperEncoder for the underlying fix).
-    """
 
     def __init__(self, checkpoint_path: Optional[str] = None):
         super().__init__()
         self.encoder = JasperEncoder(checkpoint_path=checkpoint_path)
 
     def train(self, mode: bool = True):
-        # Backstop: keep this wrapper (and therefore JasperEncoder) in eval mode
-        # even if something upstream calls .train() directly on this module.
         return super().train(False)
 
     def forward(

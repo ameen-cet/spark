@@ -1,33 +1,4 @@
-"""Benchmark evaluation with the audio-length fix (see common.py), under two protocols.
-
-  --protocols generate   (default; use for comparison with published baselines)
-      Free-form greedy generation from [audio][SEP][question + lettered options],
-      max 50 new tokens, letter prefix stripped -- the same setup as
-      speech_only/infer_mmau.py. The answer text is then scored by the benchmark's
-      matcher. This is how the baselines (e.g. Mellow, LTU, GAMA) are evaluated.
-
-  --protocols score
-      Constrained decoding: every option "X. text" is ranked by its
-      length-normalised log-likelihood and the best one is the answer. It can never
-      produce an off-list or mis-copied answer, so it is easier; on curated_4m it
-      gives +4.1 on MMAU test-mini (+9.3 on speech). Report it as a separate,
-      clearly-labelled analysis, not in the same column as generation baselines.
-
-  Audio is front-cropped to the 16 s training window in both protocols.
-
-Benchmarks (--benchmarks):
-  mmau_mini  MMAU test-mini (1,000)  official MMAU string_match
-  mmau_test  MMAU test (9,000)       no public labels -> submission file only
-  mmar       MMAR (1,000)            MMAU string_match, per modality
-  mmsu       MMSU (5,000)            answer resolved to an option (see resolve_choice),
-                                     perception/reasoning x phonology/semantics/paralinguistics
-  trea       TREA count/duration/order (200 each), answer resolved to an option
-  mmau_pro   MMAU-Pro (5,305)        writes a parquet; the official evaluator scores it
-                                     (NV-Embed-v2 maps free text to choices, Qwen2.5-7B
-                                     judges open-ended answers)
-
-Results go to results_v2/<TAG>/<protocol>/ (override with RESULTS_DIR).
-"""
+"""Evaluate a SPARK checkpoint on MMAU, MMAR, MMSU and MMAU-Pro."""
 
 import argparse
 import ast
@@ -46,17 +17,15 @@ from common import (LETTERS, REPO, build_model, format_mcq, generate, load_wavef
                     score_options, setup_logging, strip_letter)
 
 sys.path.insert(0, f"{REPO}/eval/third_party")
-from evaluation import string_match  # noqa: E402  official MMAU matcher
+from evaluation import string_match
 
-# Benchmark metadata ships in data/; audio locations come from environment variables
-# (see README): MMAU_ROOT, MMAR_ROOT, MMSU_DIR, MMAU_PRO_ROOT.
 MMAU_DIR = f"{REPO}/data"
 MMAR_META = f"{REPO}/data/MMAR-meta.json"
 MMSU_GLOB = os.path.join(os.environ.get("MMSU_DIR", "MMSU"), "data", "train-*.parquet")
-TREA_DIR = os.environ.get("TREA_DIR", "TREA_dataset")  # not used in the paper
+TREA_DIR = os.environ.get("TREA_DIR", "TREA_dataset")
 MMAU_PRO_ROOT = os.environ.get("MMAU_PRO_ROOT", "MMAU-Pro")
 MMAU_PRO_PARQUET = os.path.join(MMAU_PRO_ROOT, "test.parquet")
-LETTER_RE = re.compile(r"^\s*\(?([A-Za-z])(?:[\.\):]|\s*$)")  # "B." "(B)" "B:" or a lone "B"
+LETTER_RE = re.compile(r"^\s*\(?([A-Za-z])(?:[\.\):]|\s*$)")
 
 
 def pct(c, n):
@@ -64,10 +33,6 @@ def pct(c, n):
 
 
 def letter_correct(raw: str, answer: str, choices) -> bool:
-    """Letter-only accuracy: the leading option letter of the output ("C.", "c)",
-    "(C)") names the gold option. This is Mellow's own MMAU metric
-    (response.split(")")[0] == answer.split(")")[0]), generalised to both
-    models' answer styles so SPARK and Mellow are scored the same way."""
     m = LETTER_RE.match(raw or "")
     stripped = [strip_letter(c).strip().lower() for c in choices]
     ans = str(answer).strip().lower()
@@ -85,12 +50,6 @@ def _letter_block(rows, key, choices_of):
 
 
 def resolve_choice(raw: str, choices):
-    """Map a free-form answer to an option index, or None.
-
-    1. an explicit leading option letter ("B.", "(B)", "B:", or just "B") within range;
-    2. otherwise MMAU's string_match against each option -- accepted only if
-       exactly one option matches.
-    """
     m = LETTER_RE.match(raw or "")
     if m:
         idx = LETTERS.index(m.group(1).upper())
@@ -101,14 +60,12 @@ def resolve_choice(raw: str, choices):
 
 
 class Answerer:
-    """One MCQ answer under the selected protocol."""
 
     def __init__(self, model, tok, device, args):
         self.model, self.tok, self.device, self.args = model, tok, device, args
         self.errors = 0
 
     def __call__(self, audio, question, choices, protocol):
-        """Returns dict(index|None, model_output, raw)."""
         prompt, options, stripped = format_mcq(question, choices)
         try:
             wav = load_waveform(audio, self.args.max_audio_s)
@@ -127,7 +84,6 @@ class Answerer:
             return dict(index=None, model_output="", raw="")
 
 
-# ---------------------------------------------------------------- MMAU
 def run_mmau(ans, args, protocol, split):
     fn = "mmau-test-mini.json" if split == "mini" else "mmau-test.json"
     data = json.load(open(f"{MMAU_DIR}/{fn}"))[: args.num_samples]
@@ -148,7 +104,6 @@ def run_mmau(ans, args, protocol, split):
     return data, out
 
 
-# ---------------------------------------------------------------- MMAR
 def run_mmar(ans, args, protocol):
     data = json.load(open(MMAR_META))[: args.num_samples]
     groups = defaultdict(lambda: [0, 0])
@@ -166,7 +121,6 @@ def run_mmar(ans, args, protocol):
     return data, out
 
 
-# ---------------------------------------------------------------- MMSU
 def run_mmsu(ans, args, protocol):
     df = pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(MMSU_GLOB))], ignore_index=True)
     if args.num_samples:
@@ -190,7 +144,6 @@ def run_mmsu(ans, args, protocol):
     return preds, out
 
 
-# ---------------------------------------------------------------- TREA
 def run_trea(ans, args, protocol):
     preds, groups, unresolved = [], defaultdict(lambda: [0, 0]), 0
     for task in ("count", "duration", "order"):
@@ -211,7 +164,6 @@ def run_trea(ans, args, protocol):
     return preds, out
 
 
-# ---------------------------------------------------------------- MMAU-Pro
 def run_mmau_pro(ans, args, protocol, out_dir):
     df = pd.read_parquet(MMAU_PRO_PARQUET)
     if args.num_samples:
@@ -222,7 +174,7 @@ def run_mmau_pro(ans, args, protocol, out_dir):
         audio = paths[0] if len(paths) == 1 else paths
         choices = [] if r["choices"] is None else [str(c) for c in list(r["choices"])]
         if r["category"] in ("open", "instruction following") or len(choices) < 2:
-            try:  # always free generation for these, under either protocol
+            try:
                 outputs.append(generate(ans.model, ans.tok, [load_waveform(audio, args.max_audio_s)],
                                         [str(r["question"])], ans.device, args.open_new_tokens)[0])
             except Exception as e:

@@ -1,10 +1,4 @@
-"""Tokenizer/checkpoint helpers shared by the inference scripts.
-
-Duplicated from train_new.py so that inference does not import the training
-module (whose top-level `from accelerate import ...` would make accelerate a
-hard dependency of eval-only environments). Keep the two in sync if the
-tokenizer/sep-token conventions ever change.
-"""
+"""Tokenizer and checkpoint helpers."""
 
 from typing import Any, Dict
 
@@ -29,11 +23,6 @@ def build_tokenizer(model_id: str, pad_token: str) -> AutoTokenizer:
 
 
 def resolve_sep_token_id(tokenizer, preferred: str = "<|im_start|>") -> int:
-    """Pick a structural separator token that is distinct from EOS/stop.
-
-    Must match what the checkpoint was trained with (train_new.py resolves the
-    same way at training time).
-    """
     token_id = tokenizer.convert_tokens_to_ids(preferred)
     unk_id = getattr(tokenizer, "unk_token_id", None)
     if isinstance(token_id, int) and token_id >= 0 and token_id != unk_id:
