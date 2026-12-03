@@ -1,0 +1,9002 @@
+[
+ {
+  "task": "count",
+  "id": 0,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 1,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 2,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. 1",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 3,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 4,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 2",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 5,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 6,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "0",
+   "2",
+   "1",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 7,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 8,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 9,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 10,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 11,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 5",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 12,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 13,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 14,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 15,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 16,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. 1",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 17,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 18,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "4",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 19,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 20,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 21,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 22,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 23,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 24,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 25,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 26,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 27,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 28,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 29,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 30,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 31,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 32,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 33,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 34,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 35,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 36,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 37,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 2",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 38,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 39,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "3",
+   "2",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 40,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 41,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 42,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 43,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "5",
+   "3",
+   "2",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 44,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 2",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 45,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 46,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "3",
+   "2",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. 1",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 47,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 48,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 49,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 0",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 50,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "6",
+   "5",
+   "3",
+   "4"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. 4",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 51,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 52,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 53,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 54,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 55,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 56,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 57,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 58,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 59,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 60,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "3",
+   "1",
+   "4",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 61,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 62,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 63,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 64,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 65,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "0",
+   "2",
+   "1",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 66,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 67,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "3",
+   "2",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 68,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 69,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 70,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 71,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 72,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 73,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 74,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 75,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "3",
+   "6",
+   "5",
+   "4"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 6",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 76,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 77,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 78,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. 1",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 79,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 80,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 81,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 5",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 82,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 83,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 84,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 85,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 86,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 87,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 88,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 89,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 90,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "5",
+   "3",
+   "2",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 91,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 92,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 93,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 94,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. 1",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 95,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 1",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 96,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 5",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 97,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 98,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 99,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 100,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 101,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 102,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 103,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 104,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 105,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 106,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 107,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 108,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 109,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "D. 0",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 110,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 111,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 5",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 112,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 2",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 113,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "4",
+   "2",
+   "5",
+   "3"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 5",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 114,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 1",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 115,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 116,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 117,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 118,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 119,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 120,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 121,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 122,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 2",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 123,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 124,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "0",
+   "2",
+   "1",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 125,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 126,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 127,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "4",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "D. 3",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 128,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 2",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 129,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 4",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 130,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 131,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 132,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 133,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 134,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 135,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 136,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 137,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 138,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 6",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 139,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 140,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 141,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "5",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 5",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 142,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 143,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 144,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 145,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 146,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 147,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 148,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 149,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 150,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 151,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 152,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 153,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 154,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 155,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 156,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 0",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 157,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 2",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 158,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 2",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 159,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 160,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 161,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 162,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 163,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "0",
+   "3",
+   "2",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 164,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 165,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 166,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "correct": "C",
+  "raw_prediction": "D. 5",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 167,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 168,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 169,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 1",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 170,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "3",
+   "2",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 171,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. 1",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 172,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "4",
+   "3",
+   "5",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 5",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 173,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "3",
+   "0",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 174,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 175,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 176,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 177,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 178,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 1",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 179,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 5",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 180,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 181,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 182,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "0",
+   "2",
+   "1",
+   "3"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 183,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 1",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 184,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. 1",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 185,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. 3",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 186,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "0",
+   "3",
+   "2",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 187,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "3",
+   "2",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 188,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. 2",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 189,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "4",
+   "1",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. 4",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 190,
+  "question": "What is the number of distinct sound sources in the audio file?",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. 3",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 191,
+  "question": "How many different types of sounds can be identified in this recording?",
+  "choices": [
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 5",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 192,
+  "question": "How many unique types of sound are present in this audio?",
+  "choices": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 193,
+  "question": "Identify the count of different sound sources in this clip.",
+  "choices": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 4",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 194,
+  "question": "What is the total number of unique sounds heard in this audio?",
+  "choices": [
+   "0",
+   "3",
+   "2",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. 2",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 195,
+  "question": "How many distinct sound categories are there in this audio file?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 196,
+  "question": "Determine the number of unique sound sources in this recording.",
+  "choices": [
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. 1",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 197,
+  "question": "How many separate sound sources are included in the audio?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. 3",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "count",
+  "id": 198,
+  "question": "What is the total number of unique sound types in this audio?",
+  "choices": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. 1",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "count",
+  "id": 199,
+  "question": "How many different sound sources can be heard in this clip?",
+  "choices": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. 1",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 0,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "crackling_fire",
+   "frog",
+   "laughing",
+   "water_drops"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. frog",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 1,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "glass_breaking",
+   "helicopter",
+   "clock_alarm",
+   "toilet_flush"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. helicopter",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 2,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "snoring",
+   "crackling_fire",
+   "brushing_teeth",
+   "clapping"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. crackling_fire",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 3,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "laughing",
+   "crow",
+   "clock_tick",
+   "helicopter"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. clock_tick",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 4,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "chirping_birds",
+   "laughing",
+   "sneezing",
+   "crackling_fire"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. crackling_fire",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 5,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "airplane",
+   "glass_breaking",
+   "church_bells",
+   "engine"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. glass_breaking",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 6,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "helicopter",
+   "frog",
+   "keyboard_typing",
+   "washing_machine"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. keyboard_typing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 7,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "church_bells",
+   "snoring",
+   "glass_breaking",
+   "wind"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. snoring",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 8,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "breathing",
+   "sneezing",
+   "chainsaw",
+   "clapping"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. chainsaw",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 9,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "crickets",
+   "cat",
+   "toilet_flush",
+   "dog"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. toilet_ flush",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 10,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "breathing",
+   "can_opening",
+   "clock_alarm",
+   "crickets"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 11,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "dog",
+   "clock_tick",
+   "vacuum_cleaner",
+   "chirping_birds"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. clock_tick",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 12,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "glass_breaking",
+   "church_bells",
+   "chainsaw",
+   "sea_waves"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Church_bells",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 13,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "sheep",
+   "train",
+   "can_opening",
+   "breathing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. train",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 14,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "wind",
+   "snoring",
+   "toilet_flush",
+   "chirping_birds"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. toilet_ flush",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 15,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "fireworks",
+   "coughing",
+   "snoring",
+   "crickets"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. coughing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 16,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "laughing",
+   "airplane",
+   "insects",
+   "cow"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. airplane",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 17,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "rain",
+   "pouring_water",
+   "vacuum_cleaner",
+   "keyboard_typing"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 18,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "insects",
+   "clock_alarm",
+   "crow",
+   "pouring_water"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. clock_alarm",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 19,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "crickets",
+   "door_wood_creaks",
+   "crow",
+   "siren"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. door_wood_creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 20,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "coughing",
+   "dog",
+   "water_drops",
+   "clapping"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. water_drops",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 21,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "hand_saw",
+   "washing_machine",
+   "crow",
+   "door_wood_knock"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. door_wood_knock",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 22,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "washing_machine",
+   "pouring_water",
+   "clock_alarm",
+   "church_bells"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 23,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "engine",
+   "crow",
+   "frog",
+   "water_drops"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. water_drops",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 24,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "frog",
+   "dog",
+   "chirping_birds",
+   "train"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. train",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 25,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "snoring",
+   "pouring_water",
+   "footsteps",
+   "airplane"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 26,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "thunderstorm",
+   "rain",
+   "clock_alarm",
+   "church_bells"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 27,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "cat",
+   "pouring_water",
+   "can_opening",
+   "clapping"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 28,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "siren",
+   "church_bells",
+   "train",
+   "brushing_teeth"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Church_bells",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 29,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "crickets",
+   "chirping_birds",
+   "drinking_sipping",
+   "mouse_click"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. drinking_sipping",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 30,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "vacuum_cleaner",
+   "laughing",
+   "siren",
+   "car_horn"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. laughing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 31,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "keyboard_typing",
+   "cow",
+   "rain",
+   "crackling_fire"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. cow",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 32,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "vacuum_cleaner",
+   "pig",
+   "clock_alarm",
+   "chainsaw"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 33,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "door_wood_creaks",
+   "snoring",
+   "train",
+   "chainsaw"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. snoring",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 34,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "washing_machine",
+   "toilet_flush",
+   "footsteps",
+   "clapping"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. toilet_ flush",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 35,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "snoring",
+   "car_horn",
+   "rooster",
+   "drinking_sipping"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. car_horn",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 36,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "wind",
+   "pig",
+   "rooster",
+   "church_bells"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Pig",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 37,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "coughing",
+   "hen",
+   "can_opening",
+   "crickets"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. hen",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 38,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "clock_tick",
+   "thunderstorm",
+   "can_opening",
+   "train"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. clock_tick",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 39,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "keyboard_typing",
+   "dog",
+   "washing_machine",
+   "pouring_water"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. washing_machine",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 40,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "crickets",
+   "clock_tick",
+   "footsteps",
+   "clock_alarm"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. clock_tick",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 41,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "rain",
+   "insects",
+   "crying_baby",
+   "can_opening"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. crying_baby",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 42,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "cat",
+   "mouse_click",
+   "clapping",
+   "drinking_sipping"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. mouse_click",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 43,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "pig",
+   "rain",
+   "helicopter",
+   "church_bells"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. church_bells",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 44,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "pig",
+   "coughing",
+   "clock_alarm",
+   "crackling_fire"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 45,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "dog",
+   "train",
+   "rain",
+   "chainsaw"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. train",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 46,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "clapping",
+   "thunderstorm",
+   "hen",
+   "pouring_water"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. hen",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 47,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "rooster",
+   "crying_baby",
+   "cat",
+   "siren"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. crying_baby",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 48,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "train",
+   "sea_waves",
+   "clapping",
+   "water_drops"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. clapping",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 49,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "toilet_flush",
+   "clapping",
+   "footsteps",
+   "cat"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. toilet_ flush",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 50,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "church_bells",
+   "washing_machine",
+   "clapping",
+   "rain"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. washing_machine",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 51,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crackling_fire",
+   "breathing",
+   "rain",
+   "crow"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. breathing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 52,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "snoring",
+   "clock_tick",
+   "sheep",
+   "toilet_flush"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. clock_tick",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 53,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "washing_machine",
+   "mouse_click",
+   "pig",
+   "frog"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Mouse_click",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 54,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "dog",
+   "pouring_water",
+   "clock_tick",
+   "crickets"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. clock_tick",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 55,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "cow",
+   "hand_saw",
+   "chirping_birds",
+   "door_wood_creaks"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. hand_saw",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 56,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "chainsaw",
+   "cow",
+   "glass_breaking",
+   "laughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. chainsaw",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 57,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "siren",
+   "train",
+   "chainsaw",
+   "coughing"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. chainsaw",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 58,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "footsteps",
+   "hen",
+   "sheep",
+   "mouse_click"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. hen",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 59,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "siren",
+   "church_bells",
+   "laughing",
+   "wind"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. church_bells",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 60,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "helicopter",
+   "engine",
+   "door_wood_knock",
+   "church_bells"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. door_wood_knock",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 61,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "washing_machine",
+   "clock_tick",
+   "pig",
+   "hen"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. clock_tick",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 62,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "clapping",
+   "dog",
+   "siren",
+   "crackling_fire"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Dog",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 63,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "drinking_sipping",
+   "sneezing",
+   "chirping_birds",
+   "insects"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. sneezing",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 64,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "sneezing",
+   "toilet_flush",
+   "frog",
+   "mouse_click"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Frog",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 65,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "toilet_flush",
+   "cat",
+   "keyboard_typing",
+   "footsteps"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. toilet_ flush",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 66,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "washing_machine",
+   "church_bells",
+   "laughing",
+   "frog"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. church_bells",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 67,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "mouse_click",
+   "keyboard_typing",
+   "train",
+   "brushing_teeth"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. keyboard_typing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 68,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "crickets",
+   "rain",
+   "brushing_teeth",
+   "siren"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. brushing_teeth",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 69,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "clock_alarm",
+   "wind",
+   "drinking_sipping",
+   "glass_breaking"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. clock_alarm",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 70,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "pouring_water",
+   "fireworks",
+   "door_wood_creaks",
+   "coughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. door_wood_creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 71,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "clapping",
+   "chirping_birds",
+   "rain",
+   "insects"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. rain",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 72,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "sneezing",
+   "wind",
+   "engine",
+   "pouring_water"
+  ],
+  "correct": "A",
+  "raw_prediction": "D. pouring_water",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 73,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "airplane",
+   "crying_baby",
+   "pig",
+   "dog"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. crying_baby",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 74,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "door_wood_creaks",
+   "helicopter",
+   "coughing",
+   "toilet_flush"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. helicopter",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 75,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "sheep",
+   "cow",
+   "pouring_water",
+   "washing_machine"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. pouring_water",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 76,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "fireworks",
+   "drinking_sipping",
+   "vacuum_cleaner",
+   "engine"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. drinking_sipping",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 77,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "sneezing",
+   "door_wood_knock",
+   "church_bells",
+   "hen"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. sneezing",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 78,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "car_horn",
+   "rain",
+   "vacuum_cleaner",
+   "engine"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. rain",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 79,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "cow",
+   "thunderstorm",
+   "vacuum_cleaner",
+   "frog"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. thunderstorm",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 80,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "pouring_water",
+   "crying_baby",
+   "pig",
+   "airplane"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. crying_baby",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 81,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "clock_tick",
+   "brushing_teeth",
+   "crying_baby",
+   "church_bells"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. brushing_teeth",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 82,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "engine",
+   "brushing_teeth",
+   "toilet_flush",
+   "sea_waves"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. brushing_teeth",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 83,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "rain",
+   "crackling_fire",
+   "cow",
+   "snoring"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. crackling_fire",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 84,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "car_horn",
+   "church_bells",
+   "drinking_sipping",
+   "thunderstorm"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. church_bells",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 85,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "frog",
+   "snoring",
+   "vacuum_cleaner",
+   "laughing"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. vacuum_cleaner",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 86,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "hand_saw",
+   "wind",
+   "fireworks",
+   "mouse_click"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. fireworks",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 87,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "rain",
+   "door_wood_knock",
+   "airplane",
+   "chainsaw"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. door_wood_knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 88,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "mouse_click",
+   "drinking_sipping",
+   "church_bells",
+   "clock_alarm"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Church_bells",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 89,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "water_drops",
+   "keyboard_typing",
+   "glass_breaking",
+   "crow"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. glass_breaking",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 90,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "chainsaw",
+   "clapping",
+   "fireworks",
+   "breathing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. clapping",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 91,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "pig",
+   "clapping",
+   "crickets",
+   "vacuum_cleaner"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. crickets",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 92,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "car_horn",
+   "laughing",
+   "church_bells",
+   "snoring"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. church_bells",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 93,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "rooster",
+   "can_opening",
+   "hen",
+   "mouse_click"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. can_opening",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 94,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "dog",
+   "keyboard_typing",
+   "cow",
+   "washing_machine"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. keyboard_typing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 95,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "washing_machine",
+   "thunderstorm",
+   "church_bells",
+   "mouse_click"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. thunderstorm",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 96,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "vacuum_cleaner",
+   "siren",
+   "engine",
+   "thunderstorm"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. siren",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 97,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "washing_machine",
+   "cow",
+   "dog",
+   "crow"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. cow",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 98,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "breathing",
+   "dog",
+   "washing_machine",
+   "hand_saw"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. washing_machine",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 99,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "sheep",
+   "clapping",
+   "door_wood_creaks",
+   "crickets"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. door_wood_creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 100,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "can_opening",
+   "crow",
+   "keyboard_typing",
+   "rain"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. keyboard_typing",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 101,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "engine",
+   "rain",
+   "thunderstorm",
+   "siren"
+  ],
+  "correct": "A",
+  "raw_prediction": "D. siren",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 102,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crickets",
+   "engine",
+   "chirping_birds",
+   "crackling_fire"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. engine",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 103,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "clock_tick",
+   "frog",
+   "footsteps",
+   "wind"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. footsteps",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 104,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "snoring",
+   "sea_waves",
+   "drinking_sipping",
+   "washing_machine"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. sea_waves",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 105,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crickets",
+   "pig",
+   "toilet_flush",
+   "church_bells"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. toilet_ flush",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 106,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "insects",
+   "sneezing",
+   "clock_alarm",
+   "train"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 107,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "washing_machine",
+   "rain",
+   "door_wood_knock",
+   "brushing_teeth"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. door_wood_knock",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 108,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "laughing",
+   "glass_breaking",
+   "helicopter",
+   "fireworks"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. glass_breaking",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 109,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "hand_saw",
+   "helicopter",
+   "insects",
+   "rain"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. hand_saw",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 110,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "cat",
+   "clock_tick",
+   "breathing",
+   "laughing"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. clock_tick",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 111,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "cow",
+   "door_wood_knock",
+   "airplane",
+   "footsteps"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. door_wood_knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 112,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "clock_alarm",
+   "chainsaw",
+   "sheep",
+   "crow"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. chainsaw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 113,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "breathing",
+   "crying_baby",
+   "frog",
+   "vacuum_cleaner"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. frog",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 114,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "cat",
+   "door_wood_knock",
+   "cow",
+   "breathing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. door_wood_knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 115,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "dog",
+   "snoring",
+   "rooster",
+   "sneezing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. snoring",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 116,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "rain",
+   "wind",
+   "train",
+   "hen"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. rain",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 117,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "pig",
+   "washing_machine",
+   "coughing",
+   "keyboard_typing"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. washing_machine",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 118,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "hen",
+   "washing_machine",
+   "can_opening",
+   "snoring"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. washing_machine",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 119,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "coughing",
+   "engine",
+   "sheep",
+   "sea_waves"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. engine",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 120,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "crow",
+   "door_wood_knock",
+   "keyboard_typing",
+   "washing_machine"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Door_wood_knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 121,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "keyboard_typing",
+   "siren",
+   "crickets",
+   "train"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. crickets",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 122,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "fireworks",
+   "toilet_flush",
+   "siren",
+   "hen"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. siren",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 123,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "thunderstorm",
+   "clock_tick",
+   "sheep",
+   "rooster"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. clock_tick",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 124,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "car_horn",
+   "laughing",
+   "chirping_birds",
+   "vacuum_cleaner"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. chirping_birds",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 125,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "brushing_teeth",
+   "door_wood_creaks",
+   "can_opening",
+   "fireworks"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. can_opening",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 126,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "church_bells",
+   "train",
+   "clock_alarm",
+   "chirping_birds"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 127,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "clapping",
+   "pig",
+   "engine",
+   "hen"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. engine",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 128,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "sea_waves",
+   "coughing",
+   "airplane",
+   "crow"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. coughing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 129,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "chirping_birds",
+   "crying_baby",
+   "church_bells",
+   "brushing_teeth"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Church_bells",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 130,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "siren",
+   "helicopter",
+   "sneezing",
+   "mouse_click"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. helicopter",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 131,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "engine",
+   "footsteps",
+   "wind",
+   "breathing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. footsteps",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 132,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "keyboard_typing",
+   "cow",
+   "rooster",
+   "crow"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. cow",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 133,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "crying_baby",
+   "siren",
+   "engine",
+   "train"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. engine",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 134,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "church_bells",
+   "footsteps",
+   "cow",
+   "rooster"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. church_bells",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 135,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "sea_waves",
+   "hand_saw",
+   "crackling_fire",
+   "clock_tick"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. crackling_fire",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 136,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "car_horn",
+   "chainsaw",
+   "snoring",
+   "helicopter"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. chainsaw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 137,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "footsteps",
+   "hand_saw",
+   "drinking_sipping",
+   "crackling_fire"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. hand_saw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 138,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "door_wood_knock",
+   "train",
+   "door_wood_creaks",
+   "keyboard_typing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. train",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 139,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "wind",
+   "door_wood_creaks",
+   "can_opening",
+   "laughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. door_wood_creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 140,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "fireworks",
+   "pouring_water",
+   "engine",
+   "church_bells"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. engine",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 141,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "cat",
+   "wind",
+   "crackling_fire",
+   "door_wood_creaks"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. crackling_fire",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 142,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "door_wood_creaks",
+   "wind",
+   "sea_waves",
+   "hen"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. door_wood_creaks",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 143,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "snoring",
+   "footsteps",
+   "sheep",
+   "cat"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. sheep",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 144,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "clock_tick",
+   "crickets",
+   "airplane",
+   "cat"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. crickets",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 145,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "door_wood_creaks",
+   "rain",
+   "breathing",
+   "train"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. breathing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 146,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "siren",
+   "crackling_fire",
+   "insects",
+   "wind"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. crackling_fire",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 147,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "frog",
+   "door_wood_creaks",
+   "vacuum_cleaner",
+   "pig"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. vacuum_cleaner",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 148,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "wind",
+   "crackling_fire",
+   "hen",
+   "clock_tick"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. crackling_fire",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 149,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "crying_baby",
+   "pouring_water",
+   "washing_machine",
+   "laughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 150,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "crying_baby",
+   "drinking_sipping",
+   "brushing_teeth",
+   "washing_machine"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. brushing_teeth",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 151,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "church_bells",
+   "thunderstorm",
+   "crow",
+   "toilet_flush"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. Church_bells",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 152,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "church_bells",
+   "crow",
+   "car_horn",
+   "helicopter"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. crow",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 153,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "can_opening",
+   "crackling_fire",
+   "clock_tick",
+   "cow"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. can_opening",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 154,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "hand_saw",
+   "car_horn",
+   "crow",
+   "crying_baby"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. car_horn",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 155,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "footsteps",
+   "cow",
+   "pig",
+   "crying_baby"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. crying_baby",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 156,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "siren",
+   "clapping",
+   "crackling_fire",
+   "snoring"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. crackling_fire",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 157,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "hand_saw",
+   "breathing",
+   "clock_tick",
+   "clapping"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. clock_tick",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 158,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "crackling_fire",
+   "cat",
+   "cow",
+   "keyboard_typing"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. crackling_fire",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 159,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "footsteps",
+   "door_wood_creaks",
+   "keyboard_typing",
+   "wind"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Keyboard_typing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 160,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "snoring",
+   "insects",
+   "clapping",
+   "pig"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. snoring",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 161,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "clock_alarm",
+   "sheep",
+   "breathing",
+   "rooster"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. breathing",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 162,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "coughing",
+   "fireworks",
+   "sea_waves",
+   "thunderstorm"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. sea_waves",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 163,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "clock_alarm",
+   "breathing",
+   "brushing_teeth",
+   "rooster"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Breathing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 164,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "dog",
+   "footsteps",
+   "crickets",
+   "glass_breaking"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. glass_breaking",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 165,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "glass_breaking",
+   "crying_baby",
+   "laughing",
+   "wind"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. crying_baby",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 166,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "pouring_water",
+   "sneezing",
+   "keyboard_typing",
+   "sea_waves"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. keyboard_typing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 167,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "breathing",
+   "crying_baby",
+   "rain",
+   "brushing_teeth"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. crying_baby",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 168,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "clock_alarm",
+   "cow",
+   "keyboard_typing",
+   "drinking_sipping"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. cow",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 169,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "clapping",
+   "pouring_water",
+   "church_bells",
+   "insects"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 170,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "sea_waves",
+   "laughing",
+   "clock_alarm",
+   "engine"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 171,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "crying_baby",
+   "clapping",
+   "breathing",
+   "cat"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. breathing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 172,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "insects",
+   "breathing",
+   "door_wood_creaks",
+   "thunderstorm"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. door_wood_creaks",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 173,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crow",
+   "sneezing",
+   "insects",
+   "chirping_birds"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. sneezing",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 174,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "sneezing",
+   "pouring_water",
+   "drinking_sipping",
+   "wind"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 175,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "cow",
+   "glass_breaking",
+   "sea_waves",
+   "siren"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. sea_waves",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 176,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "rooster",
+   "crickets",
+   "door_wood_creaks",
+   "dog"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. door_wood_creaks",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 177,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "vacuum_cleaner",
+   "sea_waves",
+   "rain",
+   "drinking_sipping"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Sea_waves",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 178,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "sheep",
+   "insects",
+   "wind",
+   "laughing"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. insects",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 179,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "wind",
+   "coughing",
+   "sea_waves",
+   "water_drops"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. coughing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 180,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "hand_saw",
+   "car_horn",
+   "frog",
+   "footsteps"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. car_horn",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 181,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "frog",
+   "sheep",
+   "door_wood_creaks",
+   "water_drops"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. door_wood_creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 182,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "cow",
+   "sheep",
+   "clock_alarm",
+   "snoring"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 183,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "airplane",
+   "cow",
+   "crickets",
+   "pouring_water"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. pouring_water",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 184,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "chirping_birds",
+   "coughing",
+   "hand_saw",
+   "fireworks"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. hand_saw",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 185,
+  "question": "Which of the given sounds is heard for the least amount of time?",
+  "choices": [
+   "car_horn",
+   "dog",
+   "glass_breaking",
+   "rooster"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. glass_breaking",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 186,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "helicopter",
+   "insects",
+   "brushing_teeth",
+   "airplane"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. brushing_teeth",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 187,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "laughing",
+   "sheep",
+   "car_horn",
+   "frog"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. car_horn",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 188,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "wind",
+   "thunderstorm",
+   "airplane",
+   "pouring_water"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. thunderstorm",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 189,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "hen",
+   "water_drops",
+   "pig",
+   "crying_baby"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. water_drops",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 190,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crow",
+   "chirping_birds",
+   "door_wood_creaks",
+   "hand_saw"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. door_wood_creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 191,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "snoring",
+   "insects",
+   "clock_alarm",
+   "crackling_fire"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. clock_alarm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 192,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "glass_breaking",
+   "wind",
+   "engine",
+   "crackling_fire"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. wind",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 193,
+  "question": "Which sound among the following is heard for the greatest length of time?",
+  "choices": [
+   "cat",
+   "clock_alarm",
+   "sheep",
+   "snoring"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. clock_alarm",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 194,
+  "question": "Which of these sounds has the longest duration?",
+  "choices": [
+   "airplane",
+   "pig",
+   "breathing",
+   "door_wood_creaks"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. breathing",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "duration",
+  "id": 195,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crickets",
+   "airplane",
+   "train",
+   "cow"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. airplane",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 196,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crying_baby",
+   "train",
+   "clock_tick",
+   "keyboard_typing"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. clock_tick",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 197,
+  "question": "Which sound among the following is heard for the longest time?",
+  "choices": [
+   "helicopter",
+   "crickets",
+   "sheep",
+   "frog"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. crickets",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 198,
+  "question": "Which sound among the following is the shortest in duration?",
+  "choices": [
+   "brushing_teeth",
+   "dog",
+   "can_opening",
+   "footsteps"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. can_opening",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "duration",
+  "id": 199,
+  "question": "Which of the following sounds lasts for the shortest time?",
+  "choices": [
+   "crow",
+   "crickets",
+   "brushing_teeth",
+   "coughing"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. brushing_teeth",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 0,
+  "question": "Which sound event occurs after rooster sound?",
+  "choices": [
+   "Door, wood creaks",
+   "Mouse click",
+   "airplane",
+   "Fireworks"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Mouse click",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 1,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Drinking, sipping",
+   "Keyboard typing",
+   "Rooster",
+   "airplane"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Rooster",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 2,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Laughing",
+   "Brushing teeth",
+   "Crow",
+   "keyboard_typing"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Brushing teeth",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 3,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Clapping",
+   "Sea waves",
+   "crackling_fire",
+   "Door, wood creaks"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. crackling_fire",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 4,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "dog",
+   "Chainsaw",
+   "Toilet flush",
+   "Crying baby"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Toilet flush",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 5,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "sneezing",
+   "Can opening",
+   "Cow",
+   "Glass breaking"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Can opening",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 6,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Clock alarm",
+   "clapping",
+   "Cow",
+   "Crickets"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Clapping",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 7,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Drinking, sipping",
+   "insects",
+   "Door, wood creaks",
+   "Breathing"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Door, wood creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 8,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "frog",
+   "Chainsaw",
+   "Vacuum cleaner",
+   "Siren"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Chainsaw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 9,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Keyboard typing",
+   "hen",
+   "Clapping",
+   "Church bells"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. hen",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 10,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Chirping birds",
+   "crickets",
+   "Pig",
+   "Snoring"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. crickets",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 11,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Airplane",
+   "Church bells",
+   "Crying baby",
+   "rain"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Church bells",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 12,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "crying_baby",
+   "Snoring",
+   "Church bells",
+   "Frog"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Snoring",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 13,
+  "question": "Which sound event occurs after crickets sound?",
+  "choices": [
+   "Insects (flying)",
+   "vacuum_cleaner",
+   "Footsteps",
+   "Glass breaking"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. vacuum_cleaner",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 14,
+  "question": "Which sound event occurs after mouse_click sound?",
+  "choices": [
+   "footsteps",
+   "Train",
+   "Insects (flying)",
+   "Glass breaking"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Train",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 15,
+  "question": "Which sound event occurs after washing_machine sound?",
+  "choices": [
+   "Coughing",
+   "Pig",
+   "Chirping birds",
+   "can_opening"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Pig",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 16,
+  "question": "Which sound event occurs after chirping_birds sound?",
+  "choices": [
+   "Water drops",
+   "Mouse click",
+   "sheep",
+   "Clock alarm"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Mouse click",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 17,
+  "question": "Which sound event occurs after crow sound?",
+  "choices": [
+   "Sneezing",
+   "Crickets",
+   "helicopter",
+   "Keyboard typing"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. Sneezing",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 18,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Brushing teeth",
+   "Washing machine",
+   "Helicopter",
+   "clock_tick"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Washing machine",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 19,
+  "question": "Which sound event occurs after insects sound?",
+  "choices": [
+   "Mouse click",
+   "Cow",
+   "car_horn",
+   "Crying baby"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. Mouse click",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 20,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "drinking_sipping",
+   "Drinking, sipping",
+   "Can opening",
+   "Rain"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Drinking, sipping",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 21,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Wind",
+   "Chirping birds",
+   "Thunderstorm",
+   "keyboard_typing"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Thunderstorm",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 22,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Thunderstorm",
+   "Sneezing",
+   "Toilet flush",
+   "hand_saw"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. Hand_saw",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 23,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Can opening",
+   "Crickets",
+   "rooster",
+   "Hand saw"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Crickets",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 24,
+  "question": "Which sound event occurs after vacuum_cleaner sound?",
+  "choices": [
+   "Train",
+   "Airplane",
+   "Car horn",
+   "cat"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Airplane",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 25,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Helicopter",
+   "Breathing",
+   "Can opening",
+   "fireworks"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. fireworks",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 26,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Snoring",
+   "Clapping",
+   "door_wood_knock",
+   "Drinking, sipping"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Door_wood_knock",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 27,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Pig",
+   "Can opening",
+   "Coughing",
+   "church_bells"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Can opening",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 28,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Clock tick",
+   "Sheep",
+   "Drinking, sipping",
+   "chirping_birds"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Drinking, sipping",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 29,
+  "question": "Which sound event occurs after clock_alarm sound?",
+  "choices": [
+   "dog",
+   "Insects (flying)",
+   "Brushing teeth",
+   "Breathing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Insects (flying)",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 30,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "water_drops",
+   "Crying baby",
+   "Cow",
+   "Mouse click"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. Water_drops",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 31,
+  "question": "Which sound event occurs after church_bells sound?",
+  "choices": [
+   "vacuum_cleaner",
+   "Wind",
+   "Thunderstorm",
+   "Helicopter"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Wind",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 32,
+  "question": "Which sound event occurs after hen sound?",
+  "choices": [
+   "Clock alarm",
+   "Hand saw",
+   "Chainsaw",
+   "siren"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Hand saw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 33,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Thunderstorm",
+   "laughing",
+   "Breathing",
+   "Footsteps"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. laughing",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 34,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "church_bells",
+   "Mouse click",
+   "Hand saw",
+   "Chirping birds"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Mouse click",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 35,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "snoring",
+   "Train",
+   "Dog",
+   "Pig"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Train",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 36,
+  "question": "Which sound event occurs after hen sound?",
+  "choices": [
+   "Hen",
+   "Sneezing",
+   "Rooster",
+   "cow"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Sneezing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 37,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Engine",
+   "Clock alarm",
+   "laughing",
+   "Breathing"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Clock alarm",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 38,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Helicopter",
+   "cow",
+   "Dog",
+   "Laughing"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Helicopter",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 39,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Mouse click",
+   "coughing",
+   "Can opening",
+   "Engine"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Can opening",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 40,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "engine",
+   "Can opening",
+   "Sea waves",
+   "Toilet flush"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Can opening",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 41,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Siren",
+   "Hen",
+   "Helicopter",
+   "crickets"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Hen",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 42,
+  "question": "Which sound event occurs after cow sound?",
+  "choices": [
+   "Car horn",
+   "Glass breaking",
+   "clock_alarm",
+   "Can opening"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Glass breaking",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 43,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Church bells",
+   "Coughing",
+   "cow",
+   "Engine"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Coughing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 44,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Engine",
+   "footsteps",
+   "Footsteps",
+   "Sneezing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Steps",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 45,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Sneezing",
+   "cat",
+   "Footsteps",
+   "Crying baby"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Cat",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 46,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Cat",
+   "Can opening",
+   "train",
+   "Vacuum cleaner"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Train",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 47,
+  "question": "Which sound event occurs after footsteps sound?",
+  "choices": [
+   "Footsteps",
+   "Door knock",
+   "sheep",
+   "Brushing teeth"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Door knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 48,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Insects (flying)",
+   "drinking_sipping",
+   "Train",
+   "Dog"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. drinking_sipping",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 49,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "frog",
+   "Drinking, sipping",
+   "Coughing",
+   "Glass breaking"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Coughing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 50,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Rooster",
+   "clapping",
+   "Dog",
+   "Crickets"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. clapping",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 51,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Laughing",
+   "Sheep",
+   "Glass breaking",
+   "can_opening"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. can_opening",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 52,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Cow",
+   "Hen",
+   "dog",
+   "Thunderstorm"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Hen",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 53,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Toilet flush",
+   "airplane",
+   "Insects (flying)",
+   "Door knock"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Toilet flush",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 54,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Rooster",
+   "Chainsaw",
+   "Keyboard typing",
+   "clock_tick"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Chainsaw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 55,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Crying baby",
+   "cow",
+   "Crow",
+   "Toilet flush"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Cow",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 56,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "hand_saw",
+   "Wind",
+   "Door knock",
+   "Insects (flying)"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Wind",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 57,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Toilet flush",
+   "Sheep",
+   "Footsteps",
+   "train"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Sheep",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 58,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Helicopter",
+   "Toilet flush",
+   "Fireworks",
+   "clock_alarm"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Toilet flush",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 59,
+  "question": "Which sound event occurs after sheep sound?",
+  "choices": [
+   "Sheep",
+   "Drinking, sipping",
+   "Siren",
+   "pig"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Drinking, sipping",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 60,
+  "question": "Which sound event occurs after car_horn sound?",
+  "choices": [
+   "Cat",
+   "Train",
+   "water_drops",
+   "Pig"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. water_drops",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 61,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "laughing",
+   "Rain",
+   "Airplane",
+   "Can opening"
+  ],
+  "correct": "A",
+  "raw_prediction": "D. Can opening",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 62,
+  "question": "Which sound event occurs after sea_waves sound?",
+  "choices": [
+   "airplane",
+   "Clock tick",
+   "Crickets",
+   "Cow"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. airplane",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 63,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Crackling fire",
+   "Dog",
+   "Mouse click",
+   "water_drops"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. Water_drops",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 64,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Engine",
+   "crackling_fire",
+   "Chainsaw",
+   "Car horn"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Chainsaw",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 65,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "chirping_birds",
+   "Vacuum cleaner",
+   "Cat",
+   "Coughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Cat",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 66,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Cat",
+   "Crow",
+   "Clock tick",
+   "frog"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Clock tick",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 67,
+  "question": "Which sound event occurs after can_opening sound?",
+  "choices": [
+   "sneezing",
+   "Siren",
+   "Drinking, sipping",
+   "Clock alarm"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Drinking, sipping",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 68,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Drinking, sipping",
+   "Glass breaking",
+   "Train",
+   "wind"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Glass breaking",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 69,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Laughing",
+   "Door, wood creaks",
+   "Car horn",
+   "church_bells"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 70,
+  "question": "Which sound event occurs after vacuum_cleaner sound?",
+  "choices": [
+   "crackling_fire",
+   "Helicopter",
+   "Hen",
+   "Fireworks"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. crackling_fire",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 71,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Chirping birds",
+   "Door, wood creaks",
+   "Sea waves",
+   "car_horn"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 72,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Brushing teeth",
+   "glass_breaking",
+   "Fireworks",
+   "Pouring water"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Glass_breaking",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 73,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Snoring",
+   "Pouring water",
+   "laughing",
+   "Crackling fire"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Pouring water",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 74,
+  "question": "Which sound event occurs after coughing sound?",
+  "choices": [
+   "Crickets",
+   "Clapping",
+   "car_horn",
+   "Clock tick"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Clapping",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 75,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Coughing",
+   "Crickets",
+   "Glass breaking",
+   "washing_machine"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Glass breaking",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 76,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Water drops",
+   "clock_alarm",
+   "Hand saw",
+   "Sheep"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Clock_alarm",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 77,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Breathing",
+   "crickets",
+   "Church bells",
+   "Laughing"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Church bells",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 78,
+  "question": "Which sound event occurs after siren sound?",
+  "choices": [
+   "helicopter",
+   "Can opening",
+   "Door, wood creaks",
+   "Fireworks"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Door, wood creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 79,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Church bells",
+   "Toilet flush",
+   "car_horn",
+   "Crickets"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Toilet flush",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 80,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Car horn",
+   "Door, wood creaks",
+   "Crow",
+   "rooster"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 81,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Chainsaw",
+   "Fireworks",
+   "Crying baby",
+   "laughing"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. laughing",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 82,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Insects (flying)",
+   "Door, wood creaks",
+   "chainsaw",
+   "Footsteps"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 83,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Crying baby",
+   "Door, wood creaks",
+   "Helicopter",
+   "engine"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 84,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Washing machine",
+   "water_drops",
+   "Pig",
+   "Frog"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Water_drops",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 85,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Mouse click",
+   "Hand saw",
+   "drinking_sipping",
+   "Clock alarm"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Drinking_sipping",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 86,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Snoring",
+   "glass_breaking",
+   "Airplane",
+   "Chirping birds"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Glass_breaking",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 87,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Hen",
+   "Car horn",
+   "Crying baby",
+   "door_wood_knock"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. door_wood_knock",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 88,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "pouring_water",
+   "Siren",
+   "Crying baby",
+   "Clock alarm"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. Pour_water",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 89,
+  "question": "Which sound event occurs after snoring sound?",
+  "choices": [
+   "frog",
+   "Thunderstorm",
+   "Breathing",
+   "Siren"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Breathing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 90,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "sheep",
+   "Siren",
+   "Door knock",
+   "Chainsaw"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Siren",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 91,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Thunderstorm",
+   "Fireworks",
+   "train",
+   "Church bells"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Fireworks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 92,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Cat",
+   "Wind",
+   "Crackling fire",
+   "laughing"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Crackling fire",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 93,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "coughing",
+   "Snoring",
+   "Church bells",
+   "Laughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Church bells",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 94,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Laughing",
+   "Crow",
+   "Rain",
+   "can_opening"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. can_opening",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 95,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Chainsaw",
+   "brushing_teeth",
+   "Thunderstorm",
+   "Insects (flying)"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. brushing_teeth",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 96,
+  "question": "Which sound event occurs after car_horn sound?",
+  "choices": [
+   "Keyboard typing",
+   "Hand saw",
+   "footsteps",
+   "Rain"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Hand saw",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 97,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Wind",
+   "Cat",
+   "can_opening",
+   "Sea waves"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. can_opening",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 98,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Clock tick",
+   "drinking_sipping",
+   "Laughing",
+   "Clapping"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Drinking_sipping",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 99,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Mouse click",
+   "Hen",
+   "Airplane",
+   "drinking_sipping"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Hen",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 100,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Fireworks",
+   "laughing",
+   "Vacuum cleaner",
+   "Clock tick"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. laughing",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 101,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Door knock",
+   "Wind",
+   "can_opening",
+   "Door, wood creaks"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. can_opening",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 102,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Sneezing",
+   "Siren",
+   "Wind",
+   "glass_breaking"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Siren",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 103,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Washing machine",
+   "Dog",
+   "Vacuum cleaner",
+   "siren"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Dog",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 104,
+  "question": "Which sound event occurs after drinking_sipping sound?",
+  "choices": [
+   "engine",
+   "Crow",
+   "Sneezing",
+   "Airplane"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Sneezing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 105,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Rooster",
+   "Clapping",
+   "airplane",
+   "Water drops"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Clapping",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 106,
+  "question": "Which sound event occurs after hen sound?",
+  "choices": [
+   "Pouring water",
+   "Hen",
+   "Clock tick",
+   "clock_alarm"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Hen",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 107,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Door, wood creaks",
+   "train",
+   "Clapping",
+   "Helicopter"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Train",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 108,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Airplane",
+   "hand_saw",
+   "Frog",
+   "Mouse click"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Hand_saw",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 109,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Siren",
+   "frog",
+   "Footsteps",
+   "Thunderstorm"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Frog",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 110,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "breathing",
+   "Keyboard typing",
+   "Chainsaw",
+   "Thunderstorm"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Chainsaw",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 111,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Thunderstorm",
+   "church_bells",
+   "Crying baby",
+   "Chirping birds"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Church_bells",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 112,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Wind",
+   "Coughing",
+   "Sheep",
+   "drinking_sipping"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Coughing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 113,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Thunderstorm",
+   "snoring",
+   "Crying baby",
+   "Clock alarm"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. snoring",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 114,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "siren",
+   "Pig",
+   "Dog",
+   "Engine"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Pig",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 115,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Brushing teeth",
+   "clapping",
+   "Clock tick",
+   "Coughing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Clapping",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 116,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "dog",
+   "Water drops",
+   "Rooster",
+   "Can opening"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Water drops",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 117,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Sea waves",
+   "Breathing",
+   "Glass breaking",
+   "fireworks"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Breathing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 118,
+  "question": "Which sound event occurs after cat sound?",
+  "choices": [
+   "toilet_flush",
+   "Door knock",
+   "Laughing",
+   "Door, wood creaks"
+  ],
+  "correct": "A",
+  "raw_prediction": "A.ilet_ flushed",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 119,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Snoring",
+   "siren",
+   "Cow",
+   "Train"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. siren",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 120,
+  "question": "Which sound event occurs after brushing_teeth sound?",
+  "choices": [
+   "airplane",
+   "Dog",
+   "Car horn",
+   "Frog"
+  ],
+  "correct": "A",
+  "raw_prediction": "A. airplane",
+  "resolved_index": 0,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 121,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "wind",
+   "Crickets",
+   "Clock tick",
+   "Laughing"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Crickets",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 122,
+  "question": "Which sound event occurs after airplane sound?",
+  "choices": [
+   "Sea waves",
+   "can_opening",
+   "Fireworks",
+   "Sheep"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. can_opening",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 123,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Drinking, sipping",
+   "Can opening",
+   "Hand saw",
+   "door_wood_knock"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. Door_wood_knock",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 124,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Cow",
+   "hen",
+   "Vacuum cleaner",
+   "Sneezing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. hen",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 125,
+  "question": "Which sound event occurs after train sound?",
+  "choices": [
+   "Footsteps",
+   "can_opening",
+   "Pig",
+   "Helicopter"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Can_opening",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 126,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Coughing",
+   "Vacuum cleaner",
+   "Clapping",
+   "toilet_flush"
+  ],
+  "correct": "D",
+  "raw_prediction": "D.ilet_ flushed",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 127,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Siren",
+   "vacuum_cleaner",
+   "Washing machine",
+   "Breathing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. vacuum_cleaner",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 128,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Laughing",
+   "Dog",
+   "snoring",
+   "Clock tick"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. snoring",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 129,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Rain",
+   "footsteps",
+   "Cat",
+   "Crow"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Steps",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 130,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "cow",
+   "Crackling fire",
+   "Engine",
+   "Car horn"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Crackling fire",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 131,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Mouse click",
+   "Toilet flush",
+   "washing_machine",
+   "Door knock"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Toilet flush",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 132,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Crying baby",
+   "Snoring",
+   "Crow",
+   "chirping_birds"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Snoring",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 133,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Mouse click",
+   "glass_breaking",
+   "Airplane",
+   "Church bells"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Glass_breaking",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 134,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Clock alarm",
+   "Church bells",
+   "crickets",
+   "Breathing"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Church bells",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 135,
+  "question": "Which sound event occurs after rain sound?",
+  "choices": [
+   "Footsteps",
+   "Rain",
+   "dog",
+   "Clock tick"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Rain",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 136,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Insects (flying)",
+   "Helicopter",
+   "clock_tick",
+   "Pouring water"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Clock_tick",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 137,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Crackling fire",
+   "chirping_birds",
+   "Dog",
+   "Airplane"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Dog",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 138,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "insects",
+   "Helicopter",
+   "Clock alarm",
+   "Car horn"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Helicopter",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 139,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Church bells",
+   "Insects (flying)",
+   "Door, wood creaks",
+   "rain"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Door, wood creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 140,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Vacuum cleaner",
+   "Keyboard typing",
+   "snoring",
+   "Siren"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. snoring",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 141,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Keyboard typing",
+   "snoring",
+   "Cat",
+   "Can opening"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. Can opening",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 142,
+  "question": "Which sound event occurs after wind sound?",
+  "choices": [
+   "Insects (flying)",
+   "rooster",
+   "Rain",
+   "Water drops"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Rooster",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 143,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "sea_waves",
+   "Sneezing",
+   "Engine",
+   "Church bells"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Sneezing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 144,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Wind",
+   "Door knock",
+   "Dog",
+   "helicopter"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Door knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 145,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Drinking, sipping",
+   "rain",
+   "Pig",
+   "Hand saw"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Drinking, sipping",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 146,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "footsteps",
+   "Drinking, sipping",
+   "Mouse click",
+   "Crow"
+  ],
+  "correct": "A",
+  "raw_prediction": "dB. Drinking, sipping",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 147,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Sea waves",
+   "Crickets",
+   "wind",
+   "Door, wood creaks"
+  ],
+  "correct": "C",
+  "raw_prediction": "D. Door, wood creaks",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 148,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "dog",
+   "Door knock",
+   "Mouse click",
+   "Pouring water"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Door knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 149,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Cow",
+   "crackling_fire",
+   "Hen",
+   "Clock alarm"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Hen",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 150,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Wind",
+   "snoring",
+   "Rain",
+   "Sneezing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. snoring",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 151,
+  "question": "Which sound event occurs after snoring sound?",
+  "choices": [
+   "Airplane",
+   "engine",
+   "Can opening",
+   "Church bells"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Can opening",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 152,
+  "question": "Which sound event occurs after train sound?",
+  "choices": [
+   "rain",
+   "Siren",
+   "Crying baby",
+   "Crickets"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Siren",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 153,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Frog",
+   "Vacuum cleaner",
+   "Helicopter",
+   "laughing"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Vacuum cleaner",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 154,
+  "question": "Which sound event occurs after drinking_sipping sound?",
+  "choices": [
+   "Coughing",
+   "Door, wood creaks",
+   "insects",
+   "Frog"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 155,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Clapping",
+   "pouring_water",
+   "Footsteps",
+   "Pouring water"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. Pouring water",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 156,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Drinking, sipping",
+   "Water drops",
+   "Sneezing",
+   "crow"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Sneezing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 157,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Brushing teeth",
+   "Laughing",
+   "frog",
+   "Washing machine"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. Brushing teeth",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 158,
+  "question": "Which sound event occurs after toilet_flush sound?",
+  "choices": [
+   "Dog",
+   "Laughing",
+   "church_bells",
+   "Mouse click"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Church_bells",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 159,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Clock alarm",
+   "Laughing",
+   "crow",
+   "Crow"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. Clock alarm",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 160,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Crow",
+   "fireworks",
+   "Rain",
+   "Door, wood creaks"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. fireworks",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 161,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "laughing",
+   "Breathing",
+   "Laughing",
+   "Crying baby"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Breathing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 162,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Washing machine",
+   "Door knock",
+   "chainsaw",
+   "Toilet flush"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Door knock",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 163,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Chainsaw",
+   "Fireworks",
+   "Crying baby",
+   "door_wood_creaks"
+  ],
+  "correct": "D",
+  "raw_prediction": "D. Door_wood_creaks",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 164,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Crow",
+   "Sneezing",
+   "crow",
+   "Pouring water"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Crow",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 165,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Car horn",
+   "Toilet flush",
+   "Water drops",
+   "coughing"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Toilet flush",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 166,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Helicopter",
+   "Crackling fire",
+   "frog",
+   "Clock tick"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Crackling fire",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 167,
+  "question": "Which sound event occurs after airplane sound?",
+  "choices": [
+   "Water drops",
+   "cat",
+   "Brushing teeth",
+   "Laughing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Cat",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 168,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Pouring water",
+   "Sheep",
+   "train",
+   "Crying baby"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Sheep",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 169,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Laughing",
+   "clapping",
+   "Train",
+   "Door knock"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Train",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 170,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Helicopter",
+   "water_drops",
+   "Sneezing",
+   "Chainsaw"
+  ],
+  "correct": "B",
+  "raw_prediction": "C. Sneezing",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 171,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Water drops",
+   "sea_waves",
+   "Church bells",
+   "Pouring water"
+  ],
+  "correct": "B",
+  "raw_prediction": "D. Pouring water",
+  "resolved_index": 3,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 172,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Door, wood creaks",
+   "chirping_birds",
+   "Coughing",
+   "Water drops"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Door, wood creaks",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 173,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Door knock",
+   "Chirping birds",
+   "Brushing teeth",
+   "toilet_flush"
+  ],
+  "correct": "D",
+  "raw_prediction": "D.ilet_ flushed",
+  "resolved_index": 3,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 174,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "helicopter",
+   "Brushing teeth",
+   "Coughing",
+   "Crickets"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Brushing teeth",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 175,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Crackling fire",
+   "Breathing",
+   "coughing",
+   "Wind"
+  ],
+  "correct": "C",
+  "raw_prediction": "B. Breathing",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 176,
+  "question": "Which sound event occurs after vacuum_cleaner sound?",
+  "choices": [
+   "Breathing",
+   "Fireworks",
+   "Snoring",
+   "toilet_flush"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. Breathing",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 177,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "car_horn",
+   "Door, wood creaks",
+   "Toilet flush",
+   "Clapping"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Door, wood creaks",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 178,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Door knock",
+   "mouse_click",
+   "Rain",
+   "Footsteps"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Mouse_click",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 179,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Airplane",
+   "church_bells",
+   "Washing machine",
+   "Car horn"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Church_bells",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 180,
+  "question": "Which sound event occurs after clock_alarm sound?",
+  "choices": [
+   "Sheep",
+   "Train",
+   "breathing",
+   "Footsteps"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Breathing",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 181,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "laughing",
+   "Cow",
+   "Church bells",
+   "Snoring"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Cow",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 182,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Helicopter",
+   "pouring_water",
+   "Brushing teeth",
+   "Mouse click"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. pouring_water",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 183,
+  "question": "Which sound event occurs after airplane sound?",
+  "choices": [
+   "Sneezing",
+   "sneezing",
+   "Sea waves",
+   "Clock alarm"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Sneezing",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 184,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Glass breaking",
+   "Hand saw",
+   "church_bells",
+   "Airplane"
+  ],
+  "correct": "C",
+  "raw_prediction": "C. Church_bells",
+  "resolved_index": 2,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 185,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "footsteps",
+   "Brushing teeth",
+   "Thunderstorm",
+   "Pig"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Brushing teeth",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 186,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Hand saw",
+   "car_horn",
+   "Vacuum cleaner",
+   "Chirping birds"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Hand saw",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 187,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Clapping",
+   "car_horn",
+   "Crying baby",
+   "Wind"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Car_horn",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 188,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Clapping",
+   "chirping_birds",
+   "Chirping birds",
+   "Hen"
+  ],
+  "correct": "B",
+  "raw_prediction": "A. Clapping",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 189,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "pig",
+   "Glass breaking",
+   "Door, wood creaks",
+   "Dog"
+  ],
+  "correct": "A",
+  "raw_prediction": "C. Door, wood creaks",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 190,
+  "question": "Which sound event occurs after water_drops sound?",
+  "choices": [
+   "Siren",
+   "can_opening",
+   "Clock alarm",
+   "Keyboard typing"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. Can_opening",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 191,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "siren",
+   "Brushing teeth",
+   "Pouring water",
+   "Sheep"
+  ],
+  "correct": "A",
+  "raw_prediction": "B. Brushing teeth",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 192,
+  "question": "Which sound event occurs fourth?",
+  "choices": [
+   "Train",
+   "Rain",
+   "Crackling fire",
+   "chainsaw"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Crackling fire",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 193,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Toilet flush",
+   "Sheep",
+   "breathing",
+   "Helicopter"
+  ],
+  "correct": "C",
+  "raw_prediction": "A. Toilet flush",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 194,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Insects (flying)",
+   "Fireworks",
+   "Crickets",
+   "hen"
+  ],
+  "correct": "D",
+  "raw_prediction": "A. Insects (flying)",
+  "resolved_index": 0,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 195,
+  "question": "Which sound event occurs third?",
+  "choices": [
+   "Brushing teeth",
+   "Rain",
+   "Crying baby",
+   "footsteps"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Rain",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 196,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "Drinking, sipping",
+   "crickets",
+   "Crickets",
+   "Siren"
+  ],
+  "correct": "B",
+  "raw_prediction": "B. crickets",
+  "resolved_index": 1,
+  "is_correct": true
+ },
+ {
+  "task": "order",
+  "id": 197,
+  "question": "Which sound event occurs after vacuum_cleaner sound?",
+  "choices": [
+   "Laughing",
+   "Brushing teeth",
+   "Cat",
+   "crickets"
+  ],
+  "correct": "D",
+  "raw_prediction": "C. Cat",
+  "resolved_index": 2,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 198,
+  "question": "Which sound event occurs second?",
+  "choices": [
+   "Train",
+   "Crying baby",
+   "Laughing",
+   "crickets"
+  ],
+  "correct": "D",
+  "raw_prediction": "B. Crying baby",
+  "resolved_index": 1,
+  "is_correct": false
+ },
+ {
+  "task": "order",
+  "id": 199,
+  "question": "Which sound event occurs first?",
+  "choices": [
+   "clock_tick",
+   "Hand saw",
+   "Washing machine",
+   "Door knock"
+  ],
+  "correct": "A",
+  "raw_prediction": "D. Door knock",
+  "resolved_index": 3,
+  "is_correct": false
+ }
+]

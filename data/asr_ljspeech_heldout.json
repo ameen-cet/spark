@@ -1,0 +1,4194 @@
+[
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0107.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He testified that he had felt the sergeant had a grudge against him and that he had unsuccessfully sought a transfer from the sergeant's unit.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0146.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I shall seek assurances of the making and maintenance of agreements, which can be mutually relied upon,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0043.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and hence so unfamiliar that to most people the comparison made will mean little in terms of ordinary green flowering plants and common vertebrate animals.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ024-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Our difficulty with the Court today rises not from the Court as an institution but from human beings within it.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0150.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Dallas police radio log reflects that Chief of Police Curry reported the shooting of the President",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0079.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Nevertheless the gains of trade and industry, as a whole, have been substantial.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0129.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Sooner or later the starch grains are changed into a kind of sugar (glucose), which, unlike starch, dissolves in the sap",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0128.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "it is not a real gain, for the modern printer throws the gain away by putting inordinately wide spaces between his lines, which, probably,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0269.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and offered him half the booty if he would give full information as to the transactions and correspondence of his late employers.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0076.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Handwriting experts from the FBI and the Treasury Department testified that the writing on the mail-order form was that of Lee Harvey Oswald.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0070.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Bit of soda as large as a pea, dissolved in hot water.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0164.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "sheep or horse stealing, and stealing in a dwelling-house.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0206.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "again at twelve:forty-eight p.m., and again at twelve:fifty-five p.m.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0011.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When one of these ships is under construction and the steel frames have been set in the keel,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0265.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "although in the long run mercy generally prevailed, and very few capitally convicted for crimes less than murder actually suffered.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0244.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Long before the assassination he expressed his hatred for American society and acted in protest against it.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0161.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This shirt was also composed of dark blue, gray- black and orange-yellow cotton fibers.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0233.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "behind the Presidential follow-up car at the time of the shooting and signaled for it to move in closer.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0135.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "ran up and said that the President had been shot.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0045.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "became the victim of the most cowardly and unmanly outrages, and the attempted murder of the sovereign by Oxford in eighteen forty",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0235.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He was soon summoned on deck, but as he would not move, the mutineers came down and stood in a circle round his berth.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0221.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When put together, these fragments accounted for approximately three-quarters of the missing portion of the skull.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0134.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The particles of this newly formed compound are incorporated into the protoplasm.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0326.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "so that the various classes might be seated separately, and so as not to see each other.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0077.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Quote, I Lee Harvey Oswald do hereby request that my present citizenship in the United States of America, be revoked.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0062.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "to have made more vigorous efforts to locate Oswald's roominghouse address in Dallas and to interview him regarding these unresolved matters.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0065.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "At the disbandment of the force, as he was without resources, he turned his attention to hotel robberies, by which he lived for some years.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0169.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In one corner was a printing-press actually in use, and on it were twenty-one forged Bank of England notes, without date or signature.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0221.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which came when the safes were sent to Chubbs' to be repaired; and Chubbs sent them back, but only with one key,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0201.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald's activities with regard to Cuba raise serious questions as to how much he might have been motivated in the assassination",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0188.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and which even fulfilled many of the exacting requirements of modern days.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0257.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Searches were made certainly, but they were too often superficial, or they might be evaded by a trifling bribe.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0028.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was in this spirit thus described by Secretary Root",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0076.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In New Orleans. In the middle of May of nineteen sixty-three, Agent Hosty checked Oswald's last known residence and found that he had moved.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0039.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "constant inspection, regular employment, and humane treatment generally, with religious and moral instruction.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0319.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "while the latter, which included various forms of industrial employment,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0023.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald had attempted to infiltrate an anti-Castro organization with which he was associated.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0092.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "when he left school in order to get into the Coast Guard. Since his mother did not approve of his decision to continue school",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0078.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The next time Thain entered his cabin he fired at him point-blank, and lodged three bullets in his breast.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0148.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that the safety of the President is or might be in danger, either at the present or in the future.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0272.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "To the disgrace of the better-educated and better-bred public, executions could still command the attendance of curious aristocrats from the West End.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0243.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was not till the erection of the new prison at Holloway in eighteen fifty, and the entire internal reconstruction of Newgate according to new ideas,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0025.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the justice of the sentence was doubted at the time.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0095.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It is as if Nature were not free to use any and every device to accomplish her end, but were conditioned by her own plans of structure;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0138.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "On the other hand, Lee told his probation officer, John Carro, that, quote,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0199.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Commission strongly encourages these efforts to improve protection along a motorcade route.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0039.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and when the inspectors visited Newgate they found the three certain to die in a day-room by themselves;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0111.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "reading into the Constitution words and implications which are not there, and which were never intended to be there.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0023.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and was in fact the kind of letter used in the many splendid missals, psalters, etc., produced by printing in the fifteenth century.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0290.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "provide important corroboration for her account of the incident.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0043.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This person made much of Wallace, encouraged his attentions to his daughter,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0236.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "it is unlikely that a reasoning person would plan to attempt to travel from Dallas, Texas to Cuba",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0164.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "These constitute a sort of extra mechanism, enabling green plants to make their own carbohydrate food.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0005.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "although in many instances documentary or other evidence has also been used by the Commission.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ024-0036.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "If by that phrase \"packing the Court\" it is charged that I wish to place on the bench spineless puppets",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0155.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Courvoisier's case made a great stir. There was unusual atrocity in this murder of an aged, infirm gentleman,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0116.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which carry the major responsibility for supplying information about potential threats,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0048.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "They are still declining.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0284.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Nothing could be more strongly marked than the contrast between the ultimate destiny of different individuals all abiding the same awful doom:",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0084.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "said that, quote, She was annoying him all the time",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0351.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and that, in spite of the verdict of the jury, \"he left the dock with a calm and quiet conscience;\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0137.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "About this time Shelley saw Truly and Patrolman Baker go into the building",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0150.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Police were assigned to each overpass on the route and instructed to keep them clear of unauthorized persons.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0251.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "to the other agencies. No specific guidance was provided.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0077.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "One building, Market Hall, was unavailable for November twenty-two.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0029.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This episode throws some doubt upon the tenderness and proper feeling exhibited by the chaplain towards the most deserving members of his criminal flock;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0182.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When faced with that situation Oswald became greatly agitated, and although he later unsuccessfully attempted",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0186.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "would have been to fire three times and hit the target twice within a span of four point eight to five point six seconds.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0309.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Few realized that these mysterious operations were the \"convulsive attempt\" of a ruined and dishonest speculator to sustain his credit.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0125.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I am increasingly aware of the presence, in all thing, of Lebizen, shop party secretary, fat, fortyish, and jovial on the outside.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0190.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "These measures I have mentioned are, in large part, the program which under my constitutional duty I have recommended to the Congress.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0274.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Rumors were abroad that serious defalcations had been discovered in one of the insurance offices,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0116.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "\"Care also was to be taken that the prisoners shall not be kept in any apartment underground.\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0465.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "served as an elevated road where several chariots might have been driven abreast.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0057.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "These wards were all fitted with barrack-beds, but no bedding was supplied.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0077.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This would have made him a real center of attention as he must have been when he first arrived in the Soviet Union",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0005.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I take this means of saying \"thank you.\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0283.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and walking for choice through prickly gorse bushes.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0132.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Only a few glaring evils still demanded a remedy.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0217.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I wonder what would happen it somebody was to stand up and say he was utterly opposed not only to the governments, but to the people,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0276.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Since he was convinced that this was not the case, he believed that it would be unfair to the agents and their families to take explicit disciplinary measures.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0190.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "If Oswald left his roominghouse shortly after one p.m. and walked at a brisk pace,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0106.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He was a German named Kerp,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0223.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "These facts were represented before the police magistrate",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0103.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The name \"Hidell\" was stamped on some of the \"Chapter's\" printed literature and on the membership application blanks.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0268.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "(three) the revolver in Oswald's possession at the time of his arrest was purchased by and belonged to Oswald, and (four)",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0115.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The best description of Oswald's state of mind, however, is set forth in his own \"Historic Diary.\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0037.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "overlooking the motorcade route as a source of danger to the President and did not inform the Secret Service of his employment in the Depository Building.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0044.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The reforms which were to be attempted in that prison",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and had certain unattractive features, including a low ceiling with exposed conduits and beams.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0304.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "committed by the House of Commons, who had been lodged in the governor's own house.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0063.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "none of these employees except Oswald left identifiable prints on the cartons.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0233.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The prisoners in this way administered serious punishment on one another. Black eyes and broken noses were always to be seen.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0097.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Expert testimony confirmed that the writing on this application was that of Lee Harvey Oswald.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0179.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The allowance of food daily to felons was a fourpenny loaf,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0150.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Sebastian F. Latona, supervisor of the FBI's Latent Fingerprint Section,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0121.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "a twelve:fifteen p.m. pickup at Continental to Greyhound, unloaded at twelve:thirty p.m.,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0169.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "And yet, it is immature to take the sort of attitude which says, quote, a curse on both your houses! End quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0124.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and if we determined that the course of the investigation required us to clarify or face him down with this information, we would do it at the appropriate time.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0109.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Thistlewood made a long and rambling defense, the chief features of which were abuse of Lord Sidmouth, and the vilification of the informer Edwards.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0196.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the provision of dining-rooms and dining-tables.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0162.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "What may be necessary for those countries is not my responsibility to determine.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0181.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and the royal party drove back to Clarence House, the Queen being anxious to give the first news of the outrage and of her safety to her mother,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0031.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald praised Khrushchev and suggested that he and McBride join the Communist Party, quote, to take advantage of their social functions, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0098.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that he saw Oswald on television the night of the murder and thought that Oswald was the man he had seen running away from the shooting.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0067.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "His wealth was well known to \"Maria,\" as he called Mrs. Manning, who made several ineffectual attempts to get money out of him.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0505.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It seems that the bricks of the reliefs were molded and glazed separately and so accurately that when built into the wall they fitted perfectly.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0384.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and to show his gratitude to the warder who procured this privilege for him, he made him a present.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0444.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Deep down in the mound the Germans discovered the palace of Nebuchadnezzar with its hundreds of small chambers and its huge surrounding walls.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0138.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "But when I got pretty close to five hundred block at Neches and North Beckley which is the five hundred block, he said, \"This will do fine,\" and I pulled over to the curb right there.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0119.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He had fled to Jersey, where he was recognized and arrested.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0333.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "were elected to inspect the prisons frequently, to examine the prisoners, hear complaints, and check abuses.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0203.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Eventually the law overtook them, but almost by accident.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0178.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "should have constituted a sufficient basis to warn the Secret Service of the Oswald risk.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0031.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "when, in pursuance of an order issued by the Recorder to the sheriffs of Middlesex and the keeper of His Majesty's jail, Newgate,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0216.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the FBI, the CIA, and the military intelligence agencies as well as the Secret Service.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0012.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Her owners insured her for a full sum of two thousand pounds, after which the Wallaces insured her privily",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0030.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "once we got San Antonio moved from Friday to Thursday afternoon, where that was his initial stop in Texas,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0016.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This special assistant should be required to have sufficient stature and experience in law enforcement, intelligence, or allied fields",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0318.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The men who were doomed often fell down in convulsions upon the floor.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0089.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and they were packed into a more limited space, disporting themselves as heretofore by brutal horse-play, coarse jests, and frantic yells.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0128.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He now put in requisition the rope made of the sheets, and with its help lowered himself into the street.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0277.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He felt that each agent recognized the seriousness of the infraction and that there was no danger of a repetition.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0019.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and to cure the abuses and the inequalities which had thrown that system out of joint.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0021.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "any of the personalities or groups epitomizing or representing the so-called right wing,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0130.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Commercialism again compels the use of type too small in size to be comfortable reading:",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0244.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "who first took to the work from predilection, and the idea of being useful in his generation, as he himself assured the writer of these pages.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0152.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "although at Mr. Buxton's visit a new jail was in process of erection, the first step towards reform since Howard's visitation in seventeen seventy-four.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0037.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "are designed to provide protection while permitting large numbers of people to see the President.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0174.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "After the President was pronounced dead,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0231.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "or eight inches, about one hundred forty-five pounds, end quote, and wearing a white jacket.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0166.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The pieman stooped down to pick up his scattered stock, and some of the mob, not seeing what had happened, stumbled over him.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0167.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Mrs. Kennedy then heard a second shot and saw the President's skull torn open under the impact of the bullet.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0190.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "\"By all means,\" replies Bob, and a close investigation follows, without any detection of the corpse concealed.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0336.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "But Newgate and its neighborhood was carefully held by the police, both city and metropolitan.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0005.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Abraham Lincoln, James A. Garfield, William McKinley, and John F. Kennedy.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0115.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The excess undergoes oxidation and forms nitrogen excretions.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0104.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Whaley picked Oswald.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0167.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In addition the tape was compared to determine whether the sample tape and the tape on the bag had been taken from the tape dispensing machine at the Depository.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0027.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "will thereby be lost.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0121.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "stated the Bureau's reasoning in this way, quote,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0076.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Commission's review of the provisions for Presidential protection at the time of President Kennedy's trip to Dallas demonstrates the need for substantial improvements.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This was known to some clerks in the office, who began to consider how they might lay hands on a lot of cash.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0201.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "each was provided with an iron bedstead, and a small desk at which the condemned man might read or write.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0200.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the city jail is located at the end of the bridge through which we always passed on going to the city (right in the beginning of the city after crossing the bridge).",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0114.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "to which he seemed fondly attached, should be used to bandage his eyes, which request was readily granted.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0078.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "A new prisoner's fate, as to location, rested really with a powerful fellow-prisoner.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0030.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The brutal ferocity of the wild beast once aroused, the same means, the same weapons were employed to do the dreadful deed,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0135.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Elm Street, the northernmost of the three, after intersecting Houston curves in a southwesterly arc",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0160.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Commission further recommends that the Secret Service coordinate its planning as closely as possible with all of the Federal agencies from which it receives information.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0050.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "following in part the comparisons of certain animals and plants by Sedgwick and Wilson and others.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0107.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Finally, the performance of those charged with the immediate responsibility of protecting the President on November twenty-two is reviewed.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0113.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Of course the theory of descent with adaptive modification has a simple answer to supply",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0270.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Owing to the facility of intercourse between inside and outside, many crimes were doubtless hatched in Newgate.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0037.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald then struck McDonald between the eyes with his left fist; with his right hand he drew a gun from his waist.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0225.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but not before the greatest scandal had been caused by the unseemly proceedings of the crowd that flocked to see the sight. A sort of fair was held,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0021.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "or to one industry, or to an individual private occupation.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0129.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "built three walls round about the inner city, and three others about that which was the outer; and this he did with burnt brick.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0161.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Secret Service should not and does not plan to develop its own intelligence gathering facilities to duplicate the existing facilities of other Federal agencies.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0094.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Nebuchadnezzar, King of Babylon, the exalted prince, the favorite of Marduk, the lofty patesi,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0057.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "parallel to the prison wall, and about four feet from it, but strongly affixed thereto with iron scroll clamps.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0266.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that food and fuel should be issued in kind, and never provided by the prisoners themselves out of monies granted them.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0167.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "buildings are not checked either by Secret Service agents or by any other law enforcement officers at the request of the Secret Service.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0123.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "has not only been discovered to exist far more widely among plants than was formerly imagined,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0242.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Some attempt was made to reduce the overcrowding, on the recommendation of the House of Commons Committee of eighteen eighteen, but this applied only a partial remedy.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0041.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Such an extravagant defense did not weigh with judge or jury;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0060.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "We must begin now to make provision for the future.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0170.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "If he was discharged at Neely and Beckley and walked directly to his roominghouse,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0160.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Question: Did you ask him why he had not destroyed the book before he actually went to shoot General Walker?",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0073.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Marguerite Oswald withdrew Lee from the orphans' home and took him with her to Dallas when he was a little over four years old.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0327.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "declared that they were not prepared to agree to the resolution respecting private executions.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "She ran upstairs, told her husband, made him go down to look at her handiwork, and as O'Connor was not quite dead,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0019.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When Oswald was apprehended, a bus transfer marked for the Lakewood-Marsalis route was found in his shirt pocket.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0229.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Either the viaduct or the underpass might have been the \"bridge\" mentioned in the last paragraph of the note.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0047.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Exposure of the President to public view through travel among the people of this country is a great and historic tradition of American life.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0103.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but the general revival of the old forms has made no way in those countries.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0169.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but I indulge a hope that many of them will contract with the counties,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0158.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the Department hopes to design a practical system which will fully meet the needs of the Protective Research Section of the Secret Service.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0207.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Thus, among the presidents were those of Gowrie, Justinian, Aloman, Colsman, Kenneth, and Godfrey;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0120.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In the old print each figure has its definite individuality, and one cannot be mistaken for the other;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0042.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Relapse was rapid and inevitable, so that the latter state of the prison was worse than the first.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0202.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In eighteen eleven Williams, who murdered the Marrs in Ratcliffe Highway, having committed suicide in jail to escape hanging,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0116.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "who was becoming quite a disciplinary problem for his mother, having struck her on at least one occasion.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0395.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The diet of the condemned is the ordinary diet of the prison,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0201.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Surgeons' Hall being let to the lieutenancy of the county for the accommodation of the militia.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0045.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Baker said, quote, He [Truly] had already started around the bend to come to the next elevator going up,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0182.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and in five fifty-five Nabonidus, the father of the Biblical Belshazzar, came to the throne.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0010.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "it appears that personal and psychological factors were also involved.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0244.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "At the same station Pierce joined Agar in the guard's van, and there were now three to carry on the robbery.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0054.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "She identified Lee Harvey Oswald as the man who shot the policeman.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0219.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "All the people of Babylon prostrated themselves before him, and, kissing his feet, rejoiced in his sovereignty, while happiness shone on their faces.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0187.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Her husband, who came up to town, would not allow a post-mortem, and again Mrs. Wilson escaped.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0164.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "No murder has created greater sensation and horror throughout England than that of Mr. Weare by Thurtell, Hunt, and Probert.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0120.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "His Fair Play for Cuba Committee activities, however, made it more difficult for him to obtain other employment.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0208.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Lord William, according to the valet, was of a peevish, difficult temper;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0090.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Pic did turn over part of his income to his mother,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0309.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and the judge, in passing sentence on him of transportation for life, expressed deep regret that \"the ingenuity, skill, and talent,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0188.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which would achieve the goal, which was, quote, the emplacement of a separate, democratic, pure communist society",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0370.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "unhappily show that society is more than ever at the mercy of the insidious and unscrupulous administration of poisonous drugs.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0094.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "All this time his position was one of extreme insecurity. He was standing over a mine which at any moment might explode.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0198.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and on a more mature consideration he realized that the limited area of the existing Newgate site,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0116.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Dr. Charles F. Gregory, chief of orthopedic surgery, operated on the wounds of Governor Connally's right wrist,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0291.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Other details described by Marina Oswald coincide with facts developed independently of her statements.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0029.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Major Jebb, R.E., and the two prison inspectors, Messrs. Crawford and Russell, with whose names the reader is already familiar.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0033.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When questioned by police officers on the evening of November twenty-two, Benavides told them that he did not think that he could identify the man who fired the shots.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0148.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and spent in providing coals, candles, plates, knives, and forks; while all the occupants of this part of the prison",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0134.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It is time that we made a clean-cut effort to bring about that united action of management and labor,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0235.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I want forgiveness of man; I want those doors (of the prison) opened.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0203.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "in this crucial area of Presidential protection.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0146.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and might always smoke his pipe undisturbed; for although the use of tobacco had been prohibited since the report of the Lords Committee,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0199.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The three FBI experts each fired three shots from the weapon at fifteen yards in six, seven, and nine seconds,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0032.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and used an exceedingly beautiful type, which is indeed to look at a transition between Gothic and Roman,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0347.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "he provided wives for them in the room of those whom (as I explained before) they strangled to save their stores.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0017.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Voebel also recalled that Oswald once outlined a plan to cut the glass in the window of a store on Rampart Street and steal a pistol,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0115.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Infirmaries separating the sexes were also to be provided, a chapel too, and warm and cold baths.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0014.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "based on the foregoing considerations, is convenient for distinguishing between animals and plants in all cases except the doubtful unicellar forms.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0254.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "A life and death struggle ensued. Mullay cried \"Murder!\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0140.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the desirable thing being \"the breaking of the line\" as in bonding masonry or brickwork",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0073.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "may be shown to be modifications one of another.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0001.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Report of the President's Commission on the Assassination of President Kennedy. The Warren Commission Report. By",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0075.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "There is every reason to suppose that he poisoned his wife to obtain possession of this sum upon her death.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0084.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The reports prepared by those present at these interviews are set forth in appendix eleven.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0227.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "in case of unexpected need; and twenty-five additional agents are recommended to provide the Vice President full protection.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0081.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "she looked out the breakfast-room window and saw Oswald cross the street and walk toward the driveway where her brother parked his car near the carport.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0261.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "As a means of securing this uniformity,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0149.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that it has been unable, as a practical matter, to exercise sufficient influence over the security precautions which surround Presidential activities.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0272.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "may be gathered from the statement that as many as three hundred were often admitted on the same day",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0162.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Cries of Murder! murder! were now raised, and added greatly to the horrors of the scene.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0211.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "But, fortunately for him, just at the last moment Calcraft was set free.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0229.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Mobbs systematically ill-used his wife for a long space of time, and at last cut her throat.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0199.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but in the twenty-seventh George the second the right of presentation was bought by the Crown for ten thousand, five hundred pounds.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0008.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The first person to see Oswald after the assassination was Patrolman M. L. Baker of the Dallas Police Department.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0101.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Throughout both the animal and vegetable kingdoms dwarfed and useless representatives of organs are constantly met with,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0096.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "because of the overwhelming evidence that Oswald was far away from the building by that time.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0106.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Restricting the coverage in this way would avoid unnecessary controversy over the inclusion or exclusion of other officials who are in the order of succession",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0165.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which first appeared in the appropriation of the Department of Justice in nineteen ten under the heading, quote, Miscellaneous Objects, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0010.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "As regards the first, however, Sir James Graham, when Home Secretary in eighteen forty-three,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0030.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "These subordinate chiefs were also rewarded out of the scanty prison rations.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0070.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "whence he passed to a better position under the Crystal Palace Company.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0262.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "whom she was to have married, and in whose company she had left her own lodgings to visit his in Camberwell.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0082.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The middle yard, as far as its limits would permit, was appropriated to felons and transports. The wards here were generally very crowded.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0107.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Meanwhile the absconding clerk had coolly driven to a favorite dining-place in the West End,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0183.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "His manner was generally self-possessed, but his face was marked with \"uneasy earnestness,\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0037.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The oven must be steady, but not so hot as for white bread, nor will the Graham bread be done quite so soon as that made of bolted flour.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0070.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The sentences inflicted in front of Newgate were not limited to hanging.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0043.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and mean nothing more than similarity of environment.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0423.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In eighteen twelve, James Claudius Rich, the British Resident at Baghdad, made the first complete examination of the ruins.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0243.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Only one stayed as long as a half hour, and none had any beverage there.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0109.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The allotment of funds for desirable projects has already begun.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0017.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Attracted by the sound of the sirens, Mrs. Postal stepped out of the box office and walked to the curb.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0015.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but he saw the policeman leave the car, heard three or four shots, and then saw the policeman fall.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0054.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "a maidservant, Sarah Thomas, murdered her mistress, an aged woman, by beating out her brains with a stone.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0067.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "As Oswald, handcuffed, was led from the theatre, he was, according to McDonald, quote,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0436.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "pointing to an aperture for ventilating the cell. On the morning of execution he asked how far it was to the gallows, and was told it was quite close.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0224.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the difficulty was to get a copy of the second key.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0014.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Two days later, quote, some big guy, probably from a high school -- he looked like a tremendous football player, end quote,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0022.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was also easily established that the hat found in the carriage had been bought at Walker's, a hatter's in Crawford Street,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0179.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Hosty did nothing further in connection with the Oswald case until after the assassination. On November one, nineteen sixty-three,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0005.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The terrible spectacle was as demoralizing to the public, for whose admonition it was intended,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0243.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Nevertheless a committee of the House of Commons was appointed in eighteen thirty-one to report upon the whole system of secondary punishments,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0099.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Agent Lawson did the advance work alone from November thirteen to November eighteen, when he was joined by Agent David B. Grant,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0115.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was stated in evidence that the monies obtained by these forgeries amounted to eight thousand pounds or ten thousand pounds,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0053.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and our modern practice has prudently tried to steer between the two extremes, accepting as the best system a judicious combination of both.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0317.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and one warder admitted that he was to have one thousand pounds more paid to him, and to be provided with a passage to Australia.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0178.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and abandoned because of the expense. As to the entire reconstruction of Newgate, nothing had been done as yet.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0213.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Marina Oswald gave as her opinion that the mail-order coupon was in Oswald's handwriting.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0068.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Additional testimony linking Oswald with the point from which the shots were fired",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0014.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "at the time of President Kennedy's assassination.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0128.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "to conduct an additional investigation of Oswald in view of the activities which had led to his arrest.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0277.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The soldiers then?",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0186.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "by the blacksmith in the usual way.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0139.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In spite of the throng, owing to the excellent arrangements made by the sheriffs,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0122.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It should be made clear that the Secret Service will in no way seek to duplicate the intelligence",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0141.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The general solidity of a page is much to be sought for",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0182.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The person in the window was a white man and, quote, looked to me like he was looking straight at the Triple Underpass, end quote, down Elm Street.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0074.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Sometimes a piece is enlarged, sometimes diminished, or even becomes obsolete; sometimes several pieces are consolidated into one;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0036.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "it was hoped that their rulers would hire accommodation in the county prisons, and that the inferior establishments would in course of time disappear.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0139.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "converge toward the conclusion that the nerve fibers, which have been regarded as ultimate elements of nervous tissue,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0122.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was said in last year's Democratic platform,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0189.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The great principles of classification, cleanliness, and employment were closely observed.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0052.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which Howard had eulogized some forty years before.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0283.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "this time Calcraft adding his weight to the body, and the strangulation was completed.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0190.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "\"I have no idea who the sheriffs will get to do the work after me,\" said Foxen, adding that his assistant, Tom Cheshire,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0181.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Cubans would not, however, give him a visa until he had received one from the Soviets, which involved a delay of several months.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0284.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was a special evil of this part of the prison, that the devotional exercises, originally so profitable, had grown into a kind of edifying spectacle,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0196.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "On the other hand, it is urged that all features of the protection of the President and his family should be committed to an elite and independent corps.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0163.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I will now retrace my steps and give some account of the more remarkable murders during that period.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0129.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "while the CIA has the primary responsibility for collecting intelligence overseas to supplement information acquired by the Department of State.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0058.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Secondly, agents are instructed to remove the President as quickly as possible from known or impending danger.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0002.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Warren Commission Report. By The President's Commission on the Assassination of President Kennedy. Chapter four. The Assassin: Part three.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0049.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the structural elements remain, but are profoundly modified to perform totally different functions.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0178.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "We all know that private banking actually exists by virtue of the permission of and regulation by the people as a whole,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0179.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He apparently based his claim for a visa in transit to Russia",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0225.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but after the funeral William Roupell produced another and a later will,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0073.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The walls of the palaces of many of the Assyrian kings were lined with great stone slabs engraved with reliefs and sometimes with the portrait of a king.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0132.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "after absorption into the cells the elements of the starch (or glucose) are, by the living protoplasm, in some unknown way",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0314.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Certain friends of the prisoners were watched, and found to be in communication with these warders,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0281.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Yet their role of protecting the President is so important to the well-being of the country",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0008.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "their especial care.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0064.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When the criminals are tied up and prepared for their fate, this floor suddenly falls down, upon withdrawing the supporters inwards.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0189.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "PRS had received, over a twenty-year period, basic information on some fifty thousand cases;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0006.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and the dissimilarity of its protective functions to most activities of the Department of the Treasury",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0082.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "End quote. As his, quote, principal reason, end quote, for renouncing his citizenship",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0175.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and in eighteen forty-one this was accepted as the almost universally established rule.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0114.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Neither elevator could have been used by Oswald as a means of descent.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0163.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "But nothing has been supplied to the bean save water, carbonic acid, ammonia, potash, lime,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0118.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that the description of the suspect in the Tippit shooting was similar to the description which had been given by Brennan in connection with the assassination.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0205.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "five point six, and six point five seconds.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0296.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Hardwicke, or \"Ralph,\" appealed to Saward in his difficulty",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0084.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "referring to them as experiences that he did not intend to have himself, even though he stated that he had never held a civilian job.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0024.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald replied, quote, I'm going home to get some curtain rods to put in an apartment, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0386.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that no complete reform could be accomplished so long as the prisons were left under the jurisdiction of the local authorities.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0159.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Commission, therefore, does not base its conclusion concerning the identity of the assassin",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0211.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the jail consisted of six cells, frequently so damp that the moisture trickled down the walls; there was not space for air or exercise,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0018.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "moreover, the gross expenditure was increased \"partly from its being considered necessary, as it was a national prison,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0200.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "\"Young England,\" which Oxford had evolved out of his own inflated self-conceit, and which had never any real corporeal existence.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0174.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Their results were negative.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0245.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "one of the equerries. The Queen was untouched, and at first, it is said, hardly realized the danger she had escaped.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0050.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Police reports also fail to reflect any activity on Oswald's part prior to August nine, nineteen sixty-three,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0188.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Among these guns was a thirty-eight Special caliber Smith and Wesson revolver, serial Number V five one zero two one zero,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0183.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and who are in penal or hospital custody are listed only in the general files of PRS,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0010.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "(two) testimony of firearms identification experts establishing the identity of the murder weapon,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0208.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Some years later an eye-witness published a graphic account of one of these scenes.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0087.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It must be admitted that so far but little effort had been made to counteract the evils of indiscriminate association.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0216.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Eventually Holloway was decided upon as a site for the new city prison.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0117.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "is to collect, process, and evaluate information about persons or groups who may be a danger to the President.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0259.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "However, Chief Rowley did not condone the action of the off-duty agents, particularly since it violated a regulation of the Secret Service,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0193.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It was proved that Mrs. Wilson had given Mrs. Soames something peculiar to drink,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0059.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Their victim was a man named Patrick O'Connor, a Custom-House gauger, who had been a suitor of Marie de Roux before she became Mrs. Manning.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0205.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "he received a retaining fee of five pounds, five shillings, with the usual guinea for each job;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0149.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Brennan appeared to revert to his earlier inability to make a positive identification,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0054.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "At that point, direction of the President's treatment was undertaken by Dr. Malcolm O. Perry, who arrived at trauma room one a few moments after the President.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0156.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and told her sister as much when they last met.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0228.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "their harsh and half-cracked voices full of maudlin, besotted sympathy for those about to die.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0295.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The committee seems to have fully realized, even at this early date (eighteen fifteen),",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0064.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "is found now-a-days to be really efficacious. The main recommendations, however, are based upon common sense",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0139.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Solomons, had sold bar gold to the value of one thousand two hundred pounds to certain bullion dealers.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0240.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Then followed sounds more distinct and audible, in which ginger-beer, pies, fried fish, sandwiches, and fruit",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0213.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "would meet our specific criteria, none of them alone. But, it is when you begin adding them up to some degree that you begin to get criteria that, are meaningful.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0064.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Having in mind that in succeeding generations many other problems then undreamed of would become national problems",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0219.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald demonstrated his thinking in connection with his return to the United States by preparing two sets of identical questions of the type which he might have thought",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0042.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Since the vestibule door is only a few feet from the lunchroom door, the man must have entered the vestibule only a second or two before Baker arrived at the top of the stairwell.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0199.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "After a little",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0040.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Men like Mobbs, the miscreant known as \"General Haynau\" on account of his blood-thirstiness, still murdered their wives;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0120.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "by drawing briefs and petitions for his fellows. There was a recognized charge of five shillings per brief,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0043.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "he stated that he was then alone in his efforts on behalf of FPCC, but he attributed his lack of support",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0138.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "this is the tendency to the formation of ugly meandering white lines or \"rivers\" in the page",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0191.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The old enemies of Babylon rejoiced.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0032.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "as it were, into an assemblage of organisms which partake of the characters of both kingdoms and cannot without a certain violence",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0134.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Frazier could easily have been mistaken when he stated that Oswald held the bottom of the bag cupped in his hand with the upper end tucked into his armpit.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0129.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "firing it, with ten rounds.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0156.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "His arrest and conviction cast dismay over the whole gang of receivers, and for a time seriously checked the nefarious traffic.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0305.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The bills were sent as a matter of form to the drawer to have the date added, and the forgery was at once detected.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0166.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "we must make it a national principle that we will not tolerate a large army of unemployed and that we will arrange our national economy",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0010.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "with a few bright exceptions, still deplorable and disgraceful.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0082.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and noted that Oswald's verbal and clerical potential was, quote, outstanding, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0124.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Five of the conspirators, Thistlewood, Ings, Brunt, Davidson, and Tidd, were sentenced to death,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0329.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In common justice to them, it must be admitted that immediate effect was given to all that could be easily carried out.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0295.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This man got up to look for him, and found him hanging from the bars of a neighboring room.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0121.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Detailed formal agreements embodying these arrangements should be worked out between the Secret Service and both of these agencies.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0149.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "to safeguard, define and enforce collective bargaining, and, while retaining fair competition,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0001.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Chronicles of Newgate, Volume two. By Arthur Griffiths. Section fourteen: Newgate notorieties, part one",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0116.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "On August twenty-two, it learned that Oswald had appeared on a radio discussion program on August twenty-one.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0237.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The fees on reception and discharge must be deemed exorbitant, when it is remembered the impoverished class who usually crowded the jail;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0027.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Presidents have made it clear, however, that they did not favor this or any other arrangement which interferes with the privacy of the President and his guests.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0117.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "My father built the moat-wall of the Arachtu canal securely with mortar and bricks.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0128.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Even though Oswald apparently did not express any hostility against the President or Governor Connally,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0169.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He declared that this bullet was fired from the same weapon that fired the test bullets to the exclusion of all other weapons.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0099.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When habited for the day in all except the outer gown, collar, etc., slip on the wrapper again and run down to put the biscuits in the oven.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0201.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Of greater importance,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "His first forgery was the marvelous imitation of the signature of the Hon. Mr. Neville, M.P., who wrote an extremely cramped and curious hand.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0072.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "stating that he had distributed its pamphlets on the streets of Dallas. This information did not reach Agent Hosty in Dallas until June.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0042.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and supposed to accommodate twenty persons. The eight remaining wards were for the common side debtors,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0066.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "\"The new jails,\" as Howard says, \"having pompous fronts, appear like palaces to the lower class of people, and many persons are against them on this account.\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0052.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "yet their type is artistically on a much lower level than Jenson's, and in fact",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0234.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The bedding was scanty; fuel and light had to be purchased out of prisoners' private means; clothing was issued but rarely,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0188.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Sokolow said that although Lee was, quote, presumably disinterested in school subjects he operates on a much higher than average level, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0068.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Another helpful feature of unemployment insurance is the incentive it will give to employers to plan more carefully",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0150.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I'm a Marxist. I became interested about the age of fifteen. From an ideological viewpoint.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0026.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "With this capital he returned to London and set up as a fence.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0240.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I will close this chapter with a brief account of another murder,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0038.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "After hanging the usual time they were taken down, and the machine cleared away in half-an-hour.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0084.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Lawson also evaluated the security hazards at the Trade Mart on November thirteen.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0003.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald at Window",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0320.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "will prove the greatest gain that you could possibly receive, while to Darius and the Persians it will be the severest loss.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0029.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the cold-blooded, calculating atrocity born of self-interest, were still the irresistible incentives to kill.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0118.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that Oswald had told him that he had worked and been married in the Soviet Union.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0055.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and surrounded it with walls the like of which no other city has ever seen.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0103.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The allowance of food was not illiberal,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0108.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "From across the street Callaway yelled, quote, Hey, man, what the hell is going on? End quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0169.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The murder was still fresh in the memory of the populace, and Probert was all but lynched on his way to jail.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0087.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "One word with regard to getting up early in order to give dough a chance for the second rising.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0093.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The plant absorbs also a small amount of kinetic energy, independently of the sunlight, in the form of heat.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0106.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Jails, of which the old prison at Reading was a specimen, were still left intact.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0214.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "As the case must still be well remembered by the present generation, it will be necessary to give here only the briefest summary.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0244.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The decapitation and dismemberment, the bestowal of the remains in various parts of the town, the preservation of the head in spirits of wine,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0038.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Fauntleroy meanwhile lay in Newgate, not herded with other condemned prisoners, as the custom was,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0042.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "A not altogether new crime, however, akin to murder,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0298.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "That of Fauntleroy the banker, in eighteen twenty-four,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0237.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "With Calcraft's method there were undoubtedly many failures, and it was a common custom for him to go below the gallows",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0003.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The facts dealing with the physiology of organisms, the activities associated with that which we call life",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0119.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "from the metamorphosis of morphological units (termed cells in a more general sense than that in which the word \"cells\" was at first employed),",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0048.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which he could bestow on prisoners on release, and so save the better-disposed or the completely destitute from lapsing at once into crime.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0236.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Two of these photographs were taken from the rear of Walker's house.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0107.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "She testified that he responded, quote, As you wish. If you don't want me to come, I won't, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0069.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "where the arrest was made.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0133.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Constant reevaluation of procedures, with attention to special problems and the development of instructions specific to particular trips",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "in those arguments, quote, and make himself come out top dog, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0165.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the visitors were furnished with candles, and they descended eighteen long steps into a vault.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0055.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Like the Bible, it ought to be read again and again.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0007.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "By other acts local authorities were empowered to construct new jails or hire accommodation in the district;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0016.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Bad cases were removed to a cell on the felons' side, and here they were locked in solitary confinement for three days at a time.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0014.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "had embarked on a considerable expenditure in order to provide a model prison for general imitation.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0004.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "No remonstrance was attended to,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0193.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "All of these cries have been heard before.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0025.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Returns laid before the House of Commons showed that six thousand, four hundred thirty-nine persons had been committed to Newgate",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0169.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and one or two men were allowed to mend clothes and make shoes. The rules made by the Secretary of State were hung up in conspicuous parts of the prison;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0181.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "who had been in the habit of taking colchicum for rheumatism. Mrs. Wilson heard then casually from a medical man",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0239.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and although the mutineers spared him, they ill-treated the Chinamen, and cut one badly with knives.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0126.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "we would handle it in due course, in accord with the whole context of the investigation. End quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0219.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It would be incorrect, however, to believe that those aspects of Lee's personality which were observed in New York",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0204.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "with three Secret Service agents, accompanied President Kennedy's body on the forty-five-minute automobile trip from Andrews Air Force Base to the hospital.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0235.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "were places set apart for skittles, fives, and tennis, which strangers frequented as any other place of public amusement.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0189.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "On the Monroe Silent Reading Test, Lee's score indicated no retardation in reading speed and comprehension;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0031.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that punishment must be reformatory as well as deterrent.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0086.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "of \"poor and needy prisoners committed to the common jail for felony and other misdemeanors, who many times perish before their trial;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0120.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Robson was found guilty, and sentenced to two terms of transportation, one for twenty and one for fourteen years.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0277.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but just open (eighteen sixteen), the regular employment of prisoners had never yet been accepted as a principle in the metropolitan prisons.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0232.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Disturbances were frequent, owing to the riotous conduct of intoxicated women.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0185.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The answer to this demand was the Federal Reserve System.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0130.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Shortly thereafter, less than eighteen months after his defection, about six weeks before he met Marina Prusakova,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0105.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "In Quigley's judgment,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0070.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Dr. Clark, who most closely observed the head wound,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0212.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It also dealt with the fear of the Castro regime that such a policy might result in its abandonment by the Soviet Union.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0217.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "As Tippit reached the left front wheel the man pulled out a revolver and fired several shots.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0148.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "A watch was set on Burnett, who was followed to the shop of one Buncher, a butcher in Strutton Ground.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0148.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that a more formal statement of assigned responsibilities, supplemented in each case to reflect the peculiar conditions of each Presidential trip",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0310.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which had long been admitted as indispensable, and had never as yet been properly obtained.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0017.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He distributed literature in downtown New Orleans on August nine, nineteen sixty-three,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0188.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "that the jails attached to corporate jurisdictions continue to be the fruitful sources",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0122.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The prisoner mentioned above was continually persecuted by trials of this kind.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0183.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The relative freshness of the fibers is strong evidence that they were caught on the rifle on the morning of the assassination or during the preceding evening.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0215.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "these figures suggest that the agents of the Secret Service are substantially overworked.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0079.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The unfortunate man survived till he landed, but died in Guy's Hospital.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0137.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and be laid down as \"reserve starch\" in the cells of root or stem or elsewhere.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0012.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The base station replied, quote, They have been notified, end quote,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0118.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He built well the quays along the opposite shore of the Euphrates, but he did not finish all his work,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0076.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It is but a decent respect due to the wisdom, the integrity and the patriotism of the legislative body,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0239.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The execution took place a week or two later, in the presence of such a crowd as had not been seen near Newgate for years.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0031.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "had curtains and curtain rods, and that Oswald had never discussed the subject with her.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0052.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Both systems came to us from the United States. The difference was really more in degree than in principle,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0157.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "One curious instance of a suicide carried out under the most adverse and extraordinary circumstances may be quoted.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0210.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Meanwhile the convener or sheriff was in despair, expecting that, failing the executioner, he would have to do the job himself.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0128.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Based on that training, his basic knowledge in sight manipulation and trigger squeeze and what not, I would say that he would be capable of sighting that rifle in well,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0131.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "As a result Oswald was not hired.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0097.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and not the least of the good services rendered by the new inspectors was their inquiry into the status of these unfortunate people, and their recommendation to improve it.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0148.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "This was not strong enough to carry him, and he fell through.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0084.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Murder of the President has never been covered by Federal law, however, so that once it became reasonably clear that the killing was the act of a single person,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0300.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and the establishment of municipal institutions upon a proper footing,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0053.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "there was certainly nothing in it which indicated cruel cunning or deliberate truculence.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0446.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "There lie the ruins of the famous temple of Esagil, sacred to Marduk.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0246.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and District Attorney Henry M. Wade both testified that they saw it later that day.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0098.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "There! there! I see the Lamb of God! Oh! how happy! Oh! this is happy!",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0113.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Refusing to admit that he could only get work as a greaser,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0011.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "One out of every five Presidents since eighteen sixty-five has been assassinated;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0132.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "except the forgery of wills and powers of attorney.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0249.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Every word he uttered was said with consideration, and sometimes with a long pause,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0098.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The history of Presidential protection shows growing recognition over the years that the job must be done by able, dedicated,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0029.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "nothing but beating hemp and pulling oakum and pounding bricks -- no work but what was tedious, unusual.\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0008.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "in deciding whether Lee Harvey Oswald was present at this window at the time of the assassination.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0186.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "when it was transported from New Orleans, and November twenty-two, the day of the assassination.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0025.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "or from which it derives assistance and support.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0336.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Webster's devices for disposing of the body of her victim will call to mind those of Theodore Gardelle,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0152.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald studied Marxism after he joined the Marines and his sympathies in that direction and for the Soviet Union appear to have been widely known,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0166.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "While Courvoisier opened the shutters, the housemaid, approaching the bed, saw that the pillow was saturated with blood.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0062.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "(c) who express or have expressed strong or violent anti-U.S. sentiments",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0144.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Oswald's departure from building.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0202.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Its sworn members, known only to Oxford, and all of them mere shadows,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0236.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "She last saw him in the parking lot directly behind the service station.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0012.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Atop this carton was a small carton marked \"Rolling Readers,\" measuring approximately thirteen by nine by eight inches.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0033.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "of his concomitant hatred of the United States, which was most clearly expressed in his November twenty-six,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0084.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Bake from twenty to twenty-five minutes in a quick oven, turning the pan around once, quickly and lightly.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0133.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Soon after, on October one, nineteen sixty-three,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0167.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but it will protect the actual value and earning power of properties now owned by thousands of investors",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0063.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "It is only fair to Mr. Cotton to add that, according to his own journal, he was unremitting in his attentions to convicts who were actually cast for death,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0016.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I have shown in a previous chapter what Newgate was at this period, despite a vast expenditure and boasted efforts to introduce reforms.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0045.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The Central Criminal Court was crowded to suffocation.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0026.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "One half cup of Indian meal. One half cup of molasses. Two teaspoonfuls of salt. Soda, the size of a pea.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0093.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "where the cash was transferred from the carpet-bag to a portmanteau.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0246.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "They used their own tools, and this without any dangerous consequences as regards facilitating the escape of others,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0407.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "who generally attended the prison services.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0184.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "When Oswald came in she said, quote, Oh, you are in a hurry, end quote, but Oswald did not respond.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0077.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "offering for sale a small cameo engraved with a helmeted head of a Greek type.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0110.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "However, the result in distributed food is the same in the plant and in the animal.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0202.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Calcraft's emoluments were a guinea per week, and an extra guinea for every execution.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0079.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "sister of the man with whom Oswald drove to work -- Buell Wesley Frazier.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0163.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and of which fewer still would believe that the original is to be found in this enlightened and happy country.\"",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0064.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Daniel Powers, another marine who was stationed with Oswald for part of his marine career,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0283.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and denied admission to the \"charity wards,\" which partook of all the benefits of bequests and donations to poor debtors.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0128.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "and even in that case should have maintained his ideal very inefficiently, inasmuch as only two limbs, instead of four, are represented?",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0129.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The employer who turns away from impartial agencies of peace,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0275.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "but it was proved that the pistol was not loaded with ball,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0080.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The text, without another word, is enough to raise the wildest passions of the audience",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0207.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Although Chief Rowley does not complain about the pay scale for Secret Service agents,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0042.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "so that men in the most awful situation, daily expecting to be hanged,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0110.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He said nothing, but began to feel uneasy when he found that Cook's betting-book was missing, and that Palmer put it forward",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0065.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "There he devoted himself to the circulation of forged notes. He was also anxious to do business in watches,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0049.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Their perpetrators were charged with high treason, but met with merciful clemency as irresponsible beings.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0133.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Even when the bubble burst Redpath, who had lived at the rate of twenty thousand a year,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0012.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "she realizes that she is bound on the long journey across the desert. Hour after hour she bears you over the hard monotonous plain.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0186.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Behind the skirting board several of his lordship's rings were discovered;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0075.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "He saw certain rooms fill up, and yet took no steps to open others that were locked up and empty.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0143.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "\"Money Moses\" had received the stolen gold-dust from Moss' father-in-law, Davis, or Isaacs, who was never arrested,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0171.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "moreover, the instruments, poker and chisel, by which they had no doubt been effected,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0140.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "At the New Prison, Clerkenwell, which had become the principal reception jail of Middlesex, and so took all the untried,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0253.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "the signal for the commencement of obscene talk, revelry, and violence.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0107.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "They saw a man coming south on Patton with a revolver held high in his right hand. According to Callaway, the man crossed to the west side of Patton.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0085.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The eyes are suggestive of the Semitic; the nose is of the Greek type;",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0198.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "I cannot find that Calcraft was sworn in when appointed, or any exact information when the old forbidding ceremony ceased to be practiced.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0166.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "While it was difficult to determine exactly when the police sealed off the building,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0120.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "Guinyard said, quote, I told them that was him right there. I pointed him out right there, end quote.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0207.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "The suspect was described as a, quote,",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0219.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "While one stood over the fire with the papers, another stood with lighted torch to fire the house.",
+  "language": "en"
+ },
+ {
+  "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0053.wav",
+  "dataset": "LJSpeech",
+  "task": "ljspeech-asr",
+  "instruction": "Provide a verbatim transcription of this audio clip.",
+  "output": "which advise it of potential threats immediately before the visit of the President to their community.",
+  "language": "en"
+ }
+]

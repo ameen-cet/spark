@@ -1,0 +1,15 @@
+2026-09-28 23:31:28 | INFO | loaded checkpoints/spark-360m-s1deep-stage2.safetensors | decoder HuggingFaceTB/SmolLM2-360M d_out=960 | device cuda | params 463.00M
+2026-09-28 23:31:28 | INFO | [librispeech] 2620 utterances from eval_new_mls_lj.json
+2026-09-29 00:11:38 | INFO | [librispeech] all   WER   2.94  (utts 2620, chunks 2835)
+2026-09-29 00:11:38 | INFO | [librispeech] le16s WER   2.80  (utts 2423, chunks 2423)
+2026-09-29 00:11:38 | INFO | [librispeech] gt16s WER   3.49  (utts 197, chunks 412)
+2026-09-29 00:11:39 | INFO | [librispeech] saved results/s1deep_stage2_360m/spark_joint/asr_librispeech_chunk.json (2411s)
+2026-09-29 00:11:39 | INFO | [mls] 3769 utterances from mls_test_full.json
+2026-09-29 02:00:12 | INFO | [mls] all   WER  15.41  (utts 3769, chunks 5197)
+2026-09-29 02:00:12 | INFO | [mls] gt16s WER  16.44  (utts 1428, chunks 2856)
+2026-09-29 02:00:12 | INFO | [mls] le16s WER  14.55  (utts 2341, chunks 2341)
+2026-09-29 02:00:12 | INFO | [mls] saved results/s1deep_stage2_360m/spark_joint/asr_mls_chunk.json (6513s)
+2026-09-29 02:00:12 | INFO | [ljspeech] 524 utterances from eval_new_mls_lj.json
+2026-09-29 02:09:51 | INFO | [ljspeech] all   WER   2.37  (utts 524, chunks 524)
+2026-09-29 02:09:51 | INFO | [ljspeech] le16s WER   2.37  (utts 524, chunks 524)
+2026-09-29 02:09:51 | INFO | [ljspeech] saved results/s1deep_stage2_360m/spark_joint/asr_ljspeech_chunk.json (579s)
