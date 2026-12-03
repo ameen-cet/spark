@@ -1,0 +1,16 @@
+[
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "asr"},
+ {"model": "SPARK-360M stage 1 (ASR only)", "id": "asr"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "speech_content"},
+ {"model": "SPARK-360M single-stage", "id": "speech_content"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "speech_content_open"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "speech_gender"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "emotion_angry"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "emotion_happy"},
+ {"model": "SPARK-360M single-stage", "id": "emotion_happy"},
+ {"model": "SPARK-360M single-stage", "id": "emotion_sad"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "open_bells"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "scene_rain_bg"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "music_guitar"},
+ {"model": "SPARK-360M stage 2 (S1-deep)", "id": "music_flute"}
+]

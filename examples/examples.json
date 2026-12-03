@@ -1,0 +1,13 @@
+[
+ {"id": "asr", "capability": "Speech recognition", "audio": "speech_librispeech_1089-134686-0000.flac", "question": "Write down exactly what the speaker says in this recording.", "reference": "HE HOPED THERE WOULD BE STEW FOR DINNER TURNIPS AND CARROTS AND BRUISED POTATOES AND FAT MUTTON PIECES TO BE LADLED OUT IN THICK PEPPERED FLOUR FATTENED SAUCE"},
+ {"id": "speech_content", "capability": "Spoken-content understanding", "audio": "speech_librispeech_1089-134686-0000.flac", "question": "What food does the speaker mention?", "choices": ["Fish soup", "Stew with turnips and carrots", "Roast chicken", "Fruit salad"], "reference": "Stew with turnips and carrots"},
+ {"id": "speech_content_open", "capability": "Spoken-content understanding", "audio": "speech_librispeech_1089-134686-0000.flac", "question": "What is the speaker hoping for?", "reference": "Stew for dinner"},
+ {"id": "speech_gender", "capability": "Speaker attributes", "audio": "speech_librispeech_1089-134686-0000.flac", "question": "What is the gender of the speaker?", "choices": ["Male", "Female"], "reference": "Male"},
+ {"id": "emotion_angry", "capability": "Emotion recognition", "audio": "emotion_cremad_angry.wav", "question": "What emotion does the speaker express?", "choices": ["Happy", "Sad", "Angry", "Neutral"], "reference": "Angry"},
+ {"id": "emotion_happy", "capability": "Emotion recognition", "audio": "emotion_cremad_happy.wav", "question": "What emotion does the speaker express?", "choices": ["Happy", "Sad", "Angry", "Neutral"], "reference": "Happy"},
+ {"id": "emotion_sad", "capability": "Emotion recognition", "audio": "emotion_cremad_sad.wav", "question": "What emotion does the speaker express?", "choices": ["Happy", "Sad", "Angry", "Neutral"], "reference": "Sad"},
+ {"id": "open_bells", "capability": "Sound description (open-ended)", "audio": "sound_esc50_church_bells_1-13571-A-46.wav", "question": "What main event is happening in the audio?", "reference": "Church bells ringing"},
+ {"id": "scene_rain_bg", "capability": "Sound description (open-ended)", "audio": "sound_esc50_rain_1-17367-A-10.wav", "question": "What sounds can be heard in the background?", "reference": "Rain"},
+ {"id": "music_guitar", "capability": "Instrument recognition", "audio": "music_nsynth_guitar_acoustic_010-066-100.wav", "question": "Which instrument is being played?", "choices": ["Acoustic guitar", "Flute", "Piano", "Violin"], "reference": "Acoustic guitar"},
+ {"id": "music_flute", "capability": "Instrument recognition", "audio": "music_nsynth_flute_acoustic_002-077-100.wav", "question": "Which instrument is being played?", "choices": ["Acoustic guitar", "Flute", "Piano", "Violin"], "reference": "Flute"}
+]

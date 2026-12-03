@@ -1,0 +1,140 @@
+[
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "asr",
+  "prompt": "Write down exactly what the speaker says in this recording.",
+  "output": "he hoped there would be stew for dinner turnips and carrots and bruised potatoes and fat mutton pieces to be ladled out in thick peppered flour fattened sauce"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "speech_content",
+  "prompt": "What food does the speaker mention?\nA. Fish soup\nB. Stew with turnips and carrots\nC. Roast chicken\nD. Fruit salad",
+  "output": "B. Stew with turnips and carrots"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "speech_content_open",
+  "prompt": "What is the speaker hoping for?",
+  "output": "A stew for dinner."
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "speech_gender",
+  "prompt": "What is the gender of the speaker?\nA. Male\nB. Female",
+  "output": "A. Male"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "emotion_angry",
+  "prompt": "What emotion does the speaker express?\nA. Happy\nB. Sad\nC. Angry\nD. Neutral",
+  "output": "C. Angry"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "emotion_happy",
+  "prompt": "What emotion does the speaker express?\nA. Happy\nB. Sad\nC. Angry\nD. Neutral",
+  "output": "A. Happy"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "emotion_sad",
+  "prompt": "What emotion does the speaker express?\nA. Happy\nB. Sad\nC. Angry\nD. Neutral",
+  "output": "A. Happy"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "open_bells",
+  "prompt": "What main event is happening in the audio?",
+  "output": "A church bell is ringing, indicating a timekeeping or ceremonial function."
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "scene_rain_bg",
+  "prompt": "What sounds can be heard in the background?",
+  "output": "The sound of rain falling, possibly accompanied by thunder or wind."
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "music_guitar",
+  "prompt": "Which instrument is being played?\nA. Acoustic guitar\nB. Flute\nC. Piano\nD. Violin",
+  "output": "A. Acoustic guitar"
+ },
+ {
+  "model": "SPARK-360M stage 2 (S1-deep)",
+  "id": "music_flute",
+  "prompt": "Which instrument is being played?\nA. Acoustic guitar\nB. Flute\nC. Piano\nD. Violin",
+  "output": "B. Flute"
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "asr",
+  "prompt": "Write down exactly what the speaker says in this recording.",
+  "output": ""
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "speech_content",
+  "prompt": "What food does the speaker mention?\nA. Fish soup\nB. Stew with turnips and carrots\nC. Roast chicken\nD. Fruit salad",
+  "output": "B. Stew with turnips and carrots"
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "speech_content_open",
+  "prompt": "What is the speaker hoping for?",
+  "output": ""
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "speech_gender",
+  "prompt": "What is the gender of the speaker?\nA. Male\nB. Female",
+  "output": ". The speaker uses a female voice and speaks in a higher pitch. The answer is B. Female."
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "emotion_angry",
+  "prompt": "What emotion does the speaker express?\nA. Happy\nB. Sad\nC. Angry\nD. Neutral",
+  "output": "B. Sad"
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "emotion_happy",
+  "prompt": "What emotion does the speaker express?\nA. Happy\nB. Sad\nC. Angry\nD. Neutral",
+  "output": "A. Happy"
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "emotion_sad",
+  "prompt": "What emotion does the speaker express?\nA. Happy\nB. Sad\nC. Angry\nD. Neutral",
+  "output": "B. Sad"
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "open_bells",
+  "prompt": "What main event is happening in the audio?",
+  "output": ""
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "scene_rain_bg",
+  "prompt": "What sounds can be heard in the background?",
+  "output": ""
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "music_guitar",
+  "prompt": "Which instrument is being played?\nA. Acoustic guitar\nB. Flute\nC. Piano\nD. Violin",
+  "output": "B. Flute"
+ },
+ {
+  "model": "SPARK-360M single-stage",
+  "id": "music_flute",
+  "prompt": "Which instrument is being played?\nA. Acoustic guitar\nB. Flute\nC. Piano\nD. Violin",
+  "output": "B. Flute"
+ },
+ {
+  "model": "SPARK-360M stage 1 (ASR only)",
+  "id": "asr",
+  "prompt": "Write down exactly what the speaker says in this recording.",
+  "output": "he hoped there would be stew for dinner turnips and carrots and bruised potatoes and fat mutton pieces to be ladled out in thick peppered flour fattened sauce"
+ }
+]

@@ -17,6 +17,7 @@ SPARK-AQA training data will be released after the paper is accepted.
 | `data/` | Benchmark metadata and ASR manifests (audio paths use `$MMAU_ROOT` and similar variables, see below) |
 | `checkpoints/` | Weights (downloaded separately, see `checkpoints/README.md`) and `SHA256SUMS` |
 | `logs/` | Logs and per-item predictions of the evaluation runs of exactly these checkpoints |
+| `infer.py`, `examples/` | Ask the model about one audio file; example clips with the models' answers |
 
 ## Checkpoints
 
@@ -77,6 +78,19 @@ Download each test set from its official source and point a variable at it:
 | `LIBRISPEECH_ROOT` | LibriSpeech (`test-clean/` inside it) |
 | `MLS_ROOT` | Multilingual LibriSpeech English, Opus version (`test/` inside it) |
 | `LJSPEECH_ROOT` | LJSpeech-1.1 (`wavs/` inside it); the held-out utterances are listed in `data/asr_ljspeech_heldout.json` |
+
+## Quick start: ask about one audio file
+
+```bash
+python infer.py --checkpoint checkpoints/spark-360m-s1deep-stage2.safetensors \
+    --audio examples/audio/emotion_cremad_angry.wav \
+    --question "What emotion does the speaker express?" --choices Happy Sad Angry Neutral
+```
+
+Leave out `--choices` for an open question, or ask *"Transcribe what is said in this
+audio."* for speech recognition. [`examples/`](examples/README.md) shows the
+models' answers on speech, emotion, sound and music clips. Those examples are
+cherry-picked (only correct answers are shown); accuracy is in `logs/`.
 
 ## Evaluation
 
