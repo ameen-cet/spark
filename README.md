@@ -132,8 +132,9 @@ its outputs; the evaluator itself is unmodified.
 ### Protocol details
 
 - The prompt is `[audio][SEP][question + lettered options]`; up to 50 new tokens for
-  multiple-choice questions and 128 for open-ended MMAU-Pro questions. The option
-  letter is stripped from the answer before matching.
+  multiple-choice questions and 128 for open-ended MMAU-Pro questions. The model
+  usually answers as `A. twelve`; the leading `A.` is removed and only `twelve` is
+  scored with `string_match`, so the letter itself is never checked.
 - Audio is cut to the first 16 s, the length the model was trained on, and the model
   is given the true audio length (no zero padding). Items with several clips are
   joined with 2 s of silence, as in training.
