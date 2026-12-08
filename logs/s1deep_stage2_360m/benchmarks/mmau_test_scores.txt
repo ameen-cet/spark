@@ -1,0 +1,43 @@
+****************************************
+Total Accuracy: 59.22% (5330/9000)
+No prediction count: 66
+****************************************
+Task-wise Accuracy:
+- speech: 47.20% (1416/3000)
+- sound: 63.80% (1914/3000)
+- music: 66.67% (2000/3000)
+****************************************
+Difficulty-wise Accuracy:
+- medium: 64.81% (3262/5033)
+- easy: 58.87% (1185/2013)
+- hard: 45.19% (883/1954)
+****************************************
+Sub-category-wise Accuracy:
+- Phonemic Stress Pattern Analysis: 38.79% (225/580)
+- Temporal Reasoning: 40.52% (201/496)
+- Phonological Sequence Decoding: 53.33% (248/465)
+- Acoustic Scene Reasoning: 55.63% (252/453)
+- Sound-Based Event Recognition: 75.50% (342/453)
+- Eco-Acoustic Knowledge: 75.34% (333/442)
+- Event-Based Sound Reasoning: 75.69% (330/436)
+- Acoustic Source Inference: 67.37% (287/426)
+- Temporal Event Reasoning: 40.25% (161/400)
+- Rhythm and Tempo Understanding: 71.68% (281/392)
+- Ambient Sound Interpretation: 53.59% (209/390)
+- Melodic Structure Interpretation: 76.80% (288/375)
+- Emotion State summarisation: 38.59% (142/368)
+- Harmony and Chord Progressions: 56.95% (209/367)
+- Musical Texture Interpretation: 80.00% (280/350)
+- Musical Genre Reasoning: 58.86% (186/316)
+- Instrumentation: 79.55% (249/313)
+- Dissonant Emotion Interpretation: 77.63% (236/304)
+- Event-Based Knowledge Retrieval: 39.58% (112/283)
+- Emotional Tone Interpretation: 84.39% (227/269)
+- Counting: 31.73% (79/249)
+- Multi Speaker Role Mapping: 46.78% (109/233)
+- Conversational Fact Retrieval: 55.78% (111/199)
+- Key highlight Extraction: 67.20% (127/189)
+- Emotion Flip Detection: 20.77% (27/130)
+- Lyrical Reasoning: 61.11% (55/90)
+- Socio-cultural Interpretation: 75.00% (24/32)
+****************************************

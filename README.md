@@ -38,15 +38,22 @@ Free generation with greedy decoding; MMAU and MMAR scored with the official MMA
 `string_match`, MMSU by resolving the answer to an option (accuracy, %). WER in %
 (lower is better). Each number is read from the log in `logs/`.
 
-| Model | MMAU test-mini | MMAR | MMSU | LibriSpeech test-clean | MLS English | LJSpeech held-out |
-|---|---|---|---|---|---|---|
-| single-stage | 59.20 | 32.60 | 41.18 | – | – | – |
-| S1-deep, stage 1 | – | – | – | 2.45 | 12.61 | 2.33 |
-| S1-deep, stage 2 | 59.00 | 34.30 | 41.72 | 2.94 | 15.41 | 2.37 |
+| Model | MMAU test-mini | MMAU test | MMAR | MMSU | LibriSpeech test-clean | MLS English | LJSpeech held-out |
+|---|---|---|---|---|---|---|---|
+| single-stage | 59.20 | 58.17 | 32.60 | 41.18 | – | – | – |
+| S1-deep, stage 1 | – | – | – | – | 2.45 | 12.61 | 2.33 |
+| S1-deep, stage 2 | 59.00 | 59.22 | 34.30 | 41.72 | 2.94 | 15.41 | 2.37 |
+
+MMAU test by category (sound / music / speech): single-stage 64.90 / 65.80 / 43.80,
+S1-deep stage 2 63.80 / 66.67 / 47.20.
 
 The benchmark logs also contain TREA (temporal reasoning) scores, which the paper does
-not report. MMAU test (9,000 questions) has no public labels: `logs/*/benchmarks/mmau_test_predictions.json`
-is the leaderboard submission file. MMAU-Pro predictions are in
+not report. MMAU test (9,000 questions) has no public labels. We scored
+`logs/*/benchmarks/mmau_test_predictions.json` on the official MMAU evaluation server
+([sonalkum/MMAU-Eval](https://huggingface.co/spaces/sonalkum/MMAU-Eval)); its full output,
+with difficulty and sub-category scores, is `logs/*/benchmarks/mmau_test_scores.txt`.
+The server reads the `model_prediction` field; in the S1-deep file this field is named
+`model_output`, so rename it before submitting. MMAU-Pro predictions are in
 `logs/*/benchmarks/mmau_pro_predictions.parquet`; score them with the official
 evaluator (below).
 
