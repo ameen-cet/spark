@@ -1,0 +1,72 @@
+{
+  "mmau_mini": {
+    "n": 1000,
+    "sound": 65.76576576576576,
+    "speech": 43.24324324324324,
+    "music": 67.96407185628742,
+    "average": 59.0,
+    "letter_match": {
+      "sound": 65.46546546546547,
+      "speech": 42.94294294294294,
+      "music": 67.96407185628742,
+      "average": 58.8
+    },
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmau_test": {
+    "n": 9000,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmar": {
+    "mix-music-speech": 47.5609756097561,
+    "mix-sound-music": 36.36363636363637,
+    "mix-sound-music-speech": 41.666666666666664,
+    "mix-sound-speech": 33.48623853211009,
+    "music": 33.980582524271846,
+    "sound": 27.87878787878788,
+    "speech": 34.35374149659864,
+    "average": 34.3,
+    "letter_match": {
+      "mix-sound-speech": 33.48623853211009,
+      "speech": 34.35374149659864,
+      "sound": 27.87878787878788,
+      "music": 35.922330097087375,
+      "mix-music-speech": 48.78048780487805,
+      "mix-sound-music": 36.36363636363637,
+      "mix-sound-music-speech": 41.666666666666664,
+      "average": 34.8
+    },
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmsu": {
+    "Perception/Paralinguistics": 32.57425742574257,
+    "Perception/Phonology": 33.903743315508024,
+    "Perception/Semantics": 23.62204724409449,
+    "Perception/average": 30.852713178294575,
+    "Reasoning/Paralinguistics": 40.59701492537314,
+    "Reasoning/Phonology": 55.68065506653019,
+    "Reasoning/Semantics": 55.05415162454874,
+    "Reasoning/average": 53.30578512396694,
+    "overall": 41.72,
+    "unresolved_answers": 46,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "trea": {
+    "count": 20.5,
+    "duration": 27.5,
+    "order": 35.5,
+    "unresolved_answers": 0,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmau_pro": {
+    "n": 5305,
+    "note": "scored by the official evaluator (run_benchmarks.sh)",
+    "errors": 0,
+    "protocol": "generate"
+  }
+}

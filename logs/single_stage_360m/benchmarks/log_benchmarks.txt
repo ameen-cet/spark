@@ -1,0 +1,7 @@
+2026-09-14 23:45:24 | INFO | loaded checkpoints/spark-360m-single-stage.safetensors | decoder HuggingFaceTB/SmolLM2-360M d_out=960 | device cuda | params 463.00M
+2026-09-14 23:49:46 | INFO | [generate/mmau_mini] {"n": 1000, "sound": 67.87, "speech": 42.04, "music": 67.66, "average": 59.2, "errors": 0, "protocol": "generate"}  (262s)
+2026-09-15 00:28:34 | INFO | [generate/mmau_test] {"n": 9000, "errors": 0, "protocol": "generate"}  (2329s)
+2026-09-15 00:35:21 | INFO | [generate/mmar] {"mix-music-speech": 36.59, "mix-sound-music": 27.27, "mix-sound-music-speech": 41.67, "mix-sound-speech": 30.73, "music": 30.1, "sound": 30.3, "speech": 35.37, "average": 32.6, "errors": 0, "protocol": "generate"}  (407s)
+2026-09-15 00:59:29 | INFO | [generate/mmsu] {"Perception/Paralinguistics": 32.28, "Perception/Phonology": 31.98, "Perception/Semantics": 30.08, "Perception/average": 31.63, "Reasoning/Paralinguistics": 35.22, "Reasoning/Phonology": 54.45, "Reasoning/Semantics": 53.52, "Reasoning/average": 51.36, "overall": 41.18, "unresolved_answers": 92, "errors": 0, "protocol": "generate"}  (1448s)
+2026-09-15 01:01:26 | INFO | [generate/trea] {"count": 24.0, "duration": 26.0, "order": 33.5, "unresolved_answers": 0, "errors": 0, "protocol": "generate"}  (116s)
+2026-09-15 01:46:16 | INFO | [generate/mmau_pro] {"n": 5305, "note": "scored by the official evaluator (run_benchmarks.sh)", "errors": 0, "protocol": "generate"}  (2690s)

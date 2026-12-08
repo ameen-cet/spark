@@ -1,0 +1,4219 @@
+{
+ "set": "ljspeech",
+ "mode": "chunk",
+ "checkpoint": "checkpoints/spark-360m-s1deep-stage2.safetensors",
+ "per_group": {
+  "all": {
+   "WER": 2.3664037329185645,
+   "sub": 1.4109543384068437,
+   "dele": 0.6999222308632375,
+   "ins": 0.2555271636484835,
+   "utterances": 524,
+   "chunks": 524,
+   "words": 9001
+  },
+  "le16s": {
+   "WER": 2.3664037329185645,
+   "sub": 1.4109543384068437,
+   "dele": 0.6999222308632375,
+   "ins": 0.2555271636484835,
+   "utterances": 524,
+   "chunks": 524,
+   "words": 9001
+  }
+ },
+ "results": [
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0107.wav",
+   "duration_s": 8.35,
+   "n_chunks": 1,
+   "reference": "He testified that he had felt the sergeant had a grudge against him and that he had unsuccessfully sought a transfer from the sergeant's unit.",
+   "hypothesis": "He testified that he had felt the sergeant had a grudge against him and that he had unsuccessfully sought a transfer from the sergeant's unit.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0146.wav",
+   "duration_s": 7.44,
+   "n_chunks": 1,
+   "reference": "I shall seek assurances of the making and maintenance of agreements, which can be mutually relied upon,",
+   "hypothesis": "I shall seek assurances of the making and maintenance of agreements which can be mutually relied upon",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0043.wav",
+   "duration_s": 9.69,
+   "n_chunks": 1,
+   "reference": "and hence so unfamiliar that to most people the comparison made will mean little in terms of ordinary green flowering plants and common vertebrate animals.",
+   "hypothesis": "and hence so unfamiliar that to most people the comparison made will mean little in terms of ordinary green flowering plants and common vertebrate animals.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ024-0080.wav",
+   "duration_s": 8.04,
+   "n_chunks": 1,
+   "reference": "Our difficulty with the Court today rises not from the Court as an institution but from human beings within it.",
+   "hypothesis": "Our difficulty with the court today rises not from the court as an institution but from human beings within it.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0150.wav",
+   "duration_s": 5.89,
+   "n_chunks": 1,
+   "reference": "The Dallas police radio log reflects that Chief of Police Curry reported the shooting of the President",
+   "hypothesis": "The Dallas police radio log reflects that Chief of Police Curry reported the shooting of the President",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0079.wav",
+   "duration_s": 5.89,
+   "n_chunks": 1,
+   "reference": "Nevertheless the gains of trade and industry, as a whole, have been substantial.",
+   "hypothesis": "nevertheless the gains of trade and industry as a whole have been substantial.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0129.wav",
+   "duration_s": 9.03,
+   "n_chunks": 1,
+   "reference": "Sooner or later the starch grains are changed into a kind of sugar (glucose), which, unlike starch, dissolves in the sap",
+   "hypothesis": "ssooner or later the starch grains are changed into a kind of sugar, glucose, which, unlike starch, dissolves in the sap",
+   "wer": 0.047619047619047616
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0128.wav",
+   "duration_s": 9.98,
+   "n_chunks": 1,
+   "reference": "it is not a real gain, for the modern printer throws the gain away by putting inordinately wide spaces between his lines, which, probably,",
+   "hypothesis": "It is not a real gain for the modern printer throws the gain away by putting inordinately wide spaces between his lines, which, probably,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0269.wav",
+   "duration_s": 8.41,
+   "n_chunks": 1,
+   "reference": "and offered him half the booty if he would give full information as to the transactions and correspondence of his late employers.",
+   "hypothesis": "and offered him half the booty if he would give full information as to the transactions and correspondence of his late employers.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0076.wav",
+   "duration_s": 8.66,
+   "n_chunks": 1,
+   "reference": "Handwriting experts from the FBI and the Treasury Department testified that the writing on the mail-order form was that of Lee Harvey Oswald.",
+   "hypothesis": "handwriting experts from the FBI and the Treasury Department testified that the writing on the mail order form was that of Lee Harvey Oswald.",
+   "wer": 0.08695652173913043
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0070.wav",
+   "duration_s": 3.46,
+   "n_chunks": 1,
+   "reference": "Bit of soda as large as a pea, dissolved in hot water.",
+   "hypothesis": "bit of soda as large as a pea dissolved in hot water;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0164.wav",
+   "duration_s": 4.05,
+   "n_chunks": 1,
+   "reference": "sheep or horse stealing, and stealing in a dwelling-house.",
+   "hypothesis": "sheep or horse stealing, and stealing in a dwelling-house.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0206.wav",
+   "duration_s": 5.1,
+   "n_chunks": 1,
+   "reference": "again at twelve:forty-eight p.m., and again at twelve:fifty-five p.m.",
+   "hypothesis": "again at twelve:forty-eight p.m., and again at twelve:fifty-five p.m.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0011.wav",
+   "duration_s": 5.73,
+   "n_chunks": 1,
+   "reference": "When one of these ships is under construction and the steel frames have been set in the keel,",
+   "hypothesis": "When one of these ships is under construction, and the steel frames have been set in the keel,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0265.wav",
+   "duration_s": 8.67,
+   "n_chunks": 1,
+   "reference": "although in the long run mercy generally prevailed, and very few capitally convicted for crimes less than murder actually suffered.",
+   "hypothesis": "although in the long run mercy generally prevailed, and very few capitally convicted for crimes less than murder actually suffered.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0244.wav",
+   "duration_s": 7.9,
+   "n_chunks": 1,
+   "reference": "Long before the assassination he expressed his hatred for American society and acted in protest against it.",
+   "hypothesis": "Long before the assassination he expressed his hatred for American society and acted in protest against it.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0161.wav",
+   "duration_s": 6.21,
+   "n_chunks": 1,
+   "reference": "This shirt was also composed of dark blue, gray- black and orange-yellow cotton fibers.",
+   "hypothesis": "This shirt was also composed of dark blue, gray black, and orange-yellow cotton fibers.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0233.wav",
+   "duration_s": 6.56,
+   "n_chunks": 1,
+   "reference": "behind the Presidential follow-up car at the time of the shooting and signaled for it to move in closer.",
+   "hypothesis": "behind the Presidential follow-up car at the time of the shooting and signaled for it to move in closer.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0135.wav",
+   "duration_s": 2.64,
+   "n_chunks": 1,
+   "reference": "ran up and said that the President had been shot.",
+   "hypothesis": "ran up and said that the President had been shot.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0045.wav",
+   "duration_s": 8.91,
+   "n_chunks": 1,
+   "reference": "became the victim of the most cowardly and unmanly outrages, and the attempted murder of the sovereign by Oxford in eighteen forty",
+   "hypothesis": "became the victim of the most cowardly and unmanly outrages, and the attempted murder of the sovereign by Oxford in eighteen forty",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0235.wav",
+   "duration_s": 7.54,
+   "n_chunks": 1,
+   "reference": "He was soon summoned on deck, but as he would not move, the mutineers came down and stood in a circle round his berth.",
+   "hypothesis": "He was soon summoned on deck, but as he would not move, the mutineers came down, and stood in a circle round his berth.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0221.wav",
+   "duration_s": 6.36,
+   "n_chunks": 1,
+   "reference": "When put together, these fragments accounted for approximately three-quarters of the missing portion of the skull.",
+   "hypothesis": "When put together, these fragments accounted for approximately three-quarters of the missing portion of the skull.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0134.wav",
+   "duration_s": 5.77,
+   "n_chunks": 1,
+   "reference": "The particles of this newly formed compound are incorporated into the protoplasm.",
+   "hypothesis": "The particles of this newly formed compound are incorporated into the protoplasm.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0326.wav",
+   "duration_s": 5.45,
+   "n_chunks": 1,
+   "reference": "so that the various classes might be seated separately, and so as not to see each other.",
+   "hypothesis": "so that the various classes might be seated separately, and so as not to see each other.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0077.wav",
+   "duration_s": 9.6,
+   "n_chunks": 1,
+   "reference": "Quote, I Lee Harvey Oswald do hereby request that my present citizenship in the United States of America, be revoked.",
+   "hypothesis": "quote, I Lee Harvey Oswald do hereby request that my present citizenship in the United States of America be revoked.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0062.wav",
+   "duration_s": 9.2,
+   "n_chunks": 1,
+   "reference": "to have made more vigorous efforts to locate Oswald's roominghouse address in Dallas and to interview him regarding these unresolved matters.",
+   "hypothesis": "to have made more vigorous efforts to locate Oswald's roominghouse address in Dallas and to interview him regarding these unresolved matters.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0065.wav",
+   "duration_s": 9.6,
+   "n_chunks": 1,
+   "reference": "At the disbandment of the force, as he was without resources, he turned his attention to hotel robberies, by which he lived for some years.",
+   "hypothesis": "At the disbandment of the force, as he was without resources, he turned his attention to hotel robberies, by which he lived for some years.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0169.wav",
+   "duration_s": 8.91,
+   "n_chunks": 1,
+   "reference": "In one corner was a printing-press actually in use, and on it were twenty-one forged Bank of England notes, without date or signature.",
+   "hypothesis": "In one corner was a printing-press actually in use, and on it were twenty-one forged bank of England notes without date or signature.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0221.wav",
+   "duration_s": 7.57,
+   "n_chunks": 1,
+   "reference": "which came when the safes were sent to Chubbs' to be repaired; and Chubbs sent them back, but only with one key,",
+   "hypothesis": "which came when the safes were sent to Chubb's to be repaired, and Chubb sent them back, but only with one key.",
+   "wer": 0.09090909090909091
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0201.wav",
+   "duration_s": 8.33,
+   "n_chunks": 1,
+   "reference": "Oswald's activities with regard to Cuba raise serious questions as to how much he might have been motivated in the assassination",
+   "hypothesis": "Oswald's activities with regard to Cuba raise serious questions as to how much he might have been motivated in the assassination",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0188.wav",
+   "duration_s": 4.06,
+   "n_chunks": 1,
+   "reference": "and which even fulfilled many of the exacting requirements of modern days.",
+   "hypothesis": "and which even fulfilled many of the exacting requirements of modern days.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0257.wav",
+   "duration_s": 7.55,
+   "n_chunks": 1,
+   "reference": "Searches were made certainly, but they were too often superficial, or they might be evaded by a trifling bribe.",
+   "hypothesis": "searches were made certainly, but they were too often superficial, or they might be evaded by a trifling bribe.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0028.wav",
+   "duration_s": 3.8,
+   "n_chunks": 1,
+   "reference": "It was in this spirit thus described by Secretary Root",
+   "hypothesis": "It was in this spirit thus described by Secretary Root",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0076.wav",
+   "duration_s": 9.97,
+   "n_chunks": 1,
+   "reference": "In New Orleans. In the middle of May of nineteen sixty-three, Agent Hosty checked Oswald's last known residence and found that he had moved.",
+   "hypothesis": "In New Orleans, in the middle of May of nineteen sixty-three, Agent Hosty checked Oswald's last-known residence and found that he had moved.",
+   "wer": 0.08333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0039.wav",
+   "duration_s": 7.96,
+   "n_chunks": 1,
+   "reference": "constant inspection, regular employment, and humane treatment generally, with religious and moral instruction.",
+   "hypothesis": "constbohydrate, regular employment, and humane treatment, generally, with religious and moral instruction.",
+   "wer": 0.15384615384615385
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0319.wav",
+   "duration_s": 4.63,
+   "n_chunks": 1,
+   "reference": "while the latter, which included various forms of industrial employment,",
+   "hypothesis": "While the latter, which included various forms of industrial employment,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0023.wav",
+   "duration_s": 6.76,
+   "n_chunks": 1,
+   "reference": "Oswald had attempted to infiltrate an anti-Castro organization with which he was associated.",
+   "hypothesis": "Oswald had attempted to influence an anti-Castro organization with which he was associated.",
+   "wer": 0.07692307692307693
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0092.wav",
+   "duration_s": 8.37,
+   "n_chunks": 1,
+   "reference": "when he left school in order to get into the Coast Guard. Since his mother did not approve of his decision to continue school",
+   "hypothesis": "When he left school in order to get into the Coast Guard, since his mother did not approve of his decision to continue school,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0078.wav",
+   "duration_s": 7.39,
+   "n_chunks": 1,
+   "reference": "The next time Thain entered his cabin he fired at him point-blank, and lodged three bullets in his breast.",
+   "hypothesis": "The next time Fain entered his cabin he fired at him point blank and lodged three bullets in his breast.",
+   "wer": 0.15789473684210525
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0148.wav",
+   "duration_s": 6.28,
+   "n_chunks": 1,
+   "reference": "that the safety of the President is or might be in danger, either at the present or in the future.",
+   "hypothesis": "that the safety of the President is or might be in danger either at the present or in the future.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0272.wav",
+   "duration_s": 10.05,
+   "n_chunks": 1,
+   "reference": "To the disgrace of the better-educated and better-bred public, executions could still command the attendance of curious aristocrats from the West End.",
+   "hypothesis": "to the disgrace of the better educated and better-bred public executions could still command the attention of curious aristocrats from the West End.",
+   "wer": 0.13636363636363635
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0243.wav",
+   "duration_s": 9.31,
+   "n_chunks": 1,
+   "reference": "It was not till the erection of the new prison at Holloway in eighteen fifty, and the entire internal reconstruction of Newgate according to new ideas,",
+   "hypothesis": "It was not till the erection of the new prison at Holloway in eighteen fifty and the entire internal reconstruction of Newgate according to new ideas",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0025.wav",
+   "duration_s": 3.03,
+   "n_chunks": 1,
+   "reference": "the justice of the sentence was doubted at the time.",
+   "hypothesis": "The justice of the sentence was doubted at the time.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0095.wav",
+   "duration_s": 8.02,
+   "n_chunks": 1,
+   "reference": "It is as if Nature were not free to use any and every device to accomplish her end, but were conditioned by her own plans of structure;",
+   "hypothesis": "It is as if nature were not free to use any and every device to accomplish her end, but were conditioned by her own plans of structure.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0138.wav",
+   "duration_s": 5.32,
+   "n_chunks": 1,
+   "reference": "On the other hand, Lee told his probation officer, John Carro, that, quote,",
+   "hypothesis": "On the other hand, Lee told his probation officer John Carro that, quote,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0199.wav",
+   "duration_s": 5.92,
+   "n_chunks": 1,
+   "reference": "The Commission strongly encourages these efforts to improve protection along a motorcade route.",
+   "hypothesis": "The Commission strongly encourages these efforts to improve protection along a motorcade route.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0039.wav",
+   "duration_s": 6.06,
+   "n_chunks": 1,
+   "reference": "and when the inspectors visited Newgate they found the three certain to die in a day-room by themselves;",
+   "hypothesis": "and when the inspectors visited Newgate they found the three certain to die in a day-room by themselves.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0111.wav",
+   "duration_s": 8.22,
+   "n_chunks": 1,
+   "reference": "reading into the Constitution words and implications which are not there, and which were never intended to be there.",
+   "hypothesis": "reading into the Constitution words and implications which are not there and which were never intended to be there.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0023.wav",
+   "duration_s": 8.45,
+   "n_chunks": 1,
+   "reference": "and was in fact the kind of letter used in the many splendid missals, psalters, etc., produced by printing in the fifteenth century.",
+   "hypothesis": "and was in fact the kind of letter used in the many splendid missiles, salters, etc., produced by printing in the fifteenth century.",
+   "wer": 0.08695652173913043
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0290.wav",
+   "duration_s": 3.94,
+   "n_chunks": 1,
+   "reference": "provide important corroboration for her account of the incident.",
+   "hypothesis": "Provide important corroboration for her account of the incident.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0043.wav",
+   "duration_s": 4.44,
+   "n_chunks": 1,
+   "reference": "This person made much of Wallace, encouraged his attentions to his daughter,",
+   "hypothesis": "This person made much of Wallace, encouraged his attentions to his daughter,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0236.wav",
+   "duration_s": 6.8,
+   "n_chunks": 1,
+   "reference": "it is unlikely that a reasoning person would plan to attempt to travel from Dallas, Texas to Cuba",
+   "hypothesis": "It is unlikely that a reasoning person would plan to attempt to travel from Dallas Texas to Cuba",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0164.wav",
+   "duration_s": 6.75,
+   "n_chunks": 1,
+   "reference": "These constitute a sort of extra mechanism, enabling green plants to make their own carbohydrate food.",
+   "hypothesis": "These constitute a sort of extra mechanism enabling green plants to make their own carbohydrate food.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0005.wav",
+   "duration_s": 5.2,
+   "n_chunks": 1,
+   "reference": "although in many instances documentary or other evidence has also been used by the Commission.",
+   "hypothesis": "although in many instances documentary or other evidence has also been used by the Commission.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ024-0036.wav",
+   "duration_s": 7.96,
+   "n_chunks": 1,
+   "reference": "If by that phrase \"packing the Court\" it is charged that I wish to place on the bench spineless puppets",
+   "hypothesis": "If by that phrase \"packing the Court\" it is charged that I wished to place on the bench spineless puppets",
+   "wer": 0.05
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0155.wav",
+   "duration_s": 8.17,
+   "n_chunks": 1,
+   "reference": "Courvoisier's case made a great stir. There was unusual atrocity in this murder of an aged, infirm gentleman,",
+   "hypothesis": "Cervier's case made a great stir, there was unusual atrocity in this murder of an aged infirm gentleman,",
+   "wer": 0.05555555555555555
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0116.wav",
+   "duration_s": 5.77,
+   "n_chunks": 1,
+   "reference": "which carry the major responsibility for supplying information about potential threats,",
+   "hypothesis": "which carry the major responsibility for supplying information about potential threats",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0048.wav",
+   "duration_s": 1.48,
+   "n_chunks": 1,
+   "reference": "They are still declining.",
+   "hypothesis": "They are still declining.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0284.wav",
+   "duration_s": 8.97,
+   "n_chunks": 1,
+   "reference": "Nothing could be more strongly marked than the contrast between the ultimate destiny of different individuals all abiding the same awful doom:",
+   "hypothesis": "Nothing could be more strongly marked than the contrast between the ultimate destiny of different individuals, all abiding the same awful doom",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0084.wav",
+   "duration_s": 3.54,
+   "n_chunks": 1,
+   "reference": "said that, quote, She was annoying him all the time",
+   "hypothesis": "said that, quote, she was annoying him all the time,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0351.wav",
+   "duration_s": 6.14,
+   "n_chunks": 1,
+   "reference": "and that, in spite of the verdict of the jury, \"he left the dock with a calm and quiet conscience;\"",
+   "hypothesis": "and that in spite of the verdict of the jury, he left the dock with a calm and quiet conscience.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0137.wav",
+   "duration_s": 4.92,
+   "n_chunks": 1,
+   "reference": "About this time Shelley saw Truly and Patrolman Baker go into the building",
+   "hypothesis": "About this time Shelley saw Truly and Patrolman Baker go into the building.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0150.wav",
+   "duration_s": 6.71,
+   "n_chunks": 1,
+   "reference": "Police were assigned to each overpass on the route and instructed to keep them clear of unauthorized persons.",
+   "hypothesis": "files were assigned to each overpass on the route and instructed to keep them clear of unauthorized persons.",
+   "wer": 0.05555555555555555
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0251.wav",
+   "duration_s": 4.18,
+   "n_chunks": 1,
+   "reference": "to the other agencies. No specific guidance was provided.",
+   "hypothesis": "to the other agencies. No specific guidance was provided.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0077.wav",
+   "duration_s": 4.6,
+   "n_chunks": 1,
+   "reference": "One building, Market Hall, was unavailable for November twenty-two.",
+   "hypothesis": "(one building, market Hall) was unavailable for November twenty-two.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0029.wav",
+   "duration_s": 8.74,
+   "n_chunks": 1,
+   "reference": "This episode throws some doubt upon the tenderness and proper feeling exhibited by the chaplain towards the most deserving members of his criminal flock;",
+   "hypothesis": "This episode throws some doubt upon the tenderness and proper feeling exhibited by the chaplain towards the most deserving members of his criminal flock.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0182.wav",
+   "duration_s": 7.97,
+   "n_chunks": 1,
+   "reference": "When faced with that situation Oswald became greatly agitated, and although he later unsuccessfully attempted",
+   "hypothesis": "When faced with that situation, Oswald became greatly agitated, and although he later unsuccessfully attempted",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0186.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "would have been to fire three times and hit the target twice within a span of four point eight to five point six seconds.",
+   "hypothesis": "would have been to fire three times and hit the target twice within a span of four point eight to five point six seconds.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0309.wav",
+   "duration_s": 9.28,
+   "n_chunks": 1,
+   "reference": "Few realized that these mysterious operations were the \"convulsive attempt\" of a ruined and dishonest speculator to sustain his credit.",
+   "hypothesis": "few realized that these mysterious operations were the convulsive attempt of a ruined and dishonest speculator to sustain his credit.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0125.wav",
+   "duration_s": 9.99,
+   "n_chunks": 1,
+   "reference": "I am increasingly aware of the presence, in all thing, of Lebizen, shop party secretary, fat, fortyish, and jovial on the outside.",
+   "hypothesis": "I am increasingly aware of the presence in all things of labysn, shop-party secretary, fat, forty-ish, jovial on the outside,",
+   "wer": 0.22727272727272727
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0190.wav",
+   "duration_s": 9.23,
+   "n_chunks": 1,
+   "reference": "These measures I have mentioned are, in large part, the program which under my constitutional duty I have recommended to the Congress.",
+   "hypothesis": "These measures I have mentioned are in large part the program which, under my constitutional duty, I have recommended to the Congress",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0274.wav",
+   "duration_s": 6.02,
+   "n_chunks": 1,
+   "reference": "Rumors were abroad that serious defalcations had been discovered in one of the insurance offices,",
+   "hypothesis": "rumors were abroad that serious defalcations had been discovered in one of the insurance offices,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0116.wav",
+   "duration_s": 5.5,
+   "n_chunks": 1,
+   "reference": "\"Care also was to be taken that the prisoners shall not be kept in any apartment underground.\"",
+   "hypothesis": "7 care also was to be taken that the prisoners shall not be kept in any apartment underground.",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0465.wav",
+   "duration_s": 4.65,
+   "n_chunks": 1,
+   "reference": "served as an elevated road where several chariots might have been driven abreast.",
+   "hypothesis": "served as an elevated road where several chariots might have been driven abreast.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0057.wav",
+   "duration_s": 5.13,
+   "n_chunks": 1,
+   "reference": "These wards were all fitted with barrack-beds, but no bedding was supplied.",
+   "hypothesis": "These wards were all fitted with barrack beds, but no bedding was supplied.",
+   "wer": 0.16666666666666666
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0077.wav",
+   "duration_s": 6.2,
+   "n_chunks": 1,
+   "reference": "This would have made him a real center of attention as he must have been when he first arrived in the Soviet Union",
+   "hypothesis": "This would have made him a real center of attention as he must have been when he first arrived in the Soviet Union.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0005.wav",
+   "duration_s": 2.41,
+   "n_chunks": 1,
+   "reference": "I take this means of saying \"thank you.\"",
+   "hypothesis": "I take this means of saying thank you.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0283.wav",
+   "duration_s": 3.72,
+   "n_chunks": 1,
+   "reference": "and walking for choice through prickly gorse bushes.",
+   "hypothesis": "and walking for choice through prickly gorse bushes.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0132.wav",
+   "duration_s": 3.29,
+   "n_chunks": 1,
+   "reference": "Only a few glaring evils still demanded a remedy.",
+   "hypothesis": "only a few glaring evils still demanded a remedy.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0217.wav",
+   "duration_s": 7.96,
+   "n_chunks": 1,
+   "reference": "I wonder what would happen it somebody was to stand up and say he was utterly opposed not only to the governments, but to the people,",
+   "hypothesis": "I wonder what would happen if somebody was to stand up and say he was utterly opposed not only to the governments but to the people.",
+   "wer": 0.038461538461538464
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0276.wav",
+   "duration_s": 9.82,
+   "n_chunks": 1,
+   "reference": "Since he was convinced that this was not the case, he believed that it would be unfair to the agents and their families to take explicit disciplinary measures.",
+   "hypothesis": "Since he was convinced that this was not the case, he believed that it would be unfair to the agents and their families to take explicit disciplinary measures.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0190.wav",
+   "duration_s": 6.07,
+   "n_chunks": 1,
+   "reference": "If Oswald left his roominghouse shortly after one p.m. and walked at a brisk pace,",
+   "hypothesis": "If Oswald left his roominghouse shortly after one p.m. and walked at a brisk pace",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0106.wav",
+   "duration_s": 1.77,
+   "n_chunks": 1,
+   "reference": "He was a German named Kerp,",
+   "hypothesis": "He was a German named K trump,",
+   "wer": 0.3333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0223.wav",
+   "duration_s": 3.41,
+   "n_chunks": 1,
+   "reference": "These facts were represented before the police magistrate",
+   "hypothesis": "These facts were represented before the police magistrate",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0103.wav",
+   "duration_s": 6.94,
+   "n_chunks": 1,
+   "reference": "The name \"Hidell\" was stamped on some of the \"Chapter's\" printed literature and on the membership application blanks.",
+   "hypothesis": "The name \"Hidell\" was stamped on some of the chapters' printed literature, and on the membership application blanks.",
+   "wer": 0.05555555555555555
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0268.wav",
+   "duration_s": 9.23,
+   "n_chunks": 1,
+   "reference": "(three) the revolver in Oswald's possession at the time of his arrest was purchased by and belonged to Oswald, and (four)",
+   "hypothesis": "(three) the revolver in Oswald's possession at the time of his arrest was purchased by and belonged to Oswald, and (four)",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0115.wav",
+   "duration_s": 6.66,
+   "n_chunks": 1,
+   "reference": "The best description of Oswald's state of mind, however, is set forth in his own \"Historic Diary.\"",
+   "hypothesis": "The best description of Oswald's state of mind, however, is set forth in his own historic diary.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0037.wav",
+   "duration_s": 9.27,
+   "n_chunks": 1,
+   "reference": "overlooking the motorcade route as a source of danger to the President and did not inform the Secret Service of his employment in the Depository Building.",
+   "hypothesis": "overlooking the motorcade route as a source of danger to the President and did not inform the Secret Service of his employment in the Depository Building.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0044.wav",
+   "duration_s": 3.2,
+   "n_chunks": 1,
+   "reference": "The reforms which were to be attempted in that prison",
+   "hypothesis": "The reforms which were to be attempted in that prison,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0080.wav",
+   "duration_s": 6.5,
+   "n_chunks": 1,
+   "reference": "and had certain unattractive features, including a low ceiling with exposed conduits and beams.",
+   "hypothesis": "and had certain unattractive features including a low ceiling with exposed conduit and beams.",
+   "wer": 0.07142857142857142
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0304.wav",
+   "duration_s": 4.73,
+   "n_chunks": 1,
+   "reference": "committed by the House of Commons, who had been lodged in the governor's own house.",
+   "hypothesis": "committed by the House of Commons, who had been lodged in the Chancellor's own house.",
+   "wer": 0.06666666666666667
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0063.wav",
+   "duration_s": 5.63,
+   "n_chunks": 1,
+   "reference": "none of these employees except Oswald left identifiable prints on the cartons.",
+   "hypothesis": "ierrane none of these employees, except Oswald, left identifiable prints on the cartons.",
+   "wer": 0.08333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0233.wav",
+   "duration_s": 7.69,
+   "n_chunks": 1,
+   "reference": "The prisoners in this way administered serious punishment on one another. Black eyes and broken noses were always to be seen.",
+   "hypothesis": "the prisoners in this way administered serious punishment on one another. Black eyes and broken noses were always to be seen;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0097.wav",
+   "duration_s": 6.16,
+   "n_chunks": 1,
+   "reference": "Expert testimony confirmed that the writing on this application was that of Lee Harvey Oswald.",
+   "hypothesis": "Experimental testimony confirm that the writing on this application was that of Lee Harvey Oswald.",
+   "wer": 0.13333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0179.wav",
+   "duration_s": 3.76,
+   "n_chunks": 1,
+   "reference": "The allowance of food daily to felons was a fourpenny loaf,",
+   "hypothesis": "The allowance of food daily to felons was a fourpenny loaf.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0150.wav",
+   "duration_s": 5.46,
+   "n_chunks": 1,
+   "reference": "Sebastian F. Latona, supervisor of the FBI's Latent Fingerprint Section,",
+   "hypothesis": "sebastian F. Latona, supervisor of the FBI's latent fingerprint section,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0121.wav",
+   "duration_s": 6.66,
+   "n_chunks": 1,
+   "reference": "a twelve:fifteen p.m. pickup at Continental to Greyhound, unloaded at twelve:thirty p.m.,",
+   "hypothesis": "A twelve fifteen p.m. pickup at continental, two grayhound, unloaded at twelve:thirty p.m.",
+   "wer": 0.3333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0169.wav",
+   "duration_s": 7.36,
+   "n_chunks": 1,
+   "reference": "And yet, it is immature to take the sort of attitude which says, quote, a curse on both your houses! End quote.",
+   "hypothesis": "and yet it is immature to take the sort of attitude which says, quote, a curse on both your houses, end quote,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0124.wav",
+   "duration_s": 8.96,
+   "n_chunks": 1,
+   "reference": "and if we determined that the course of the investigation required us to clarify or face him down with this information, we would do it at the appropriate time.",
+   "hypothesis": "and if we determined that the course of the investigation required us to clarify or face him down with this information, we would do it at the appropriate time.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0109.wav",
+   "duration_s": 9.89,
+   "n_chunks": 1,
+   "reference": "Thistlewood made a long and rambling defense, the chief features of which were abuse of Lord Sidmouth, and the vilification of the informer Edwards.",
+   "hypothesis": "Thistlewood made a long and rambling defense, the chief features of which were abuse of Lord Simeith and the vilification of the informer Edwards.",
+   "wer": 0.041666666666666664
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0196.wav",
+   "duration_s": 2.85,
+   "n_chunks": 1,
+   "reference": "the provision of dining-rooms and dining-tables.",
+   "hypothesis": "the provision of dining-rooms and dining-tables,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0162.wav",
+   "duration_s": 5.6,
+   "n_chunks": 1,
+   "reference": "What may be necessary for those countries is not my responsibility to determine.",
+   "hypothesis": "What may be necessary for those countries is not my responsibility to determine;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0181.wav",
+   "duration_s": 9.04,
+   "n_chunks": 1,
+   "reference": "and the royal party drove back to Clarence House, the Queen being anxious to give the first news of the outrage and of her safety to her mother,",
+   "hypothesis": "and the royal party drove back to Clarence House, the Queen being anxious to give the first news of the outrage, and of her safety to her mother;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0031.wav",
+   "duration_s": 9.59,
+   "n_chunks": 1,
+   "reference": "Oswald praised Khrushchev and suggested that he and McBride join the Communist Party, quote, to take advantage of their social functions, end quote.",
+   "hypothesis": "Oswald praised krupp and suggested that he and McBride join the Communist Party, quote, to take advantage of their social functions, end quote.",
+   "wer": 0.043478260869565216
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0098.wav",
+   "duration_s": 7.21,
+   "n_chunks": 1,
+   "reference": "that he saw Oswald on television the night of the murder and thought that Oswald was the man he had seen running away from the shooting.",
+   "hypothesis": "that he saw Oswald on television the night of the murder and thought that Oswald was the man he had seen running away from the shooting.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0067.wav",
+   "duration_s": 7.77,
+   "n_chunks": 1,
+   "reference": "His wealth was well known to \"Maria,\" as he called Mrs. Manning, who made several ineffectual attempts to get money out of him.",
+   "hypothesis": "His wealth was well known to Maria, as he called Mrs. Manning, who made several ineffectual attempts to get money out of him.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0505.wav",
+   "duration_s": 9.42,
+   "n_chunks": 1,
+   "reference": "It seems that the bricks of the reliefs were molded and glazed separately and so accurately that when built into the wall they fitted perfectly.",
+   "hypothesis": "It seems that the bricks of the reliefs were moulded and glazed separately and so accurately that when built into the wall they fitted perfectly.",
+   "wer": 0.04
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0384.wav",
+   "duration_s": 6.15,
+   "n_chunks": 1,
+   "reference": "and to show his gratitude to the warder who procured this privilege for him, he made him a present.",
+   "hypothesis": "and to show his gratitude to the warder who procured this privilege for him, he made him a present.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0444.wav",
+   "duration_s": 9.25,
+   "n_chunks": 1,
+   "reference": "Deep down in the mound the Germans discovered the palace of Nebuchadnezzar with its hundreds of small chambers and its huge surrounding walls.",
+   "hypothesis": "deep down in the mound the Germans discovered the palace of Nebuchadnezzar with its hundreds of small chambers and its huge surrounding walls.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0138.wav",
+   "duration_s": 10.01,
+   "n_chunks": 1,
+   "reference": "But when I got pretty close to five hundred block at Neches and North Beckley which is the five hundred block, he said, \"This will do fine,\" and I pulled over to the curb right there.",
+   "hypothesis": "but when I got pretty close to five hundred block at Neches in North Beckley which is the five hundred block he said this will do fine, and I pulled over to the curb right there.",
+   "wer": 0.027777777777777776
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0119.wav",
+   "duration_s": 4.12,
+   "n_chunks": 1,
+   "reference": "He had fled to Jersey, where he was recognized and arrested.",
+   "hypothesis": "He had fled to Jersey where he was recognized and arrested.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0333.wav",
+   "duration_s": 7.55,
+   "n_chunks": 1,
+   "reference": "were elected to inspect the prisons frequently, to examine the prisoners, hear complaints, and check abuses.",
+   "hypothesis": "were elected to inspect the prisons frequently, to examine the prisoners, hear complaints, and check abuses.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0203.wav",
+   "duration_s": 4.12,
+   "n_chunks": 1,
+   "reference": "Eventually the law overtook them, but almost by accident.",
+   "hypothesis": "eventually the law overtook them, but almost by accident.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0178.wav",
+   "duration_s": 6.46,
+   "n_chunks": 1,
+   "reference": "should have constituted a sufficient basis to warn the Secret Service of the Oswald risk.",
+   "hypothesis": "should have constituted a sufficient basis to warn the Secret Service of the Oswald risk.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0031.wav",
+   "duration_s": 8.68,
+   "n_chunks": 1,
+   "reference": "when, in pursuance of an order issued by the Recorder to the sheriffs of Middlesex and the keeper of His Majesty's jail, Newgate,",
+   "hypothesis": "when, in pursuance of an order issued by the Recorder to the sheriffs of Middlesex and the keeper of His Majesty's Jail Newgate,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0216.wav",
+   "duration_s": 6.43,
+   "n_chunks": 1,
+   "reference": "the FBI, the CIA, and the military intelligence agencies as well as the Secret Service.",
+   "hypothesis": "the FBI, the CIA, and the military intelligence agencies as well as the Secret Service.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0012.wav",
+   "duration_s": 8.11,
+   "n_chunks": 1,
+   "reference": "Her owners insured her for a full sum of two thousand pounds, after which the Wallaces insured her privily",
+   "hypothesis": "her owners insured her for a full sum of two thousand pounds, after which the wallaces insured her privately,",
+   "wer": 0.05263157894736842
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0030.wav",
+   "duration_s": 7.17,
+   "n_chunks": 1,
+   "reference": "once we got San Antonio moved from Friday to Thursday afternoon, where that was his initial stop in Texas,",
+   "hypothesis": "Once we got San Antonio moved from Friday to Thursday afternoon where that was his initial stop in Texas,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0016.wav",
+   "duration_s": 9.68,
+   "n_chunks": 1,
+   "reference": "This special assistant should be required to have sufficient stature and experience in law enforcement, intelligence, or allied fields",
+   "hypothesis": "This special assistant should be required to have sufficient stature and experience in law enforcement, intelligence or allied fields.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0318.wav",
+   "duration_s": 4.18,
+   "n_chunks": 1,
+   "reference": "The men who were doomed often fell down in convulsions upon the floor.",
+   "hypothesis": "The men who were doomed often fell down in convulsions upon the floor.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0089.wav",
+   "duration_s": 9.55,
+   "n_chunks": 1,
+   "reference": "and they were packed into a more limited space, disporting themselves as heretofore by brutal horse-play, coarse jests, and frantic yells.",
+   "hypothesis": "and they were packed into a more limited space, disporting themselves as heretofore by brutal horse-play, coarse jests, and frantic yells.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0128.wav",
+   "duration_s": 6.38,
+   "n_chunks": 1,
+   "reference": "He now put in requisition the rope made of the sheets, and with its help lowered himself into the street.",
+   "hypothesis": "He now put in requisition the rope made of the sheets, and with its help lowered himself into the street.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0277.wav",
+   "duration_s": 7.25,
+   "n_chunks": 1,
+   "reference": "He felt that each agent recognized the seriousness of the infraction and that there was no danger of a repetition.",
+   "hypothesis": "He felt that each agent recognized the seriousness of the infraction, and that there was no danger of a repetition.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0019.wav",
+   "duration_s": 6.35,
+   "n_chunks": 1,
+   "reference": "and to cure the abuses and the inequalities which had thrown that system out of joint.",
+   "hypothesis": "and to cure the abuses and the inequalities which had thrown that system out of joint.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0021.wav",
+   "duration_s": 5.82,
+   "n_chunks": 1,
+   "reference": "any of the personalities or groups epitomizing or representing the so-called right wing,",
+   "hypothesis": "any of the personalities or groups, epitomizing or representing the so-called right wing.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0130.wav",
+   "duration_s": 6.03,
+   "n_chunks": 1,
+   "reference": "Commercialism again compels the use of type too small in size to be comfortable reading:",
+   "hypothesis": "commercialism again compels the use of type too small in size to be comfortable reading.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0244.wav",
+   "duration_s": 9.21,
+   "n_chunks": 1,
+   "reference": "who first took to the work from predilection, and the idea of being useful in his generation, as he himself assured the writer of these pages.",
+   "hypothesis": "who first took to the work from predilection, and the idea of being useful in his generation as he himself assured the writer of these pages.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0152.wav",
+   "duration_s": 9.89,
+   "n_chunks": 1,
+   "reference": "although at Mr. Buxton's visit a new jail was in process of erection, the first step towards reform since Howard's visitation in seventeen seventy-four.",
+   "hypothesis": "although at Mr. Buxton's visit a new jail was in process of erection, the first step towards reform since Howard's visitation in seventeen seventy-four",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0037.wav",
+   "duration_s": 5.78,
+   "n_chunks": 1,
+   "reference": "are designed to provide protection while permitting large numbers of people to see the President.",
+   "hypothesis": "are designed to provide protection while permitting large numbers of people to see the President.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0174.wav",
+   "duration_s": 2.17,
+   "n_chunks": 1,
+   "reference": "After the President was pronounced dead,",
+   "hypothesis": "After the President was pronounced dead,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0231.wav",
+   "duration_s": 5.88,
+   "n_chunks": 1,
+   "reference": "or eight inches, about one hundred forty-five pounds, end quote, and wearing a white jacket.",
+   "hypothesis": "for eight inches, about one hundred forty-five pounds, end quote, and wearing a white jacket.",
+   "wer": 0.06666666666666667
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0166.wav",
+   "duration_s": 7.84,
+   "n_chunks": 1,
+   "reference": "The pieman stooped down to pick up his scattered stock, and some of the mob, not seeing what had happened, stumbled over him.",
+   "hypothesis": "The pie man stooped down to pick up his scattered stock, and some of the mob, not seeing what had happened, stumbled over him.",
+   "wer": 0.08695652173913043
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ030-0167.wav",
+   "duration_s": 7.55,
+   "n_chunks": 1,
+   "reference": "Mrs. Kennedy then heard a second shot and saw the President's skull torn open under the impact of the bullet.",
+   "hypothesis": "Mrs. Kennedy then heard a second shot and saw the President's skull torn open under the impact of the bullet.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0190.wav",
+   "duration_s": 8.03,
+   "n_chunks": 1,
+   "reference": "\"By all means,\" replies Bob, and a close investigation follows, without any detection of the corpse concealed.",
+   "hypothesis": "By all means, replies Bob, and a close investigation follows without any detection of the corpse concealed.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0336.wav",
+   "duration_s": 5.88,
+   "n_chunks": 1,
+   "reference": "But Newgate and its neighborhood was carefully held by the police, both city and metropolitan.",
+   "hypothesis": "but Newgate and its neighborhood was carefully held by the police, both city and metropolitan,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0005.wav",
+   "duration_s": 6.16,
+   "n_chunks": 1,
+   "reference": "Abraham Lincoln, James A. Garfield, William McKinley, and John F. Kennedy.",
+   "hypothesis": "abraham Lincoln, James A. Garfield, William Mckinley, and John F. Kennedy;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0115.wav",
+   "duration_s": 4.92,
+   "n_chunks": 1,
+   "reference": "The excess undergoes oxidation and forms nitrogen excretions.",
+   "hypothesis": "The excess undergoes oxidation and forms nitrogen excretions.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0104.wav",
+   "duration_s": 1.69,
+   "n_chunks": 1,
+   "reference": "Whaley picked Oswald.",
+   "hypothesis": "Whaley picked Oswald.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0167.wav",
+   "duration_s": 9.26,
+   "n_chunks": 1,
+   "reference": "In addition the tape was compared to determine whether the sample tape and the tape on the bag had been taken from the tape dispensing machine at the Depository.",
+   "hypothesis": "In addition, the tape was compared to determine whether the sample tape and the tape on the bag had been taken from the tape dispensing machine at the Depository.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0027.wav",
+   "duration_s": 1.52,
+   "n_chunks": 1,
+   "reference": "will thereby be lost.",
+   "hypothesis": "will thereby be lost.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0121.wav",
+   "duration_s": 3.19,
+   "n_chunks": 1,
+   "reference": "stated the Bureau's reasoning in this way, quote,",
+   "hypothesis": "stated the Bureau's reasoning in this way, quote,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0076.wav",
+   "duration_s": 9.55,
+   "n_chunks": 1,
+   "reference": "The Commission's review of the provisions for Presidential protection at the time of President Kennedy's trip to Dallas demonstrates the need for substantial improvements.",
+   "hypothesis": "The Commission's review of the provisions for Presidential protection at the time of President Kennedy's trip to Dallas demonstrates the need for substantial improvements.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0080.wav",
+   "duration_s": 7.17,
+   "n_chunks": 1,
+   "reference": "This was known to some clerks in the office, who began to consider how they might lay hands on a lot of cash.",
+   "hypothesis": "This was known to some clerks in the office, who began to consider how they might lay hands on a lot of cash.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0201.wav",
+   "duration_s": 6.39,
+   "n_chunks": 1,
+   "reference": "each was provided with an iron bedstead, and a small desk at which the condemned man might read or write.",
+   "hypothesis": "It was provided with an iron bedstead, and a small desk at which the condemned man might read or write.",
+   "wer": 0.05
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0200.wav",
+   "duration_s": 9.47,
+   "n_chunks": 1,
+   "reference": "the city jail is located at the end of the bridge through which we always passed on going to the city (right in the beginning of the city after crossing the bridge).",
+   "hypothesis": "The city jail is located at the end of the bridge through which we always passed on going to the city right in the beginning of the city after crossing the bridge.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0114.wav",
+   "duration_s": 6.97,
+   "n_chunks": 1,
+   "reference": "to which he seemed fondly attached, should be used to bandage his eyes, which request was readily granted.",
+   "hypothesis": "to which he seemed fondly attached, should be used to bandage his eyes which request was readily granted.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0078.wav",
+   "duration_s": 5.95,
+   "n_chunks": 1,
+   "reference": "A new prisoner's fate, as to location, rested really with a powerful fellow-prisoner.",
+   "hypothesis": "A new prisoner's fate as to location rested really with a powerful fellow-prisoner,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0030.wav",
+   "duration_s": 8.62,
+   "n_chunks": 1,
+   "reference": "The brutal ferocity of the wild beast once aroused, the same means, the same weapons were employed to do the dreadful deed,",
+   "hypothesis": "The brutal ferocity of the wild beast once aroused the same means, the same weapons were employed to do the dreadful deed.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0135.wav",
+   "duration_s": 7.03,
+   "n_chunks": 1,
+   "reference": "Elm Street, the northernmost of the three, after intersecting Houston curves in a southwesterly arc",
+   "hypothesis": "ELm Street, the northernmost of the three after intersecting Houston, curves in a southwesterly arc",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0160.wav",
+   "duration_s": 9.99,
+   "n_chunks": 1,
+   "reference": "The Commission further recommends that the Secret Service coordinate its planning as closely as possible with all of the Federal agencies from which it receives information.",
+   "hypothesis": "The Commission further recommends that the Secret Service coordinate its planning as closely as possible with all of the Federal agencies from which it receives information.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0050.wav",
+   "duration_s": 6.49,
+   "n_chunks": 1,
+   "reference": "following in part the comparisons of certain animals and plants by Sedgwick and Wilson and others.",
+   "hypothesis": "Following in part the comparisons of certain animals and plants by Sedgwick, And Wilson, And Others.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0107.wav",
+   "duration_s": 8.18,
+   "n_chunks": 1,
+   "reference": "Finally, the performance of those charged with the immediate responsibility of protecting the President on November twenty-two is reviewed.",
+   "hypothesis": "Finally, the performance of those charged with the immediate responsibility of protecting the President on November twenty-two is reviewed.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0113.wav",
+   "duration_s": 6.31,
+   "n_chunks": 1,
+   "reference": "Of course the theory of descent with adaptive modification has a simple answer to supply",
+   "hypothesis": "of course the theory of descent with adaptive modification has a simple answer to supply",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0270.wav",
+   "duration_s": 7.51,
+   "n_chunks": 1,
+   "reference": "Owing to the facility of intercourse between inside and outside, many crimes were doubtless hatched in Newgate.",
+   "hypothesis": "owing to the facility of intercourse between inside and outside, many crimes were doubtless hatched in Newgate.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0037.wav",
+   "duration_s": 7.5,
+   "n_chunks": 1,
+   "reference": "Oswald then struck McDonald between the eyes with his left fist; with his right hand he drew a gun from his waist.",
+   "hypothesis": "Oswald then struck McDonald between the eyes with his left fist, with his right hand he drew a gun from his waist.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0225.wav",
+   "duration_s": 10.03,
+   "n_chunks": 1,
+   "reference": "but not before the greatest scandal had been caused by the unseemly proceedings of the crowd that flocked to see the sight. A sort of fair was held,",
+   "hypothesis": "But not before the greatest scandal had been caused by the unseemly proceedings of the crowd that flocked to see the sight. A sort of fair was held,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0021.wav",
+   "duration_s": 4.3,
+   "n_chunks": 1,
+   "reference": "or to one industry, or to an individual private occupation.",
+   "hypothesis": "or to one industry or to an individual private occupation.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0129.wav",
+   "duration_s": 8.58,
+   "n_chunks": 1,
+   "reference": "built three walls round about the inner city, and three others about that which was the outer; and this he did with burnt brick.",
+   "hypothesis": "built three walls round about the inner city, and three others about that, which was the outer; and this he did with burnt brick.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0161.wav",
+   "duration_s": 9.78,
+   "n_chunks": 1,
+   "reference": "The Secret Service should not and does not plan to develop its own intelligence gathering facilities to duplicate the existing facilities of other Federal agencies.",
+   "hypothesis": "the Secret Service should not and does not plan to develop its own intelligence gathering facilities to duplicate the existing facilities of other Federal agencies.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0094.wav",
+   "duration_s": 8.08,
+   "n_chunks": 1,
+   "reference": "Nebuchadnezzar, King of Babylon, the exalted prince, the favorite of Marduk, the lofty patesi,",
+   "hypothesis": "Nebuchadnezzar, King of Babylon, the exalted prince, the favorite of Mardu, the lofty petessie,",
+   "wer": 0.14285714285714285
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0057.wav",
+   "duration_s": 8.33,
+   "n_chunks": 1,
+   "reference": "parallel to the prison wall, and about four feet from it, but strongly affixed thereto with iron scroll clamps.",
+   "hypothesis": "parallel to the prison wall, and about four feet from it, but strongly affixed thereto with iron scroll clamps.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0266.wav",
+   "duration_s": 7.54,
+   "n_chunks": 1,
+   "reference": "that food and fuel should be issued in kind, and never provided by the prisoners themselves out of monies granted them.",
+   "hypothesis": "that food and fuel should be issued in kind, and never provided by the prisoners themselves, out of money granted them.",
+   "wer": 0.047619047619047616
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0167.wav",
+   "duration_s": 8.49,
+   "n_chunks": 1,
+   "reference": "buildings are not checked either by Secret Service agents or by any other law enforcement officers at the request of the Secret Service.",
+   "hypothesis": "buildings are not checked either by secret-service agents or by any other law enforcement officers at the request of the Secret Service.",
+   "wer": 0.08695652173913043
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0123.wav",
+   "duration_s": 6.0,
+   "n_chunks": 1,
+   "reference": "has not only been discovered to exist far more widely among plants than was formerly imagined,",
+   "hypothesis": "has not only been discovered to exist far more widely among plants than was formerly imagined,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0242.wav",
+   "duration_s": 9.45,
+   "n_chunks": 1,
+   "reference": "Some attempt was made to reduce the overcrowding, on the recommendation of the House of Commons Committee of eighteen eighteen, but this applied only a partial remedy.",
+   "hypothesis": "Some attempt was made to reduce the overcrowding on the recommendation of the House of Commons ( eighteen eighteen) but this applied only a partial remedy.",
+   "wer": 0.07407407407407407
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0041.wav",
+   "duration_s": 4.11,
+   "n_chunks": 1,
+   "reference": "Such an extravagant defense did not weigh with judge or jury;",
+   "hypothesis": "such an extravagant defense did not weigh with judge or jury.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0060.wav",
+   "duration_s": 3.78,
+   "n_chunks": 1,
+   "reference": "We must begin now to make provision for the future.",
+   "hypothesis": "We must begin now to make provision for the future.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0170.wav",
+   "duration_s": 5.73,
+   "n_chunks": 1,
+   "reference": "If he was discharged at Neely and Beckley and walked directly to his roominghouse,",
+   "hypothesis": "if he was discharged at Neely and Beckley and walked directly to his roominghouse,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0160.wav",
+   "duration_s": 6.75,
+   "n_chunks": 1,
+   "reference": "Question: Did you ask him why he had not destroyed the book before he actually went to shoot General Walker?",
+   "hypothesis": "Question: Did you ask him why he had not destroyed the book before he actually went to shoot General Walker?",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0073.wav",
+   "duration_s": 8.08,
+   "n_chunks": 1,
+   "reference": "Marguerite Oswald withdrew Lee from the orphans' home and took him with her to Dallas when he was a little over four years old.",
+   "hypothesis": "Marguerite Oswald withdrew leave from the orphans' home and took him with her to Dallas when he was a little over four years old.",
+   "wer": 0.041666666666666664
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0327.wav",
+   "duration_s": 5.67,
+   "n_chunks": 1,
+   "reference": "declared that they were not prepared to agree to the resolution respecting private executions.",
+   "hypothesis": "declared that they were not prepared to agree to the resolution respecting private executions.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0080.wav",
+   "duration_s": 9.1,
+   "n_chunks": 1,
+   "reference": "She ran upstairs, told her husband, made him go down to look at her handiwork, and as O'Connor was not quite dead,",
+   "hypothesis": "She ran upstairs, told her husband, made him go down to look at her handiwork, and as O'Connor was not quite dead",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0019.wav",
+   "duration_s": 8.27,
+   "n_chunks": 1,
+   "reference": "When Oswald was apprehended, a bus transfer marked for the Lakewood-Marsalis route was found in his shirt pocket.",
+   "hypothesis": "When Oswald was apprehended, a bus transfer marked for the \" Lakewood Marsalis route\" was found in his shirt pocket.",
+   "wer": 0.1111111111111111
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0229.wav",
+   "duration_s": 6.09,
+   "n_chunks": 1,
+   "reference": "Either the viaduct or the underpass might have been the \"bridge\" mentioned in the last paragraph of the note.",
+   "hypothesis": "either the viaduct or the underpass might have been the bridge mentioned in the last paragraph of the note.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0047.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "Exposure of the President to public view through travel among the people of this country is a great and historic tradition of American life.",
+   "hypothesis": "Exposure of the President to public view through travel among the people of this country is a great and historic tradition of American life.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0103.wav",
+   "duration_s": 5.37,
+   "n_chunks": 1,
+   "reference": "but the general revival of the old forms has made no way in those countries.",
+   "hypothesis": "But the general revival of the old forms has made no way in those countries.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0169.wav",
+   "duration_s": 3.98,
+   "n_chunks": 1,
+   "reference": "but I indulge a hope that many of them will contract with the counties,",
+   "hypothesis": "But I indulge her hope that many of them will contract with the counties,",
+   "wer": 0.07142857142857142
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0158.wav",
+   "duration_s": 7.89,
+   "n_chunks": 1,
+   "reference": "the Department hopes to design a practical system which will fully meet the needs of the Protective Research Section of the Secret Service.",
+   "hypothesis": "the Department hopes to design a practical system which will fully meet the needs of the Protective Research Section of the Secret Service.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0207.wav",
+   "duration_s": 9.03,
+   "n_chunks": 1,
+   "reference": "Thus, among the presidents were those of Gowrie, Justinian, Aloman, Colsman, Kenneth, and Godfrey;",
+   "hypothesis": "thus, among the presidents were those of Gowrie, justinian, Alaman, Colemouth, and Godfrey,",
+   "wer": 0.21428571428571427
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0120.wav",
+   "duration_s": 6.97,
+   "n_chunks": 1,
+   "reference": "In the old print each figure has its definite individuality, and one cannot be mistaken for the other;",
+   "hypothesis": "In the old print each figure has its definite individuality, and one cannot be mistaken for the other.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0042.wav",
+   "duration_s": 5.85,
+   "n_chunks": 1,
+   "reference": "Relapse was rapid and inevitable, so that the latter state of the prison was worse than the first.",
+   "hypothesis": "re enter was rapid and inevitable, so that the latter state of the prison was worse than the first.",
+   "wer": 0.1111111111111111
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0202.wav",
+   "duration_s": 8.66,
+   "n_chunks": 1,
+   "reference": "In eighteen eleven Williams, who murdered the Marrs in Ratcliffe Highway, having committed suicide in jail to escape hanging,",
+   "hypothesis": "In eighteen eleven Williams, who murdered the Mars and Ratcliffe highway, having committed suicide in jail to escape hanging,",
+   "wer": 0.10526315789473684
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0116.wav",
+   "duration_s": 6.5,
+   "n_chunks": 1,
+   "reference": "who was becoming quite a disciplinary problem for his mother, having struck her on at least one occasion.",
+   "hypothesis": "who was becoming quite a disciplinary problem for his mother, having struck her on at least one occasion.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0395.wav",
+   "duration_s": 3.48,
+   "n_chunks": 1,
+   "reference": "The diet of the condemned is the ordinary diet of the prison,",
+   "hypothesis": "The diet of the condemned is the ordinary diet of the prison.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0201.wav",
+   "duration_s": 5.25,
+   "n_chunks": 1,
+   "reference": "Surgeons' Hall being let to the lieutenancy of the county for the accommodation of the militia.",
+   "hypothesis": "surgeon's Hall being let to the Lieutenant of the county for the accommodation of the militia.",
+   "wer": 0.125
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0045.wav",
+   "duration_s": 8.18,
+   "n_chunks": 1,
+   "reference": "Baker said, quote, He [Truly] had already started around the bend to come to the next elevator going up,",
+   "hypothesis": "Baker said, quote, He, true, had already started around the bend to come to the next elevator going up.",
+   "wer": 0.05263157894736842
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0182.wav",
+   "duration_s": 6.73,
+   "n_chunks": 1,
+   "reference": "and in five fifty-five Nabonidus, the father of the Biblical Belshazzar, came to the throne.",
+   "hypothesis": "and in five fifty-five Nabonidus, the father of the biblical Belshazzar, came to the throne.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0010.wav",
+   "duration_s": 5.28,
+   "n_chunks": 1,
+   "reference": "it appears that personal and psychological factors were also involved.",
+   "hypothesis": "It appears that personal and psychological factors were also involved.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0244.wav",
+   "duration_s": 7.33,
+   "n_chunks": 1,
+   "reference": "At the same station Pierce joined Agar in the guard's van, and there were now three to carry on the robbery.",
+   "hypothesis": "At the same station Pierce joined Agar in the guard's van, and there were now three to carry on the robbery.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0054.wav",
+   "duration_s": 3.83,
+   "n_chunks": 1,
+   "reference": "She identified Lee Harvey Oswald as the man who shot the policeman.",
+   "hypothesis": "She identified Lee Harvey Oswald as the man who shot the policeman.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0219.wav",
+   "duration_s": 9.86,
+   "n_chunks": 1,
+   "reference": "All the people of Babylon prostrated themselves before him, and, kissing his feet, rejoiced in his sovereignty, while happiness shone on their faces.",
+   "hypothesis": "all the people of Babylon prostrated themselves before him, and kissing his feet, rejoiced in his sovereignty, while happiness shone on their faces.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0187.wav",
+   "duration_s": 7.11,
+   "n_chunks": 1,
+   "reference": "Her husband, who came up to town, would not allow a post-mortem, and again Mrs. Wilson escaped.",
+   "hypothesis": "her husband, who came up to town, would not allow a post-mortem, and again Mrs. Wilson escaped.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0164.wav",
+   "duration_s": 9.92,
+   "n_chunks": 1,
+   "reference": "No murder has created greater sensation and horror throughout England than that of Mr. Weare by Thurtell, Hunt, and Probert.",
+   "hypothesis": "No murder has created greater sensation in England than that of Mr. Weare by Thurtell, Hunt, and Probert.",
+   "wer": 0.15
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0120.wav",
+   "duration_s": 6.95,
+   "n_chunks": 1,
+   "reference": "His Fair Play for Cuba Committee activities, however, made it more difficult for him to obtain other employment.",
+   "hypothesis": "His Fair Play for Cuba Committee activities, however, made it more difficult for him to obtain other employment.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0208.wav",
+   "duration_s": 5.15,
+   "n_chunks": 1,
+   "reference": "Lord William, according to the valet, was of a peevish, difficult temper;",
+   "hypothesis": "Lord William, according to the valet, was of a peevish, difficult temper,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0090.wav",
+   "duration_s": 3.12,
+   "n_chunks": 1,
+   "reference": "Pic did turn over part of his income to his mother,",
+   "hypothesis": "Pic did turn over part of his income to his mother.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0309.wav",
+   "duration_s": 9.05,
+   "n_chunks": 1,
+   "reference": "and the judge, in passing sentence on him of transportation for life, expressed deep regret that \"the ingenuity, skill, and talent,",
+   "hypothesis": "and the judge in passing sentence on him of transportation for life, express deep regret that the ingenuity, skill, and talent",
+   "wer": 0.047619047619047616
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0188.wav",
+   "duration_s": 8.06,
+   "n_chunks": 1,
+   "reference": "which would achieve the goal, which was, quote, the emplacement of a separate, democratic, pure communist society",
+   "hypothesis": "which would achieve the goal which was, quote, the commonplace of a separate democratic, pure Communist society.",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0370.wav",
+   "duration_s": 9.63,
+   "n_chunks": 1,
+   "reference": "unhappily show that society is more than ever at the mercy of the insidious and unscrupulous administration of poisonous drugs.",
+   "hypothesis": "unhappily show that societies more than ever at the mercy of the insidious and unscrupulous administration of poisonous drugs.",
+   "wer": 0.1
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0094.wav",
+   "duration_s": 9.97,
+   "n_chunks": 1,
+   "reference": "All this time his position was one of extreme insecurity. He was standing over a mine which at any moment might explode.",
+   "hypothesis": "All this time his position was one of extreme insecurity. He was standing over a mine which at any moment might explode.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0198.wav",
+   "duration_s": 6.76,
+   "n_chunks": 1,
+   "reference": "and on a more mature consideration he realized that the limited area of the existing Newgate site,",
+   "hypothesis": "and on a more mature consideration he realized that the limited area of the existing Newgate site",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0116.wav",
+   "duration_s": 7.93,
+   "n_chunks": 1,
+   "reference": "Dr. Charles F. Gregory, chief of orthopedic surgery, operated on the wounds of Governor Connally's right wrist,",
+   "hypothesis": "Dr. Charles F. Gregory, chief of orthopedic surgery, operated on the wounds of Governor Connally's right wrist.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0291.wav",
+   "duration_s": 7.31,
+   "n_chunks": 1,
+   "reference": "Other details described by Marina Oswald coincide with facts developed independently of her statements.",
+   "hypothesis": "Other details described by Marina Oswald coincided with facts developed independently of her statements.",
+   "wer": 0.07142857142857142
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0029.wav",
+   "duration_s": 8.33,
+   "n_chunks": 1,
+   "reference": "Major Jebb, R.E., and the two prison inspectors, Messrs. Crawford and Russell, with whose names the reader is already familiar.",
+   "hypothesis": "Major Jebb, R. E., and the two prison inspectors, Messrs. Crawford and Russell, with whose names the reader is already familiar.",
+   "wer": 0.1
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0033.wav",
+   "duration_s": 9.09,
+   "n_chunks": 1,
+   "reference": "When questioned by police officers on the evening of November twenty-two, Benavides told them that he did not think that he could identify the man who fired the shots.",
+   "hypothesis": "When questioned by police officers on the evening of November twenty-two, Benavides told them that he did not think that he could identify the man who fired the shots.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0148.wav",
+   "duration_s": 8.9,
+   "n_chunks": 1,
+   "reference": "and spent in providing coals, candles, plates, knives, and forks; while all the occupants of this part of the prison",
+   "hypothesis": "and spent in providing coals, candles, plates, knives, and forks; while all the occupants of this part of the prison",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0134.wav",
+   "duration_s": 7.21,
+   "n_chunks": 1,
+   "reference": "It is time that we made a clean-cut effort to bring about that united action of management and labor,",
+   "hypothesis": "It is time that we made a clean-cut effort to bring about that united action of management and labor",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0235.wav",
+   "duration_s": 5.93,
+   "n_chunks": 1,
+   "reference": "I want forgiveness of man; I want those doors (of the prison) opened.",
+   "hypothesis": "I want forgiveness of man. I want those doors of the prison opened.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0203.wav",
+   "duration_s": 3.04,
+   "n_chunks": 1,
+   "reference": "in this crucial area of Presidential protection.",
+   "hypothesis": "In this crucial area of Presidential protection",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0146.wav",
+   "duration_s": 7.5,
+   "n_chunks": 1,
+   "reference": "and might always smoke his pipe undisturbed; for although the use of tobacco had been prohibited since the report of the Lords Committee,",
+   "hypothesis": "and might always smoke his pipe undisturbed, for although the use of tobacco had been prohibited since the report of the Lords' Committee",
+   "wer": 0.043478260869565216
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0199.wav",
+   "duration_s": 9.27,
+   "n_chunks": 1,
+   "reference": "The three FBI experts each fired three shots from the weapon at fifteen yards in six, seven, and nine seconds,",
+   "hypothesis": "The three FBI experts each fired three shots from the weapon at fifteen yards in six, seven, and nine seconds.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0032.wav",
+   "duration_s": 7.08,
+   "n_chunks": 1,
+   "reference": "and used an exceedingly beautiful type, which is indeed to look at a transition between Gothic and Roman,",
+   "hypothesis": "and used an exceedingly beautiful type, which is, indeed, to look at a transition between Gothic and Roman.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0347.wav",
+   "duration_s": 7.34,
+   "n_chunks": 1,
+   "reference": "he provided wives for them in the room of those whom (as I explained before) they strangled to save their stores.",
+   "hypothesis": "He provided wives for them in the room of those whom, as I explained before, they strangled to save their stores.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0017.wav",
+   "duration_s": 8.91,
+   "n_chunks": 1,
+   "reference": "Voebel also recalled that Oswald once outlined a plan to cut the glass in the window of a store on Rampart Street and steal a pistol,",
+   "hypothesis": "Voebel also recalled that Oswald once outlined a plan to cut the glass in the window of a store on Rampart Street and steal a pistol.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0115.wav",
+   "duration_s": 7.29,
+   "n_chunks": 1,
+   "reference": "Infirmaries separating the sexes were also to be provided, a chapel too, and warm and cold baths.",
+   "hypothesis": "infirmaries separating the sexes were also to be provided, a chapel to, and warm and cold baths.",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0014.wav",
+   "duration_s": 10.1,
+   "n_chunks": 1,
+   "reference": "based on the foregoing considerations, is convenient for distinguishing between animals and plants in all cases except the doubtful unicellar forms.",
+   "hypothesis": "based on the foregoing considerations is convenient for distinguishing between animals and plants in all cases except the doubtful unicellular forms.",
+   "wer": 0.047619047619047616
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0254.wav",
+   "duration_s": 4.42,
+   "n_chunks": 1,
+   "reference": "A life and death struggle ensued. Mullay cried \"Murder!\"",
+   "hypothesis": "A life-and-death struggle ensued, Mullay cried \"murder,\"",
+   "wer": 0.3333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0140.wav",
+   "duration_s": 6.22,
+   "n_chunks": 1,
+   "reference": "the desirable thing being \"the breaking of the line\" as in bonding masonry or brickwork",
+   "hypothesis": "the desirable thing being the breaking of the line as in bonding masonry or brickwork,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0073.wav",
+   "duration_s": 2.98,
+   "n_chunks": 1,
+   "reference": "may be shown to be modifications one of another.",
+   "hypothesis": "may be shown to be modifications one of another.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0001.wav",
+   "duration_s": 6.79,
+   "n_chunks": 1,
+   "reference": "Report of the President's Commission on the Assassination of President Kennedy. The Warren Commission Report. By",
+   "hypothesis": "Report of the President's Commission on the Assassination of President Kennedy. The Warren Commission Report. By",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0075.wav",
+   "duration_s": 5.99,
+   "n_chunks": 1,
+   "reference": "There is every reason to suppose that he poisoned his wife to obtain possession of this sum upon her death.",
+   "hypothesis": "There is every reason to suppose that he poisoned his wife to obtain possession of this sum upon her death,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0084.wav",
+   "duration_s": 5.41,
+   "n_chunks": 1,
+   "reference": "The reports prepared by those present at these interviews are set forth in appendix eleven.",
+   "hypothesis": "The reports prepared by those present at these interviews are set forth in appendix eleven.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0227.wav",
+   "duration_s": 7.89,
+   "n_chunks": 1,
+   "reference": "in case of unexpected need; and twenty-five additional agents are recommended to provide the Vice President full protection.",
+   "hypothesis": "In case of unexpected need, and twenty-five additional agents are recommended to provide the Vice President full protection.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0081.wav",
+   "duration_s": 9.36,
+   "n_chunks": 1,
+   "reference": "she looked out the breakfast-room window and saw Oswald cross the street and walk toward the driveway where her brother parked his car near the carport.",
+   "hypothesis": "She looked out the breakfast-room window and saw Oswald cross the street and walk toward the driveway where her brother parked his car near the carport.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0261.wav",
+   "duration_s": 2.38,
+   "n_chunks": 1,
+   "reference": "As a means of securing this uniformity,",
+   "hypothesis": "as a means of securing this uniformity.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0149.wav",
+   "duration_s": 9.0,
+   "n_chunks": 1,
+   "reference": "that it has been unable, as a practical matter, to exercise sufficient influence over the security precautions which surround Presidential activities.",
+   "hypothesis": "that it has been unable as a practical matter to exercise sufficient influence over the security precautions which surround Presidential activities",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0272.wav",
+   "duration_s": 6.07,
+   "n_chunks": 1,
+   "reference": "may be gathered from the statement that as many as three hundred were often admitted on the same day",
+   "hypothesis": "may be gathered from the statement that as many as three hundred were often admitted on the same day.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0162.wav",
+   "duration_s": 6.17,
+   "n_chunks": 1,
+   "reference": "Cries of Murder! murder! were now raised, and added greatly to the horrors of the scene.",
+   "hypothesis": "cries of \"murder, murder, were now raised, and added greatly to the horrors of the scene.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0211.wav",
+   "duration_s": 5.36,
+   "n_chunks": 1,
+   "reference": "But, fortunately for him, just at the last moment Calcraft was set free.",
+   "hypothesis": "but fortunately for him, just at the last moment Calcraft was set free.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0229.wav",
+   "duration_s": 7.4,
+   "n_chunks": 1,
+   "reference": "Mobbs systematically ill-used his wife for a long space of time, and at last cut her throat.",
+   "hypothesis": "Mobbs systematically ill-used his wife for a long space of time, and at last cut her throat.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0199.wav",
+   "duration_s": 8.44,
+   "n_chunks": 1,
+   "reference": "but in the twenty-seventh George the second the right of presentation was bought by the Crown for ten thousand, five hundred pounds.",
+   "hypothesis": "but in the twenty-seventh George the second the right of presentation was bought by the crown for ten thousand five hundred pounds.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0008.wav",
+   "duration_s": 7.53,
+   "n_chunks": 1,
+   "reference": "The first person to see Oswald after the assassination was Patrolman M. L. Baker of the Dallas Police Department.",
+   "hypothesis": "The first person to see Oswald after the assassination was Patrolman M.L. Baker of the Dallas Police Department.",
+   "wer": 0.10526315789473684
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0101.wav",
+   "duration_s": 7.83,
+   "n_chunks": 1,
+   "reference": "Throughout both the animal and vegetable kingdoms dwarfed and useless representatives of organs are constantly met with,",
+   "hypothesis": "throughout both the animal and vegetable kingdoms, dwarfed and useless representatives of organs are constantly met with,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0096.wav",
+   "duration_s": 5.51,
+   "n_chunks": 1,
+   "reference": "because of the overwhelming evidence that Oswald was far away from the building by that time.",
+   "hypothesis": "because of the overwhelming evidence that Oswald was far away from the building by that time.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0106.wav",
+   "duration_s": 9.3,
+   "n_chunks": 1,
+   "reference": "Restricting the coverage in this way would avoid unnecessary controversy over the inclusion or exclusion of other officials who are in the order of succession",
+   "hypothesis": "restraining the coverage in this way would avoid unnecessary controversy over the inclusion or exclusion of other officials who are in the order of succession",
+   "wer": 0.04
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0165.wav",
+   "duration_s": 9.19,
+   "n_chunks": 1,
+   "reference": "which first appeared in the appropriation of the Department of Justice in nineteen ten under the heading, quote, Miscellaneous Objects, end quote.",
+   "hypothesis": "which first appeared in the appropriation of the Department of Justice in nineteen ten, under the heading, quote, miscellaneous objects, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0010.wav",
+   "duration_s": 6.89,
+   "n_chunks": 1,
+   "reference": "As regards the first, however, Sir James Graham, when Home Secretary in eighteen forty-three,",
+   "hypothesis": "As regards the first, however, Sir James Graham, when Home Secretary in eighteen forty-three,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0030.wav",
+   "duration_s": 5.51,
+   "n_chunks": 1,
+   "reference": "These subordinate chiefs were also rewarded out of the scanty prison rations.",
+   "hypothesis": "These subordinate chiefs were also rewarded out of the scanty prison rations.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0070.wav",
+   "duration_s": 4.07,
+   "n_chunks": 1,
+   "reference": "whence he passed to a better position under the Crystal Palace Company.",
+   "hypothesis": "Whence he passed to a better position under the Cristel palis company.",
+   "wer": 0.16666666666666666
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0262.wav",
+   "duration_s": 6.8,
+   "n_chunks": 1,
+   "reference": "whom she was to have married, and in whose company she had left her own lodgings to visit his in Camberwell.",
+   "hypothesis": "whom she was to have married, and in whose company she had left her own lodgings to visit his in Camberwell.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0082.wav",
+   "duration_s": 9.89,
+   "n_chunks": 1,
+   "reference": "The middle yard, as far as its limits would permit, was appropriated to felons and transports. The wards here were generally very crowded.",
+   "hypothesis": "The middle yard, as far as its limits would permit, was appropriated to felons and transports. The wards here were generally very crowded.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0107.wav",
+   "duration_s": 5.8,
+   "n_chunks": 1,
+   "reference": "Meanwhile the absconding clerk had coolly driven to a favorite dining-place in the West End,",
+   "hypothesis": "itably the absconding clerk had coolly driven to a favorite dining-place in the West End,",
+   "wer": 0.06666666666666667
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0183.wav",
+   "duration_s": 6.53,
+   "n_chunks": 1,
+   "reference": "His manner was generally self-possessed, but his face was marked with \"uneasy earnestness,\"",
+   "hypothesis": "His manner was generally self-possessed, but his face was marked with uneasy earnestness.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0037.wav",
+   "duration_s": 8.59,
+   "n_chunks": 1,
+   "reference": "The oven must be steady, but not so hot as for white bread, nor will the Graham bread be done quite so soon as that made of bolted flour.",
+   "hypothesis": "The oven must be steady, but not so hot as for white bread, nor will the graham bread be done quite so soon as that made of bolted flour.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0070.wav",
+   "duration_s": 3.92,
+   "n_chunks": 1,
+   "reference": "The sentences inflicted in front of Newgate were not limited to hanging.",
+   "hypothesis": "The sentences inflicted in front of Newgate were not limited to hanging.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0043.wav",
+   "duration_s": 3.12,
+   "n_chunks": 1,
+   "reference": "and mean nothing more than similarity of environment.",
+   "hypothesis": "and mean nothing more than similarity of environment.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0423.wav",
+   "duration_s": 8.68,
+   "n_chunks": 1,
+   "reference": "In eighteen twelve, James Claudius Rich, the British Resident at Baghdad, made the first complete examination of the ruins.",
+   "hypothesis": "In eighteen twelve James Clodius rich, the British resident at Baghdad, made the first complete examination of the ruins,",
+   "wer": 0.05263157894736842
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0243.wav",
+   "duration_s": 4.96,
+   "n_chunks": 1,
+   "reference": "Only one stayed as long as a half hour, and none had any beverage there.",
+   "hypothesis": "only one stayed as long as a half hour and none had any beverage there.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0109.wav",
+   "duration_s": 4.14,
+   "n_chunks": 1,
+   "reference": "The allotment of funds for desirable projects has already begun.",
+   "hypothesis": "The allotment of funds for desirable project has already begun.",
+   "wer": 0.1
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0017.wav",
+   "duration_s": 6.29,
+   "n_chunks": 1,
+   "reference": "Attracted by the sound of the sirens, Mrs. Postal stepped out of the box office and walked to the curb.",
+   "hypothesis": "attracted by the sound of the syrens, Mrs. Postal stepped out of the box office and walked to the curb.",
+   "wer": 0.05
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0015.wav",
+   "duration_s": 6.23,
+   "n_chunks": 1,
+   "reference": "but he saw the policeman leave the car, heard three or four shots, and then saw the policeman fall.",
+   "hypothesis": "But he saw the policeman leave the car, heard three or four shots, and then saw the policeman fall.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0054.wav",
+   "duration_s": 7.68,
+   "n_chunks": 1,
+   "reference": "a maidservant, Sarah Thomas, murdered her mistress, an aged woman, by beating out her brains with a stone.",
+   "hypothesis": "A maid-servant, Serena thomas, murdered her mistress, an aged woman, by beating out her brains with a stone.",
+   "wer": 0.05555555555555555
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0067.wav",
+   "duration_s": 6.51,
+   "n_chunks": 1,
+   "reference": "As Oswald, handcuffed, was led from the theatre, he was, according to McDonald, quote,",
+   "hypothesis": "As Oswald, handcuffed, was led from the theatre, he was, according to \"Mcconald, quote,",
+   "wer": 0.07142857142857142
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0436.wav",
+   "duration_s": 9.85,
+   "n_chunks": 1,
+   "reference": "pointing to an aperture for ventilating the cell. On the morning of execution he asked how far it was to the gallows, and was told it was quite close.",
+   "hypothesis": "pointing to an aperture for ventilating the cell. On the morning of execution he asked how far it was to the gallows, and was told it was quite close.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0224.wav",
+   "duration_s": 3.19,
+   "n_chunks": 1,
+   "reference": "the difficulty was to get a copy of the second key.",
+   "hypothesis": "The difficulty was to get a copy of the second key.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0014.wav",
+   "duration_s": 7.83,
+   "n_chunks": 1,
+   "reference": "Two days later, quote, some big guy, probably from a high school -- he looked like a tremendous football player, end quote,",
+   "hypothesis": "two days later, quote, Some big guy, probably from a high school, he looked like a tremendous football player, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0022.wav",
+   "duration_s": 8.19,
+   "n_chunks": 1,
+   "reference": "It was also easily established that the hat found in the carriage had been bought at Walker's, a hatter's in Crawford Street,",
+   "hypothesis": "It was also easily established that the hat found in the carriage had been bought at Walker's, a hatters' in Crawford Street,",
+   "wer": 0.045454545454545456
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0179.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "Hosty did nothing further in connection with the Oswald case until after the assassination. On November one, nineteen sixty-three,",
+   "hypothesis": "Hosty did nothing further in connection with the Oswald case until after the assassination. On November one, nineteen sixty-three,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0005.wav",
+   "duration_s": 6.14,
+   "n_chunks": 1,
+   "reference": "The terrible spectacle was as demoralizing to the public, for whose admonition it was intended,",
+   "hypothesis": "The terrible spectacle was as demoralizing to the public for whose admonition it was intended,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0243.wav",
+   "duration_s": 8.78,
+   "n_chunks": 1,
+   "reference": "Nevertheless a committee of the House of Commons was appointed in eighteen thirty-one to report upon the whole system of secondary punishments,",
+   "hypothesis": "nevertheless a committee of the House of Commons was appointed in eighteen thirty-one to report upon the whole system of secondary punishments,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0099.wav",
+   "duration_s": 9.1,
+   "n_chunks": 1,
+   "reference": "Agent Lawson did the advance work alone from November thirteen to November eighteen, when he was joined by Agent David B. Grant,",
+   "hypothesis": "Agent Lawson did the advance work alone, from November thirteen to November eighteen, when he was joined by Agent David B. Grant.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0115.wav",
+   "duration_s": 7.81,
+   "n_chunks": 1,
+   "reference": "It was stated in evidence that the monies obtained by these forgeries amounted to eight thousand pounds or ten thousand pounds,",
+   "hypothesis": "It was stated in evidence that the monies obtained by these forgeries amounted to eight thousand pounds or ten thousand pounds.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0053.wav",
+   "duration_s": 9.53,
+   "n_chunks": 1,
+   "reference": "and our modern practice has prudently tried to steer between the two extremes, accepting as the best system a judicious combination of both.",
+   "hypothesis": "and our modern practice has prudently tried to steer between the two extremes, accepting as the best system a judicious combination of both",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0317.wav",
+   "duration_s": 8.33,
+   "n_chunks": 1,
+   "reference": "and one warder admitted that he was to have one thousand pounds more paid to him, and to be provided with a passage to Australia.",
+   "hypothesis": "and one warder admitted that he was to have one thousand pounds more paid to him, and to be provided with a passage to Australia.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0178.wav",
+   "duration_s": 7.8,
+   "n_chunks": 1,
+   "reference": "and abandoned because of the expense. As to the entire reconstruction of Newgate, nothing had been done as yet.",
+   "hypothesis": "and abandoned because of the expense. As to the entire reconstruction of Newgate, nothing had been done as yet.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0213.wav",
+   "duration_s": 5.63,
+   "n_chunks": 1,
+   "reference": "Marina Oswald gave as her opinion that the mail-order coupon was in Oswald's handwriting.",
+   "hypothesis": "Marina Oswald gave as her opinion that the mail-order coupon was in Oswald's handwriting.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0068.wav",
+   "duration_s": 4.62,
+   "n_chunks": 1,
+   "reference": "Additional testimony linking Oswald with the point from which the shots were fired",
+   "hypothesis": "additional testimony linking Oswald with the point from which the shots were fired",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0014.wav",
+   "duration_s": 2.81,
+   "n_chunks": 1,
+   "reference": "at the time of President Kennedy's assassination.",
+   "hypothesis": "At the time of President Kennedy's assassination",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0128.wav",
+   "duration_s": 5.95,
+   "n_chunks": 1,
+   "reference": "to conduct an additional investigation of Oswald in view of the activities which had led to his arrest.",
+   "hypothesis": "to conduct an additional investigation of Oswald in view of the activities which had led to his arrest.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0277.wav",
+   "duration_s": 1.26,
+   "n_chunks": 1,
+   "reference": "The soldiers then?",
+   "hypothesis": "The soldiers then",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0186.wav",
+   "duration_s": 2.26,
+   "n_chunks": 1,
+   "reference": "by the blacksmith in the usual way.",
+   "hypothesis": "by the blacksmith in the usual way.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0139.wav",
+   "duration_s": 4.92,
+   "n_chunks": 1,
+   "reference": "In spite of the throng, owing to the excellent arrangements made by the sheriffs,",
+   "hypothesis": "In spite of the throng, owing to the excellent arrangements made by the sheriffs,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0122.wav",
+   "duration_s": 5.93,
+   "n_chunks": 1,
+   "reference": "It should be made clear that the Secret Service will in no way seek to duplicate the intelligence",
+   "hypothesis": "It should be made clear that the Secret Service will in no way seek to duplicate the intelligence",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0141.wav",
+   "duration_s": 3.69,
+   "n_chunks": 1,
+   "reference": "The general solidity of a page is much to be sought for",
+   "hypothesis": "The general solidity of a page is much to be sought for.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0182.wav",
+   "duration_s": 8.85,
+   "n_chunks": 1,
+   "reference": "The person in the window was a white man and, quote, looked to me like he was looking straight at the Triple Underpass, end quote, down Elm Street.",
+   "hypothesis": "The person in the window was a white man, and, quote, looked to me like he was looking straight at the Triple Underpass, end quote, down Elm Street.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0074.wav",
+   "duration_s": 10.0,
+   "n_chunks": 1,
+   "reference": "Sometimes a piece is enlarged, sometimes diminished, or even becomes obsolete; sometimes several pieces are consolidated into one;",
+   "hypothesis": "sometimes a piece is enlarged, sometimes diminished, or even becomes obsolete; sometimes several pieces are consolidated into one.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0036.wav",
+   "duration_s": 8.87,
+   "n_chunks": 1,
+   "reference": "it was hoped that their rulers would hire accommodation in the county prisons, and that the inferior establishments would in course of time disappear.",
+   "hypothesis": "It was hoped that their rulers would hire accommodation in the county prisons, and that the inferior establishments would in course of time disappear.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0139.wav",
+   "duration_s": 7.33,
+   "n_chunks": 1,
+   "reference": "converge toward the conclusion that the nerve fibers, which have been regarded as ultimate elements of nervous tissue,",
+   "hypothesis": "convert toward the conclusion that the nerve fibers, which have been regarded as ultimate elements of nervous tissue,",
+   "wer": 0.05555555555555555
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0122.wav",
+   "duration_s": 3.35,
+   "n_chunks": 1,
+   "reference": "It was said in last year's Democratic platform,",
+   "hypothesis": "It was said in last year's democratic platform",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0189.wav",
+   "duration_s": 5.37,
+   "n_chunks": 1,
+   "reference": "The great principles of classification, cleanliness, and employment were closely observed.",
+   "hypothesis": "the great principles of classification, cleanliness and employment, were closely observed.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0052.wav",
+   "duration_s": 3.22,
+   "n_chunks": 1,
+   "reference": "which Howard had eulogized some forty years before.",
+   "hypothesis": "which Howard had eulogized some forty years before.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0283.wav",
+   "duration_s": 5.57,
+   "n_chunks": 1,
+   "reference": "this time Calcraft adding his weight to the body, and the strangulation was completed.",
+   "hypothesis": "This time Calcraft adding his weight to the body, and the strangulation was completed.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0190.wav",
+   "duration_s": 7.91,
+   "n_chunks": 1,
+   "reference": "\"I have no idea who the sheriffs will get to do the work after me,\" said Foxen, adding that his assistant, Tom Cheshire,",
+   "hypothesis": "I have no idea who the sheriffs will get to do the work after me said Foxen, adding that his assistant, Tom Cheshire,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0181.wav",
+   "duration_s": 8.19,
+   "n_chunks": 1,
+   "reference": "The Cubans would not, however, give him a visa until he had received one from the Soviets, which involved a delay of several months.",
+   "hypothesis": "The cubans would not, however, give him a visa until he had received one from the Soviet, which involved a delay of several months.",
+   "wer": 0.041666666666666664
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0284.wav",
+   "duration_s": 10.1,
+   "n_chunks": 1,
+   "reference": "It was a special evil of this part of the prison, that the devotional exercises, originally so profitable, had grown into a kind of edifying spectacle,",
+   "hypothesis": "It was a special evil of this part of the prison that the devotional exercises, originally so profitable, had grown into a kind of edifying spectacle,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0196.wav",
+   "duration_s": 9.85,
+   "n_chunks": 1,
+   "reference": "On the other hand, it is urged that all features of the protection of the President and his family should be committed to an elite and independent corps.",
+   "hypothesis": "On the other hand, it is urged that all features of the protection of the President and his family should be committed to an elite and independent corps",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0163.wav",
+   "duration_s": 6.65,
+   "n_chunks": 1,
+   "reference": "I will now retrace my steps and give some account of the more remarkable murders during that period.",
+   "hypothesis": "I will now retrace my steps, and give some account of the more remarkable murders during that period.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0129.wav",
+   "duration_s": 9.59,
+   "n_chunks": 1,
+   "reference": "while the CIA has the primary responsibility for collecting intelligence overseas to supplement information acquired by the Department of State.",
+   "hypothesis": "while the CIA has the primary responsibility for collecting intelligence overseas to supplement information acquired by the Department of State.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0058.wav",
+   "duration_s": 7.52,
+   "n_chunks": 1,
+   "reference": "Secondly, agents are instructed to remove the President as quickly as possible from known or impending danger.",
+   "hypothesis": "secondly, agents are instructed to remove the President as quickly as possible from known or impending danger.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0002.wav",
+   "duration_s": 8.98,
+   "n_chunks": 1,
+   "reference": "The Warren Commission Report. By The President's Commission on the Assassination of President Kennedy. Chapter four. The Assassin: Part three.",
+   "hypothesis": "The Warren Commission Report. By The President's Commission on the Assassination of President Kennedy. Chapter four. The Assassin: Part three.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0049.wav",
+   "duration_s": 6.07,
+   "n_chunks": 1,
+   "reference": "the structural elements remain, but are profoundly modified to perform totally different functions.",
+   "hypothesis": "the structural elements remain, but are profoundly modified to perform totally different functions.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0178.wav",
+   "duration_s": 8.95,
+   "n_chunks": 1,
+   "reference": "We all know that private banking actually exists by virtue of the permission of and regulation by the people as a whole,",
+   "hypothesis": "We all know that private banking actually exists by virtue of the permission of and regulation by the people as a whole.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0179.wav",
+   "duration_s": 4.5,
+   "n_chunks": 1,
+   "reference": "He apparently based his claim for a visa in transit to Russia",
+   "hypothesis": "He apparently based his claim for a visa in transit to Russia",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0225.wav",
+   "duration_s": 5.1,
+   "n_chunks": 1,
+   "reference": "but after the funeral William Roupell produced another and a later will,",
+   "hypothesis": "But after the funeral William Roupell produced another, and a later will,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0073.wav",
+   "duration_s": 9.92,
+   "n_chunks": 1,
+   "reference": "The walls of the palaces of many of the Assyrian kings were lined with great stone slabs engraved with reliefs and sometimes with the portrait of a king.",
+   "hypothesis": "the walls of the palaces of many of the Assyrian kings were lined with great stone slabs, engraved with reliefs, and sometimes with the portrait of a king.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0132.wav",
+   "duration_s": 8.76,
+   "n_chunks": 1,
+   "reference": "after absorption into the cells the elements of the starch (or glucose) are, by the living protoplasm, in some unknown way",
+   "hypothesis": "After absorption into the cells the elements of the starch or glucose are by the living protoplasm in some unknown way",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0314.wav",
+   "duration_s": 6.11,
+   "n_chunks": 1,
+   "reference": "Certain friends of the prisoners were watched, and found to be in communication with these warders,",
+   "hypothesis": "Certain friends of the prisoners were watched, and found to be in communication with these warders,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0281.wav",
+   "duration_s": 5.27,
+   "n_chunks": 1,
+   "reference": "Yet their role of protecting the President is so important to the well-being of the country",
+   "hypothesis": "Yet their role of protecting the President is so important to the well-being of the country",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0008.wav",
+   "duration_s": 1.24,
+   "n_chunks": 1,
+   "reference": "their especial care.",
+   "hypothesis": "their especial care.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0064.wav",
+   "duration_s": 8.83,
+   "n_chunks": 1,
+   "reference": "When the criminals are tied up and prepared for their fate, this floor suddenly falls down, upon withdrawing the supporters inwards.",
+   "hypothesis": "When the criminals are tied up and prepared for their fate, this floor suddenly falls down upon withdrawing the supporters \"inwards.\"",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0189.wav",
+   "duration_s": 6.95,
+   "n_chunks": 1,
+   "reference": "PRS had received, over a twenty-year period, basic information on some fifty thousand cases;",
+   "hypothesis": "PRS had received over a twenty-year period basic information on some fifty thousand cases",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0006.wav",
+   "duration_s": 5.86,
+   "n_chunks": 1,
+   "reference": "and the dissimilarity of its protective functions to most activities of the Department of the Treasury",
+   "hypothesis": "and the dissimilarity of its protective functions to most activities of the Department of the Treasury",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0082.wav",
+   "duration_s": 6.08,
+   "n_chunks": 1,
+   "reference": "End quote. As his, quote, principal reason, end quote, for renouncing his citizenship",
+   "hypothesis": "end quote. as his, quote, principal reason, end quote, for renouncing his citizenship,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0175.wav",
+   "duration_s": 5.72,
+   "n_chunks": 1,
+   "reference": "and in eighteen forty-one this was accepted as the almost universally established rule.",
+   "hypothesis": "and in eighteen forty-one this was accepted as the almost universally established rule.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0114.wav",
+   "duration_s": 4.2,
+   "n_chunks": 1,
+   "reference": "Neither elevator could have been used by Oswald as a means of descent.",
+   "hypothesis": "neither elevator could have been used by Oswald as a means of descent.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0163.wav",
+   "duration_s": 7.59,
+   "n_chunks": 1,
+   "reference": "But nothing has been supplied to the bean save water, carbonic acid, ammonia, potash, lime,",
+   "hypothesis": "but nothing has been supplied to the beans save water, carbonic acid, ammonia, potash, lime,",
+   "wer": 0.06666666666666667
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0118.wav",
+   "duration_s": 8.47,
+   "n_chunks": 1,
+   "reference": "that the description of the suspect in the Tippit shooting was similar to the description which had been given by Brennan in connection with the assassination.",
+   "hypothesis": "that the description of the suspect in the Tippit shooting was similar to the description which had been given by Brennan in connection with the assassination.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0205.wav",
+   "duration_s": 3.0,
+   "n_chunks": 1,
+   "reference": "five point six, and six point five seconds.",
+   "hypothesis": "five point six and six point five seconds.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0296.wav",
+   "duration_s": 4.22,
+   "n_chunks": 1,
+   "reference": "Hardwicke, or \"Ralph,\" appealed to Saward in his difficulty",
+   "hypothesis": "Hardwick or Ralph, appealed to Saward in his difficulty.",
+   "wer": 0.1111111111111111
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0084.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "referring to them as experiences that he did not intend to have himself, even though he stated that he had never held a civilian job.",
+   "hypothesis": "referring to them as experiences that he did not intend to have himself, even though he stated that he had never held a civilian job.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0024.wav",
+   "duration_s": 7.79,
+   "n_chunks": 1,
+   "reference": "Oswald replied, quote, I'm going home to get some curtain rods to put in an apartment, end quote.",
+   "hypothesis": "Oswald replied, quote, I'm going home to get some curtain rods, to put in an apartment, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0386.wav",
+   "duration_s": 7.69,
+   "n_chunks": 1,
+   "reference": "that no complete reform could be accomplished so long as the prisons were left under the jurisdiction of the local authorities.",
+   "hypothesis": "that no complete reform could be accomplished so long as the prisons were left under the jurisdiction of the local authorities.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0159.wav",
+   "duration_s": 4.89,
+   "n_chunks": 1,
+   "reference": "The Commission, therefore, does not base its conclusion concerning the identity of the assassin",
+   "hypothesis": "The Commission, therefore, does not base its conclusion concerning the identity of the assassin",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0211.wav",
+   "duration_s": 8.91,
+   "n_chunks": 1,
+   "reference": "the jail consisted of six cells, frequently so damp that the moisture trickled down the walls; there was not space for air or exercise,",
+   "hypothesis": "The jail consisted of six cells frequently so damp that the moisture trickled down the walls, there was not space for air or exercise;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0018.wav",
+   "duration_s": 7.75,
+   "n_chunks": 1,
+   "reference": "moreover, the gross expenditure was increased \"partly from its being considered necessary, as it was a national prison,",
+   "hypothesis": "moreover, the gross expenditure was increased partly from its being considered necessary as it was a national prison,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0200.wav",
+   "duration_s": 9.83,
+   "n_chunks": 1,
+   "reference": "\"Young England,\" which Oxford had evolved out of his own inflated self-conceit, and which had never any real corporeal existence.",
+   "hypothesis": "",
+   "wer": 1.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0174.wav",
+   "duration_s": 1.49,
+   "n_chunks": 1,
+   "reference": "Their results were negative.",
+   "hypothesis": "their results were negative.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0245.wav",
+   "duration_s": 8.96,
+   "n_chunks": 1,
+   "reference": "one of the equerries. The Queen was untouched, and at first, it is said, hardly realized the danger she had escaped.",
+   "hypothesis": "(one of the equerries) the Queen was untouched, and at first it is said hardly realized the danger she had escaped.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0050.wav",
+   "duration_s": 8.25,
+   "n_chunks": 1,
+   "reference": "Police reports also fail to reflect any activity on Oswald's part prior to August nine, nineteen sixty-three,",
+   "hypothesis": "Police reports also failed to reflect any activity on Oswald's part prior to August nine, nineteen sixty-three.",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0188.wav",
+   "duration_s": 8.67,
+   "n_chunks": 1,
+   "reference": "Among these guns was a thirty-eight Special caliber Smith and Wesson revolver, serial Number V five one zero two one zero,",
+   "hypothesis": "Among these guns was a thirty-eight Special caliber Smith and Wesson revolver, serial number V five one zero two one zero,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0183.wav",
+   "duration_s": 6.32,
+   "n_chunks": 1,
+   "reference": "and who are in penal or hospital custody are listed only in the general files of PRS,",
+   "hypothesis": "and who are in penal or hospital custody are listed only in the general files of PRS.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0010.wav",
+   "duration_s": 7.04,
+   "n_chunks": 1,
+   "reference": "(two) testimony of firearms identification experts establishing the identity of the murder weapon,",
+   "hypothesis": "(two) testimony of firearms identification experts establishing the identity of the murder weapon,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0208.wav",
+   "duration_s": 5.06,
+   "n_chunks": 1,
+   "reference": "Some years later an eye-witness published a graphic account of one of these scenes.",
+   "hypothesis": "Some years later an eyewitness published a graphic account of one of these scenes.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0087.wav",
+   "duration_s": 7.36,
+   "n_chunks": 1,
+   "reference": "It must be admitted that so far but little effort had been made to counteract the evils of indiscriminate association.",
+   "hypothesis": "It must be admitted that so far but little effort had been made to counteract the evils of indiscriminate association.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0216.wav",
+   "duration_s": 4.85,
+   "n_chunks": 1,
+   "reference": "Eventually Holloway was decided upon as a site for the new city prison.",
+   "hypothesis": "eventually Holloway was decided upon as a site for the new city prison.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0117.wav",
+   "duration_s": 7.45,
+   "n_chunks": 1,
+   "reference": "is to collect, process, and evaluate information about persons or groups who may be a danger to the President.",
+   "hypothesis": "is to collect process and evaluate information about persons or groups who may be a danger to the President.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0259.wav",
+   "duration_s": 9.05,
+   "n_chunks": 1,
+   "reference": "However, Chief Rowley did not condone the action of the off-duty agents, particularly since it violated a regulation of the Secret Service,",
+   "hypothesis": "however, Chief Rowley did not condone the action of the off-duty agents, particularly since it violated a regulation of the Secret Service",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0193.wav",
+   "duration_s": 5.31,
+   "n_chunks": 1,
+   "reference": "It was proved that Mrs. Wilson had given Mrs. Soames something peculiar to drink,",
+   "hypothesis": "It was proved that Mrs. Wilson had given Mrs. soames something peculiar to drink,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0059.wav",
+   "duration_s": 9.63,
+   "n_chunks": 1,
+   "reference": "Their victim was a man named Patrick O'Connor, a Custom-House gauger, who had been a suitor of Marie de Roux before she became Mrs. Manning.",
+   "hypothesis": "their victim was a man named Patrick O'Connor, a custom-house gauger, who had been a suitor of Marie de Rue before she became Mrs. Manning.",
+   "wer": 0.04
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0205.wav",
+   "duration_s": 6.46,
+   "n_chunks": 1,
+   "reference": "he received a retaining fee of five pounds, five shillings, with the usual guinea for each job;",
+   "hypothesis": "He received a retaining fee of five pound, five shillings, with the usual guinea for each job.",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0149.wav",
+   "duration_s": 5.6,
+   "n_chunks": 1,
+   "reference": "Brennan appeared to revert to his earlier inability to make a positive identification,",
+   "hypothesis": "Brennan appeared to revert to his earlier inability to make a positive identification.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0054.wav",
+   "duration_s": 9.49,
+   "n_chunks": 1,
+   "reference": "At that point, direction of the President's treatment was undertaken by Dr. Malcolm O. Perry, who arrived at trauma room one a few moments after the President.",
+   "hypothesis": "At that point, direction of the President's treatment was undertaken by Dr. Malcolm O. Perry, who arrived at trauma room one a few moments after the President.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0156.wav",
+   "duration_s": 3.0,
+   "n_chunks": 1,
+   "reference": "and told her sister as much when they last met.",
+   "hypothesis": "and told her sister as much when they last met.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0228.wav",
+   "duration_s": 7.21,
+   "n_chunks": 1,
+   "reference": "their harsh and half-cracked voices full of maudlin, besotted sympathy for those about to die.",
+   "hypothesis": "their harsh and half-cracked voices full of maudlin, besotted sympathy for those about to die.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0295.wav",
+   "duration_s": 5.85,
+   "n_chunks": 1,
+   "reference": "The committee seems to have fully realized, even at this early date (eighteen fifteen),",
+   "hypothesis": "The Committee seems to have fully realized even at this early date (eighteen fifteen)",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0064.wav",
+   "duration_s": 7.17,
+   "n_chunks": 1,
+   "reference": "is found now-a-days to be really efficacious. The main recommendations, however, are based upon common sense",
+   "hypothesis": "is found nowadays to be really efficacious. The main recommendations, however, are based upon common sense.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0139.wav",
+   "duration_s": 7.57,
+   "n_chunks": 1,
+   "reference": "Solomons, had sold bar gold to the value of one thousand two hundred pounds to certain bullion dealers.",
+   "hypothesis": "Solomons had sold bar gold to the value of one thousand two hundred pounds to certain bullion dealers.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0240.wav",
+   "duration_s": 8.6,
+   "n_chunks": 1,
+   "reference": "Then followed sounds more distinct and audible, in which ginger-beer, pies, fried fish, sandwiches, and fruit",
+   "hypothesis": "then followed sounds more distinct and audible, in which ginger-beer, pies, fried fish, sandwiches and fruit",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0213.wav",
+   "duration_s": 9.63,
+   "n_chunks": 1,
+   "reference": "would meet our specific criteria, none of them alone. But, it is when you begin adding them up to some degree that you begin to get criteria that, are meaningful.",
+   "hypothesis": "would meet our specific criteria not of them alone but it is when you begin adding them up to some degree that you begin to get criteria that are meaningful.",
+   "wer": 0.03333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0064.wav",
+   "duration_s": 8.62,
+   "n_chunks": 1,
+   "reference": "Having in mind that in succeeding generations many other problems then undreamed of would become national problems",
+   "hypothesis": "having in mind that in succeeding generations many other problems then undreamed of would become national problems",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0219.wav",
+   "duration_s": 10.03,
+   "n_chunks": 1,
+   "reference": "Oswald demonstrated his thinking in connection with his return to the United States by preparing two sets of identical questions of the type which he might have thought",
+   "hypothesis": "Oswald demonstrated his thinking in connection with his return to the United States by preparing two sets of identical questions of the type which he might have thought",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0042.wav",
+   "duration_s": 10.03,
+   "n_chunks": 1,
+   "reference": "Since the vestibule door is only a few feet from the lunchroom door, the man must have entered the vestibule only a second or two before Baker arrived at the top of the stairwell.",
+   "hypothesis": "Since the vestibule door is only a few feet from the lunchroom door, the man must have entered the vestibule only a second or two before Baker arrived at the top of the stairwell.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0199.wav",
+   "duration_s": 1.13,
+   "n_chunks": 1,
+   "reference": "After a little",
+   "hypothesis": "After a little,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0040.wav",
+   "duration_s": 8.42,
+   "n_chunks": 1,
+   "reference": "Men like Mobbs, the miscreant known as \"General Haynau\" on account of his blood-thirstiness, still murdered their wives;",
+   "hypothesis": "men like Mobs, the miscreant known as General Hay now, on account of his bloodthirstiness, still murdered their wives,",
+   "wer": 0.16666666666666666
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0120.wav",
+   "duration_s": 6.5,
+   "n_chunks": 1,
+   "reference": "by drawing briefs and petitions for his fellows. There was a recognized charge of five shillings per brief,",
+   "hypothesis": "by drawing brief sententiouss for his fellows. There was a recognized charge of five shillings per brief,",
+   "wer": 0.16666666666666666
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0043.wav",
+   "duration_s": 7.79,
+   "n_chunks": 1,
+   "reference": "he stated that he was then alone in his efforts on behalf of FPCC, but he attributed his lack of support",
+   "hypothesis": "He stated that he was then alone in his efforts on behalf of F.P.C.C. but he attributed his lack of support",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0138.wav",
+   "duration_s": 6.31,
+   "n_chunks": 1,
+   "reference": "this is the tendency to the formation of ugly meandering white lines or \"rivers\" in the page",
+   "hypothesis": "This is the tendency to the formation of ugly meandering white lines or rivers in the page",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0191.wav",
+   "duration_s": 2.55,
+   "n_chunks": 1,
+   "reference": "The old enemies of Babylon rejoiced.",
+   "hypothesis": "The old enemies of Babylon rejoiced.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0032.wav",
+   "duration_s": 7.98,
+   "n_chunks": 1,
+   "reference": "as it were, into an assemblage of organisms which partake of the characters of both kingdoms and cannot without a certain violence",
+   "hypothesis": "as it were, into an assemblage of organisms which partake of the characters of both kingdoms, and cannot, without a certain violence,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0134.wav",
+   "duration_s": 9.49,
+   "n_chunks": 1,
+   "reference": "Frazier could easily have been mistaken when he stated that Oswald held the bottom of the bag cupped in his hand with the upper end tucked into his armpit.",
+   "hypothesis": "Frazier could easily have been mistaken when he stated that Oswald held the bottom of the bag cupped in his hand with the upper end tucked into his armpit.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0129.wav",
+   "duration_s": 2.1,
+   "n_chunks": 1,
+   "reference": "firing it, with ten rounds.",
+   "hypothesis": "firing it with ten rounds.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0156.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "His arrest and conviction cast dismay over the whole gang of receivers, and for a time seriously checked the nefarious traffic.",
+   "hypothesis": "His arrest and conviction cast dismay over the whole gang of receivers, and for a time seriously checked the nefarious traffic.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0305.wav",
+   "duration_s": 7.62,
+   "n_chunks": 1,
+   "reference": "The bills were sent as a matter of form to the drawer to have the date added, and the forgery was at once detected.",
+   "hypothesis": "The bills were sent as a matter of form to the drawer to have the date added, and the forgery was at once detected.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0166.wav",
+   "duration_s": 9.4,
+   "n_chunks": 1,
+   "reference": "we must make it a national principle that we will not tolerate a large army of unemployed and that we will arrange our national economy",
+   "hypothesis": "We must make it a national principle that we will not tolerate a large army of unemployed, and that we will arrange our national economy",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0010.wav",
+   "duration_s": 4.5,
+   "n_chunks": 1,
+   "reference": "with a few bright exceptions, still deplorable and disgraceful.",
+   "hypothesis": "with a few bright exceptions, still deplorable and disgraceful.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0082.wav",
+   "duration_s": 5.96,
+   "n_chunks": 1,
+   "reference": "and noted that Oswald's verbal and clerical potential was, quote, outstanding, end quote.",
+   "hypothesis": "and noted that Oswald's verbal and clerical potential was, quote, outstanding, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0124.wav",
+   "duration_s": 9.12,
+   "n_chunks": 1,
+   "reference": "Five of the conspirators, Thistlewood, Ings, Brunt, Davidson, and Tidd, were sentenced to death,",
+   "hypothesis": "five of the conspirators, Thistlewood, Ings, Brunt, Davidson, and Tidd were sentenced to death.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0329.wav",
+   "duration_s": 7.65,
+   "n_chunks": 1,
+   "reference": "In common justice to them, it must be admitted that immediate effect was given to all that could be easily carried out.",
+   "hypothesis": "In common justice to them, it must be admitted that immediate effect was given to all that could be easily carried out;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ014-0295.wav",
+   "duration_s": 5.38,
+   "n_chunks": 1,
+   "reference": "This man got up to look for him, and found him hanging from the bars of a neighboring room.",
+   "hypothesis": "This man got up to look for him and found him hanging from the bars of a neighboring room.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0121.wav",
+   "duration_s": 8.6,
+   "n_chunks": 1,
+   "reference": "Detailed formal agreements embodying these arrangements should be worked out between the Secret Service and both of these agencies.",
+   "hypothesis": "detailed formal agreements embodying these arrangements should be worked out between the Secret Service and both of these agencies.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0149.wav",
+   "duration_s": 7.44,
+   "n_chunks": 1,
+   "reference": "to safeguard, define and enforce collective bargaining, and, while retaining fair competition,",
+   "hypothesis": "to safeguard, define and enforce collective bargaining; and while retaining fair competition",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0001.wav",
+   "duration_s": 8.34,
+   "n_chunks": 1,
+   "reference": "The Chronicles of Newgate, Volume two. By Arthur Griffiths. Section fourteen: Newgate notorieties, part one",
+   "hypothesis": "The Chronicles of Newgate, Volume two. By Arthur Griffiths. Section fourteen: Newgate notorieties, part one.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0116.wav",
+   "duration_s": 7.04,
+   "n_chunks": 1,
+   "reference": "On August twenty-two, it learned that Oswald had appeared on a radio discussion program on August twenty-one.",
+   "hypothesis": "On August twenty-two it learned that Oswald had appeared on a radio discussion program on August twenty-one.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0237.wav",
+   "duration_s": 9.4,
+   "n_chunks": 1,
+   "reference": "The fees on reception and discharge must be deemed exorbitant, when it is remembered the impoverished class who usually crowded the jail;",
+   "hypothesis": "The fees on reception and discharge must be deemed exorbitant when it is remembered the impoverished class, who usually crowded the jail.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0027.wav",
+   "duration_s": 9.32,
+   "n_chunks": 1,
+   "reference": "Presidents have made it clear, however, that they did not favor this or any other arrangement which interferes with the privacy of the President and his guests.",
+   "hypothesis": "President have made it clear, however, that they did not favor this or any other arrangement which interferes with the privacy of the President and his guests.",
+   "wer": 0.037037037037037035
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0117.wav",
+   "duration_s": 5.7,
+   "n_chunks": 1,
+   "reference": "My father built the moat-wall of the Arachtu canal securely with mortar and bricks.",
+   "hypothesis": "my father built the moat-wall of the Aracu Canal securely with mortar and bricks.",
+   "wer": 0.07142857142857142
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0128.wav",
+   "duration_s": 5.93,
+   "n_chunks": 1,
+   "reference": "Even though Oswald apparently did not express any hostility against the President or Governor Connally,",
+   "hypothesis": "Even though Oswald apparently did not express any hostility against the President or Governor Connally,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0169.wav",
+   "duration_s": 8.19,
+   "n_chunks": 1,
+   "reference": "He declared that this bullet was fired from the same weapon that fired the test bullets to the exclusion of all other weapons.",
+   "hypothesis": "He declared that this bullet was fired from the same weapon that fired the test bullets to the exclusion of all other weapons.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0099.wav",
+   "duration_s": 9.19,
+   "n_chunks": 1,
+   "reference": "When habited for the day in all except the outer gown, collar, etc., slip on the wrapper again and run down to put the biscuits in the oven.",
+   "hypothesis": "When habited for the day in all except the outer gown, collar, etc., slip on the wrapper again and run down to put the biscuits in the oven.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0201.wav",
+   "duration_s": 1.67,
+   "n_chunks": 1,
+   "reference": "Of greater importance,",
+   "hypothesis": "of greater importance,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0080.wav",
+   "duration_s": 9.55,
+   "n_chunks": 1,
+   "reference": "His first forgery was the marvelous imitation of the signature of the Hon. Mr. Neville, M.P., who wrote an extremely cramped and curious hand.",
+   "hypothesis": "His first forgery was the marvellous imitation of the signature of the honourable Mr. Nedham M. P., who wrote an extremely cramped and curious hand.",
+   "wer": 0.20833333333333334
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0072.wav",
+   "duration_s": 9.26,
+   "n_chunks": 1,
+   "reference": "stating that he had distributed its pamphlets on the streets of Dallas. This information did not reach Agent Hosty in Dallas until June.",
+   "hypothesis": "stating that he had distributed its pamphlets on the streets of Dallas. This information did not reach Agent Hosty in Dallas until June,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0042.wav",
+   "duration_s": 7.14,
+   "n_chunks": 1,
+   "reference": "and supposed to accommodate twenty persons. The eight remaining wards were for the common side debtors,",
+   "hypothesis": "and supposed to accommodate twenty persons. The eight remaining wards were for the common side debtors,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0066.wav",
+   "duration_s": 10.1,
+   "n_chunks": 1,
+   "reference": "\"The new jails,\" as Howard says, \"having pompous fronts, appear like palaces to the lower class of people, and many persons are against them on this account.\"",
+   "hypothesis": "the new jails as Howard says, having pompous fronts, appear like palaces to the lower class of people, and many persons are against them, on this account.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ001-0052.wav",
+   "duration_s": 5.37,
+   "n_chunks": 1,
+   "reference": "yet their type is artistically on a much lower level than Jenson's, and in fact",
+   "hypothesis": "Yet their type is artistically on a much lower level than Gents' and in fact",
+   "wer": 0.06666666666666667
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0234.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "The bedding was scanty; fuel and light had to be purchased out of prisoners' private means; clothing was issued but rarely,",
+   "hypothesis": "The bedding was scanty. fuel and light had to be purchased out of prisoners' private means. Clothing was issued but rarely.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0188.wav",
+   "duration_s": 9.81,
+   "n_chunks": 1,
+   "reference": "Sokolow said that although Lee was, quote, presumably disinterested in school subjects he operates on a much higher than average level, end quote.",
+   "hypothesis": "sokolow said that, although Lee was, quote, presumably disinterested in school subjects, he operates on a much higher than average level, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0068.wav",
+   "duration_s": 8.16,
+   "n_chunks": 1,
+   "reference": "Another helpful feature of unemployment insurance is the incentive it will give to employers to plan more carefully",
+   "hypothesis": "Another helpful feature of unemployment insurance is the incentive it will give to employers to plan more carefully.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0150.wav",
+   "duration_s": 6.83,
+   "n_chunks": 1,
+   "reference": "I'm a Marxist. I became interested about the age of fifteen. From an ideological viewpoint.",
+   "hypothesis": "I'm a Marxist. I became interested about the age of fifteen. From an ideological viewpoint.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0026.wav",
+   "duration_s": 4.26,
+   "n_chunks": 1,
+   "reference": "With this capital he returned to London and set up as a fence.",
+   "hypothesis": "with this capital he returned to London, and set up as a fence,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0240.wav",
+   "duration_s": 3.44,
+   "n_chunks": 1,
+   "reference": "I will close this chapter with a brief account of another murder,",
+   "hypothesis": "I will close this chapter with a brief account of another murder.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ008-0038.wav",
+   "duration_s": 6.31,
+   "n_chunks": 1,
+   "reference": "After hanging the usual time they were taken down, and the machine cleared away in half-an-hour.",
+   "hypothesis": "After hanging the usual time, they were taken down, and the machine cleared away in half an hour.",
+   "wer": 0.1875
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0084.wav",
+   "duration_s": 5.39,
+   "n_chunks": 1,
+   "reference": "Lawson also evaluated the security hazards at the Trade Mart on November thirteen.",
+   "hypothesis": "Lawson also evaluated the security hazards at the Trade Mart on November thirteen.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0003.wav",
+   "duration_s": 1.31,
+   "n_chunks": 1,
+   "reference": "Oswald at Window",
+   "hypothesis": "as well as at window.",
+   "wer": 1.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0320.wav",
+   "duration_s": 7.61,
+   "n_chunks": 1,
+   "reference": "will prove the greatest gain that you could possibly receive, while to Darius and the Persians it will be the severest loss.",
+   "hypothesis": "will prove the greatest gain that you could possibly receive, while to Darius and the Persians it will be the severest loss.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0029.wav",
+   "duration_s": 7.76,
+   "n_chunks": 1,
+   "reference": "the cold-blooded, calculating atrocity born of self-interest, were still the irresistible incentives to kill.",
+   "hypothesis": "the cold-blooded, calculating atrocity born of self-interest, were still the irresistible incentives to kill.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0118.wav",
+   "duration_s": 4.79,
+   "n_chunks": 1,
+   "reference": "that Oswald had told him that he had worked and been married in the Soviet Union.",
+   "hypothesis": "that Oswald had told him that he had worked and been married in the Soviet Union.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0055.wav",
+   "duration_s": 4.62,
+   "n_chunks": 1,
+   "reference": "and surrounded it with walls the like of which no other city has ever seen.",
+   "hypothesis": "and surrounded it with walls the like of which no other city has ever seen.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0103.wav",
+   "duration_s": 2.36,
+   "n_chunks": 1,
+   "reference": "The allowance of food was not illiberal,",
+   "hypothesis": "The allowance of food was not illiberal.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0108.wav",
+   "duration_s": 6.01,
+   "n_chunks": 1,
+   "reference": "From across the street Callaway yelled, quote, Hey, man, what the hell is going on? End quote.",
+   "hypothesis": "From across the street Callaway yelled, quote, Hey, Man, what the hell is going on, end quote,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0169.wav",
+   "duration_s": 6.01,
+   "n_chunks": 1,
+   "reference": "The murder was still fresh in the memory of the populace, and Probert was all but lynched on his way to jail.",
+   "hypothesis": "The murder was still fresh in the memory of the populace, and Probert was all but lynched on his way to jail.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0087.wav",
+   "duration_s": 5.06,
+   "n_chunks": 1,
+   "reference": "One word with regard to getting up early in order to give dough a chance for the second rising.",
+   "hypothesis": "one word with regard to getting up early in order to give dough a chance for the second rising.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0093.wav",
+   "duration_s": 7.3,
+   "n_chunks": 1,
+   "reference": "The plant absorbs also a small amount of kinetic energy, independently of the sunlight, in the form of heat.",
+   "hypothesis": "The plant absorbs also a small amount of kinetic energy independently of the sunlight in the form of heat.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0106.wav",
+   "duration_s": 5.45,
+   "n_chunks": 1,
+   "reference": "Jails, of which the old prison at Reading was a specimen, were still left intact.",
+   "hypothesis": "cellars of which the old prison at Reding was a specimen, were still left intact.",
+   "wer": 0.13333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0214.wav",
+   "duration_s": 7.61,
+   "n_chunks": 1,
+   "reference": "As the case must still be well remembered by the present generation, it will be necessary to give here only the briefest summary.",
+   "hypothesis": "As the case must still be well remembered by the present generation, it will be necessary to give here only the briefest summary.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0244.wav",
+   "duration_s": 9.67,
+   "n_chunks": 1,
+   "reference": "The decapitation and dismemberment, the bestowal of the remains in various parts of the town, the preservation of the head in spirits of wine,",
+   "hypothesis": "the decapitation and dismemberment, the bestowal of the remains in various parts of the town, the preservation of the head in spirits of wine,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0038.wav",
+   "duration_s": 6.33,
+   "n_chunks": 1,
+   "reference": "Fauntleroy meanwhile lay in Newgate, not herded with other condemned prisoners, as the custom was,",
+   "hypothesis": "Fauntleroy meanwhile lay in Newgate, not herded with other condemned prisoners as the custom was,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0042.wav",
+   "duration_s": 3.73,
+   "n_chunks": 1,
+   "reference": "A not altogether new crime, however, akin to murder,",
+   "hypothesis": "a not altogether new crime, however, akin to murder,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0298.wav",
+   "duration_s": 3.78,
+   "n_chunks": 1,
+   "reference": "That of Fauntleroy the banker, in eighteen twenty-four,",
+   "hypothesis": "that of Fauntleroy, the banker, in eighteen twenty-four,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0237.wav",
+   "duration_s": 8.11,
+   "n_chunks": 1,
+   "reference": "With Calcraft's method there were undoubtedly many failures, and it was a common custom for him to go below the gallows",
+   "hypothesis": "With Calcraft's method there were undoubtedly many failures, and it was a common custom for him to go below the gallows",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0003.wav",
+   "duration_s": 7.08,
+   "n_chunks": 1,
+   "reference": "The facts dealing with the physiology of organisms, the activities associated with that which we call life",
+   "hypothesis": "The facts dealing with the physiology of organisms, the activities associated with that which we call life,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ025-0119.wav",
+   "duration_s": 8.44,
+   "n_chunks": 1,
+   "reference": "from the metamorphosis of morphological units (termed cells in a more general sense than that in which the word \"cells\" was at first employed),",
+   "hypothesis": "from the metamorphosis of morphological units termed cells in a more general sense than that in which the word cells was at first employed,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0048.wav",
+   "duration_s": 8.8,
+   "n_chunks": 1,
+   "reference": "which he could bestow on prisoners on release, and so save the better-disposed or the completely destitute from lapsing at once into crime.",
+   "hypothesis": "which he could bestow on prisoners on release, and so save the better-disposed or the completely destitute from lapsing at once into crime.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ038-0236.wav",
+   "duration_s": 3.9,
+   "n_chunks": 1,
+   "reference": "Two of these photographs were taken from the rear of Walker's house.",
+   "hypothesis": "Two of these photographs were taken from the rear of Walker's house.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ045-0107.wav",
+   "duration_s": 6.38,
+   "n_chunks": 1,
+   "reference": "She testified that he responded, quote, As you wish. If you don't want me to come, I won't, end quote.",
+   "hypothesis": "She testified that he responded, quote, as you wish, if you don't want me to come, I won't, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0069.wav",
+   "duration_s": 1.6,
+   "n_chunks": 1,
+   "reference": "where the arrest was made.",
+   "hypothesis": "where the arrest was made.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0133.wav",
+   "duration_s": 8.75,
+   "n_chunks": 1,
+   "reference": "Constant reevaluation of procedures, with attention to special problems and the development of instructions specific to particular trips",
+   "hypothesis": "",
+   "wer": 1.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0080.wav",
+   "duration_s": 5.24,
+   "n_chunks": 1,
+   "reference": "in those arguments, quote, and make himself come out top dog, end quote.",
+   "hypothesis": "in those arguments, quote, and make himself come out top dog, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0165.wav",
+   "duration_s": 5.95,
+   "n_chunks": 1,
+   "reference": "the visitors were furnished with candles, and they descended eighteen long steps into a vault.",
+   "hypothesis": "The visitors were furnished with candles, and they descended eighteen long steps into a vault.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0055.wav",
+   "duration_s": 4.21,
+   "n_chunks": 1,
+   "reference": "Like the Bible, it ought to be read again and again.",
+   "hypothesis": "Like the Bible it ought to be read again and again.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0007.wav",
+   "duration_s": 7.74,
+   "n_chunks": 1,
+   "reference": "By other acts local authorities were empowered to construct new jails or hire accommodation in the district;",
+   "hypothesis": "Other acts local authorities were empowered to construct new jails, or hire accommodation in the district.",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0016.wav",
+   "duration_s": 9.04,
+   "n_chunks": 1,
+   "reference": "Bad cases were removed to a cell on the felons' side, and here they were locked in solitary confinement for three days at a time.",
+   "hypothesis": "Bade cases were removed to a cell on the felons' side, and here they were locked in solitary confinement for three days at a time.",
+   "wer": 0.04
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0014.wav",
+   "duration_s": 6.52,
+   "n_chunks": 1,
+   "reference": "had embarked on a considerable expenditure in order to provide a model prison for general imitation.",
+   "hypothesis": "had embarked on a considerable expenditure in order to provide a model prison for general imitation.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0004.wav",
+   "duration_s": 2.27,
+   "n_chunks": 1,
+   "reference": "No remonstrance was attended to,",
+   "hypothesis": "No remonstrance was attended to;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0193.wav",
+   "duration_s": 2.65,
+   "n_chunks": 1,
+   "reference": "All of these cries have been heard before.",
+   "hypothesis": "All of these cries have been heard before.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0025.wav",
+   "duration_s": 7.99,
+   "n_chunks": 1,
+   "reference": "Returns laid before the House of Commons showed that six thousand, four hundred thirty-nine persons had been committed to Newgate",
+   "hypothesis": "returns laid before the House of Commons showed that six thousand, four hundred thirty-nine persons had been committed to Newgate",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0169.wav",
+   "duration_s": 9.97,
+   "n_chunks": 1,
+   "reference": "and one or two men were allowed to mend clothes and make shoes. The rules made by the Secretary of State were hung up in conspicuous parts of the prison;",
+   "hypothesis": "and one or two men were allowed to mend clothes and make shoes. The rules made by the Secretary of State were hung up in conspicuous parts of the prison.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0181.wav",
+   "duration_s": 7.65,
+   "n_chunks": 1,
+   "reference": "who had been in the habit of taking colchicum for rheumatism. Mrs. Wilson heard then casually from a medical man",
+   "hypothesis": "who had been in the habit of taking colchicum for rheumatism. Mrs. Wilson heard then casually from a medical man",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0239.wav",
+   "duration_s": 6.92,
+   "n_chunks": 1,
+   "reference": "and although the mutineers spared him, they ill-treated the Chinamen, and cut one badly with knives.",
+   "hypothesis": "and although the mutineers spared him, they ill-treated the chinaman, and cut one badly with knives.",
+   "wer": 0.0625
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0126.wav",
+   "duration_s": 5.55,
+   "n_chunks": 1,
+   "reference": "we would handle it in due course, in accord with the whole context of the investigation. End quote.",
+   "hypothesis": "We would handle it in due course, in accord with the whole context of the investigation, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0219.wav",
+   "duration_s": 7.19,
+   "n_chunks": 1,
+   "reference": "It would be incorrect, however, to believe that those aspects of Lee's personality which were observed in New York",
+   "hypothesis": "It would be incorrect, however, to believe that those aspects of Lee's personality which were observed in New York",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0204.wav",
+   "duration_s": 9.83,
+   "n_chunks": 1,
+   "reference": "with three Secret Service agents, accompanied President Kennedy's body on the forty-five-minute automobile trip from Andrews Air Force Base to the hospital.",
+   "hypothesis": "with three Secret Service agents, accompanied President Kennedy's body on the forty-five-minute automobile trip from Andrews Air Force Base to the hospital",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0235.wav",
+   "duration_s": 8.97,
+   "n_chunks": 1,
+   "reference": "were places set apart for skittles, fives, and tennis, which strangers frequented as any other place of public amusement.",
+   "hypothesis": "were places set apart for skittles, fives, and tennis, which strangers frequented as any other place of public amusement.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ040-0189.wav",
+   "duration_s": 8.05,
+   "n_chunks": 1,
+   "reference": "On the Monroe Silent Reading Test, Lee's score indicated no retardation in reading speed and comprehension;",
+   "hypothesis": "On the monroe silent reading test, Lee's score indicated no retardation in reading speed and comprehension;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0031.wav",
+   "duration_s": 3.65,
+   "n_chunks": 1,
+   "reference": "that punishment must be reformatory as well as deterrent.",
+   "hypothesis": "that punishment must be reformatory as well as deterrent.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0086.wav",
+   "duration_s": 8.54,
+   "n_chunks": 1,
+   "reference": "of \"poor and needy prisoners committed to the common jail for felony and other misdemeanors, who many times perish before their trial;",
+   "hypothesis": "of poor and needy prisoners committed to the common jail for felony and other misdemeanors, who many times perished before their trial.",
+   "wer": 0.045454545454545456
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0120.wav",
+   "duration_s": 8.96,
+   "n_chunks": 1,
+   "reference": "Robson was found guilty, and sentenced to two terms of transportation, one for twenty and one for fourteen years.",
+   "hypothesis": "Robson was found guilty, and sentenced to two terms of transportation, one for twenty, and one for fourteen years.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0277.wav",
+   "duration_s": 9.13,
+   "n_chunks": 1,
+   "reference": "but just open (eighteen sixteen), the regular employment of prisoners had never yet been accepted as a principle in the metropolitan prisons.",
+   "hypothesis": "But just eighteen sixteen, the regular employment of prisoners had never yet been accepted as a principle in the metropolitan prisons.",
+   "wer": 0.045454545454545456
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0232.wav",
+   "duration_s": 5.48,
+   "n_chunks": 1,
+   "reference": "Disturbances were frequent, owing to the riotous conduct of intoxicated women.",
+   "hypothesis": "Disturbances were frequent, owing to the riotous conduct of intoxicated women.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0185.wav",
+   "duration_s": 3.58,
+   "n_chunks": 1,
+   "reference": "The answer to this demand was the Federal Reserve System.",
+   "hypothesis": "The answer to this demand was the Federal reserve system.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0130.wav",
+   "duration_s": 8.19,
+   "n_chunks": 1,
+   "reference": "Shortly thereafter, less than eighteen months after his defection, about six weeks before he met Marina Prusakova,",
+   "hypothesis": "suddenly, thereafter, less than eighteen months after his defection, about six weeks before he met Marina Poussakova,",
+   "wer": 0.11764705882352941
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0105.wav",
+   "duration_s": 1.52,
+   "n_chunks": 1,
+   "reference": "In Quigley's judgment,",
+   "hypothesis": "In Quigley's judgment",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0070.wav",
+   "duration_s": 3.13,
+   "n_chunks": 1,
+   "reference": "Dr. Clark, who most closely observed the head wound,",
+   "hypothesis": "Dr. Clark, who most closely observed the head wound,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0212.wav",
+   "duration_s": 8.24,
+   "n_chunks": 1,
+   "reference": "It also dealt with the fear of the Castro regime that such a policy might result in its abandonment by the Soviet Union.",
+   "hypothesis": "It also dealt with the fear of the Castro regime that such a policy might result in its abandonment by the Soviet Union.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0217.wav",
+   "duration_s": 6.65,
+   "n_chunks": 1,
+   "reference": "As Tippit reached the left front wheel the man pulled out a revolver and fired several shots.",
+   "hypothesis": "As Tippit reached the left front wheel the man pulled out a revolver and fired several shots.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0148.wav",
+   "duration_s": 7.34,
+   "n_chunks": 1,
+   "reference": "A watch was set on Burnett, who was followed to the shop of one Buncher, a butcher in Strutton Ground.",
+   "hypothesis": "A watch was set on Burnet, who was followed to the shop of one \"Buncher,\" a butcher in Strocken Ground.",
+   "wer": 0.1
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ048-0148.wav",
+   "duration_s": 8.7,
+   "n_chunks": 1,
+   "reference": "that a more formal statement of assigned responsibilities, supplemented in each case to reflect the peculiar conditions of each Presidential trip",
+   "hypothesis": "that a more formal statement of assigned responsibilities, supplemented in each case to reflect the peculiar conditions of each Presidential trip,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0310.wav",
+   "duration_s": 5.65,
+   "n_chunks": 1,
+   "reference": "which had long been admitted as indispensable, and had never as yet been properly obtained.",
+   "hypothesis": "which had long been admitted as indispensable and had never as yet been properly obtained.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ044-0017.wav",
+   "duration_s": 6.11,
+   "n_chunks": 1,
+   "reference": "He distributed literature in downtown New Orleans on August nine, nineteen sixty-three,",
+   "hypothesis": "He distributed literature in downtown New Orleans on August nine, nineteen sixty-three,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0188.wav",
+   "duration_s": 5.07,
+   "n_chunks": 1,
+   "reference": "that the jails attached to corporate jurisdictions continue to be the fruitful sources",
+   "hypothesis": "that the jails attached to corporate jurisdictions continued to be the fruitful sources",
+   "wer": 0.07692307692307693
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ003-0122.wav",
+   "duration_s": 5.25,
+   "n_chunks": 1,
+   "reference": "The prisoner mentioned above was continually persecuted by trials of this kind.",
+   "hypothesis": "The prisoner mentioned above was continually persecuted by trials of this kind.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0183.wav",
+   "duration_s": 8.77,
+   "n_chunks": 1,
+   "reference": "The relative freshness of the fibers is strong evidence that they were caught on the rifle on the morning of the assassination or during the preceding evening.",
+   "hypothesis": "The relative freshness of the fibers is strong evidence that they were caught on the rifle on the morning of the assassination or during the preceding evening.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0215.wav",
+   "duration_s": 5.91,
+   "n_chunks": 1,
+   "reference": "these figures suggest that the agents of the Secret Service are substantially overworked.",
+   "hypothesis": "These figures suggest that the agents of the Secret Service are substantially overworked.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0079.wav",
+   "duration_s": 5.23,
+   "n_chunks": 1,
+   "reference": "The unfortunate man survived till he landed, but died in Guy's Hospital.",
+   "hypothesis": "The unfortunate man survived till he landed, but died in Guise's hospital.",
+   "wer": 0.08333333333333333
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0137.wav",
+   "duration_s": 5.79,
+   "n_chunks": 1,
+   "reference": "and be laid down as \"reserve starch\" in the cells of root or stem or elsewhere.",
+   "hypothesis": "and be laid down as reserve starch in the cells of root or stem or elsewhere.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ031-0012.wav",
+   "duration_s": 3.84,
+   "n_chunks": 1,
+   "reference": "The base station replied, quote, They have been notified, end quote,",
+   "hypothesis": "The base station replied, quote, They have been notified, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0118.wav",
+   "duration_s": 6.38,
+   "n_chunks": 1,
+   "reference": "He built well the quays along the opposite shore of the Euphrates, but he did not finish all his work,",
+   "hypothesis": "He built well the quays along the opposite shore of the Eupraides, but he did not finish all his work.",
+   "wer": 0.05
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ023-0076.wav",
+   "duration_s": 7.76,
+   "n_chunks": 1,
+   "reference": "It is but a decent respect due to the wisdom, the integrity and the patriotism of the legislative body,",
+   "hypothesis": "It is but a decent respect due to the wisdom, the integrity, and the patriotism of the legislative body",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0239.wav",
+   "duration_s": 7.6,
+   "n_chunks": 1,
+   "reference": "The execution took place a week or two later, in the presence of such a crowd as had not been seen near Newgate for years.",
+   "hypothesis": "The execution took place a week or two later, in the presence of such a crowd as had not been seen near Newgate for years.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0031.wav",
+   "duration_s": 5.77,
+   "n_chunks": 1,
+   "reference": "had curtains and curtain rods, and that Oswald had never discussed the subject with her.",
+   "hypothesis": "had curtains and curtain rods, and that Oswald had never discussed the subject with her.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ019-0052.wav",
+   "duration_s": 6.85,
+   "n_chunks": 1,
+   "reference": "Both systems came to us from the United States. The difference was really more in degree than in principle,",
+   "hypothesis": "Both systems came to us from the United States. The difference was really more in degree than in principle.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0157.wav",
+   "duration_s": 7.59,
+   "n_chunks": 1,
+   "reference": "One curious instance of a suicide carried out under the most adverse and extraordinary circumstances may be quoted.",
+   "hypothesis": "One curious instance of a suicide carried out under the most adverse and extraordinary circumstances may be quoted.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0210.wav",
+   "duration_s": 9.07,
+   "n_chunks": 1,
+   "reference": "Meanwhile the convener or sheriff was in despair, expecting that, failing the executioner, he would have to do the job himself.",
+   "hypothesis": "itably the convener or sheriff was in despair expecting that failing the executioner he would have to do the job himself.",
+   "wer": 0.047619047619047616
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ039-0128.wav",
+   "duration_s": 9.57,
+   "n_chunks": 1,
+   "reference": "Based on that training, his basic knowledge in sight manipulation and trigger squeeze and what not, I would say that he would be capable of sighting that rifle in well,",
+   "hypothesis": "Based on that training, his basic knowledge in sight manipulation and trigger squeeze and what not would be, say, being capable of sighting that rifle in well",
+   "wer": 0.2
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0131.wav",
+   "duration_s": 2.91,
+   "n_chunks": 1,
+   "reference": "As a result Oswald was not hired.",
+   "hypothesis": "As a result, Oswald was not hired.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0097.wav",
+   "duration_s": 9.4,
+   "n_chunks": 1,
+   "reference": "and not the least of the good services rendered by the new inspectors was their inquiry into the status of these unfortunate people, and their recommendation to improve it.",
+   "hypothesis": "and not the least of the good services rendered by the new inspectors, was their inquiry into the status of these unfortunate people and their recommendation to improve it.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0148.wav",
+   "duration_s": 3.51,
+   "n_chunks": 1,
+   "reference": "This was not strong enough to carry him, and he fell through.",
+   "hypothesis": "This was not strong enough to carry him, and he fell through.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ049-0084.wav",
+   "duration_s": 9.13,
+   "n_chunks": 1,
+   "reference": "Murder of the President has never been covered by Federal law, however, so that once it became reasonably clear that the killing was the act of a single person,",
+   "hypothesis": "Murderer of the President has never been covered by Federal law, however, so that once it became reasonably clear that the killing was the act of a single person,",
+   "wer": 0.034482758620689655
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0300.wav",
+   "duration_s": 4.09,
+   "n_chunks": 1,
+   "reference": "and the establishment of municipal institutions upon a proper footing,",
+   "hypothesis": "and the establishment of municipal institutions upon a proper footing,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0053.wav",
+   "duration_s": 5.12,
+   "n_chunks": 1,
+   "reference": "there was certainly nothing in it which indicated cruel cunning or deliberate truculence.",
+   "hypothesis": "There was certainly nothing in it which indicated cruel cunning or deliberate truculence.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0446.wav",
+   "duration_s": 5.15,
+   "n_chunks": 1,
+   "reference": "There lie the ruins of the famous temple of Esagil, sacred to Marduk.",
+   "hypothesis": "There lie the ruins of the famous temple of Esagil, sacred to \"Marduk.\"",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0246.wav",
+   "duration_s": 5.79,
+   "n_chunks": 1,
+   "reference": "and District Attorney Henry M. Wade both testified that they saw it later that day.",
+   "hypothesis": "and district attorney Henry M. Wade, both testified that they saw it later that day.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0098.wav",
+   "duration_s": 7.08,
+   "n_chunks": 1,
+   "reference": "There! there! I see the Lamb of God! Oh! how happy! Oh! this is happy!",
+   "hypothesis": "There, there, I see the lamb of God. Oh, how happy, oh, this is happy.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ043-0113.wav",
+   "duration_s": 3.95,
+   "n_chunks": 1,
+   "reference": "Refusing to admit that he could only get work as a greaser,",
+   "hypothesis": "refusing to admit that he could only get work as a greaser.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0011.wav",
+   "duration_s": 6.07,
+   "n_chunks": 1,
+   "reference": "One out of every five Presidents since eighteen sixty-five has been assassinated;",
+   "hypothesis": "(one out of every five presidents since eighteen sixty-five) has been assassinated.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ011-0132.wav",
+   "duration_s": 3.43,
+   "n_chunks": 1,
+   "reference": "except the forgery of wills and powers of attorney.",
+   "hypothesis": "except the forgery of wills and powers of attorney.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0249.wav",
+   "duration_s": 5.51,
+   "n_chunks": 1,
+   "reference": "Every word he uttered was said with consideration, and sometimes with a long pause,",
+   "hypothesis": "every word he uttered was said with consideration, and sometimes with a long pause.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ046-0098.wav",
+   "duration_s": 9.54,
+   "n_chunks": 1,
+   "reference": "The history of Presidential protection shows growing recognition over the years that the job must be done by able, dedicated,",
+   "hypothesis": "The history of Presidential protection shows growing recognition over the years that the job must be done by able, dedicated",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0029.wav",
+   "duration_s": 6.86,
+   "n_chunks": 1,
+   "reference": "nothing but beating hemp and pulling oakum and pounding bricks -- no work but what was tedious, unusual.\"",
+   "hypothesis": "-nothing but beating hemp and pulling oakum and pounding bricks, no work but what was tedious, unusual.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0008.wav",
+   "duration_s": 5.73,
+   "n_chunks": 1,
+   "reference": "in deciding whether Lee Harvey Oswald was present at this window at the time of the assassination.",
+   "hypothesis": "In deciding whether Lee Harvey Oswald was present at this window at the time of the assassination,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ032-0186.wav",
+   "duration_s": 6.03,
+   "n_chunks": 1,
+   "reference": "when it was transported from New Orleans, and November twenty-two, the day of the assassination.",
+   "hypothesis": "when it was transported from New Orleans and November twenty-two, the day of the assassination.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0025.wav",
+   "duration_s": 2.99,
+   "n_chunks": 1,
+   "reference": "or from which it derives assistance and support.",
+   "hypothesis": "or from which it derives assistance and support.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ018-0336.wav",
+   "duration_s": 7.22,
+   "n_chunks": 1,
+   "reference": "Webster's devices for disposing of the body of her victim will call to mind those of Theodore Gardelle,",
+   "hypothesis": "webster's devices for disposing of the body of her victim will call to mind those of Theodorard",
+   "wer": 0.1111111111111111
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0152.wav",
+   "duration_s": 9.38,
+   "n_chunks": 1,
+   "reference": "Oswald studied Marxism after he joined the Marines and his sympathies in that direction and for the Soviet Union appear to have been widely known,",
+   "hypothesis": "Oswald studied Marxism after he joined the Marines, and his sympathies in that direction and for the Soviet Union appear to have been widely known.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0166.wav",
+   "duration_s": 7.94,
+   "n_chunks": 1,
+   "reference": "While Courvoisier opened the shutters, the housemaid, approaching the bed, saw that the pillow was saturated with blood.",
+   "hypothesis": "While Courvoisier opened the shutters, the housemaid approaching the bed saw that the pillow was saturated with blood.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0062.wav",
+   "duration_s": 6.29,
+   "n_chunks": 1,
+   "reference": "(c) who express or have expressed strong or violent anti-U.S. sentiments",
+   "hypothesis": "C.H.A. who express or have expressed strong or violent anti-Castle sentiments.",
+   "wer": 0.18181818181818182
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0144.wav",
+   "duration_s": 1.85,
+   "n_chunks": 1,
+   "reference": "Oswald's departure from building.",
+   "hypothesis": "Oswald's departure from Building",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0202.wav",
+   "duration_s": 5.34,
+   "n_chunks": 1,
+   "reference": "Its sworn members, known only to Oxford, and all of them mere shadows,",
+   "hypothesis": "its sworn members known only to Oxford and all of them mere shadows",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0236.wav",
+   "duration_s": 4.59,
+   "n_chunks": 1,
+   "reference": "She last saw him in the parking lot directly behind the service station.",
+   "hypothesis": "She last saw him in the parking lot, directly behind the service station.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ034-0012.wav",
+   "duration_s": 8.82,
+   "n_chunks": 1,
+   "reference": "Atop this carton was a small carton marked \"Rolling Readers,\" measuring approximately thirteen by nine by eight inches.",
+   "hypothesis": "A top this carton was a small carton marked, \"Rolling Readers,\" measuring approximately thirteen by nine by eight inches.",
+   "wer": 0.1111111111111111
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ042-0033.wav",
+   "duration_s": 7.43,
+   "n_chunks": 1,
+   "reference": "of his concomitant hatred of the United States, which was most clearly expressed in his November twenty-six,",
+   "hypothesis": "of his concomitant hatred of the United States, which was most clearly expressed in his November twenty-sixth,",
+   "wer": 0.058823529411764705
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0084.wav",
+   "duration_s": 7.0,
+   "n_chunks": 1,
+   "reference": "Bake from twenty to twenty-five minutes in a quick oven, turning the pan around once, quickly and lightly.",
+   "hypothesis": "bake from twenty to twenty-five minutes in a quick oven, turning the pan around once quickly and lightly.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ047-0133.wav",
+   "duration_s": 3.49,
+   "n_chunks": 1,
+   "reference": "Soon after, on October one, nineteen sixty-three,",
+   "hypothesis": "sometime after, on October one, nineteen sixty-three,",
+   "wer": 0.14285714285714285
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ022-0167.wav",
+   "duration_s": 6.79,
+   "n_chunks": 1,
+   "reference": "but it will protect the actual value and earning power of properties now owned by thousands of investors",
+   "hypothesis": "but it will protect the actual value and earning power of properties now owned by thousands of investors",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0063.wav",
+   "duration_s": 8.63,
+   "n_chunks": 1,
+   "reference": "It is only fair to Mr. Cotton to add that, according to his own journal, he was unremitting in his attentions to convicts who were actually cast for death,",
+   "hypothesis": "It is only fair to Mr. Cotton to add that, according to his own journal, he was unremitting in his attentions to convicts who were actually cast for death,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0016.wav",
+   "duration_s": 8.67,
+   "n_chunks": 1,
+   "reference": "I have shown in a previous chapter what Newgate was at this period, despite a vast expenditure and boasted efforts to introduce reforms.",
+   "hypothesis": "I have shown in a previous chapter what Newgate was at this period, despite a vast expenditure and boasted efforts to introduce reforms.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0045.wav",
+   "duration_s": 3.65,
+   "n_chunks": 1,
+   "reference": "The Central Criminal Court was crowded to suffocation.",
+   "hypothesis": "The Central Criminal Court was crowded to suffocation;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ020-0026.wav",
+   "duration_s": 9.57,
+   "n_chunks": 1,
+   "reference": "One half cup of Indian meal. One half cup of molasses. Two teaspoonfuls of salt. Soda, the size of a pea.",
+   "hypothesis": "(one-half cup of Indian meal) one-half cup of molasses (two teaspoonfuls of salt) soda (the size of a pea)",
+   "wer": 0.19047619047619047
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0093.wav",
+   "duration_s": 4.35,
+   "n_chunks": 1,
+   "reference": "where the cash was transferred from the carpet-bag to a portmanteau.",
+   "hypothesis": "where the cash was transferred from the carpet bag to a portmanteau.",
+   "wer": 0.18181818181818182
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0246.wav",
+   "duration_s": 7.38,
+   "n_chunks": 1,
+   "reference": "They used their own tools, and this without any dangerous consequences as regards facilitating the escape of others,",
+   "hypothesis": "They used their own tools, and this without any dangerous consequences as regards facilitating the escape of others.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0407.wav",
+   "duration_s": 2.54,
+   "n_chunks": 1,
+   "reference": "who generally attended the prison services.",
+   "hypothesis": "who generally attended the prison services.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0184.wav",
+   "duration_s": 6.88,
+   "n_chunks": 1,
+   "reference": "When Oswald came in she said, quote, Oh, you are in a hurry, end quote, but Oswald did not respond.",
+   "hypothesis": "When Oswald came in she said, quote, Oh, you are in a hurry, end quote, but Oswald did not respond.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0077.wav",
+   "duration_s": 6.22,
+   "n_chunks": 1,
+   "reference": "offering for sale a small cameo engraved with a helmeted head of a Greek type.",
+   "hypothesis": "offering for sale a small cameo engraved with a helmeted head of a Greek type,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ026-0110.wav",
+   "duration_s": 6.25,
+   "n_chunks": 1,
+   "reference": "However, the result in distributed food is the same in the plant and in the animal.",
+   "hypothesis": "however, the result in distributed food is the same in the plant and in the animal.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0202.wav",
+   "duration_s": 5.85,
+   "n_chunks": 1,
+   "reference": "Calcraft's emoluments were a guinea per week, and an extra guinea for every execution.",
+   "hypothesis": "Calcraft's emoluments were a guinea per week and an extra guinea for every execution;",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ033-0079.wav",
+   "duration_s": 5.0,
+   "n_chunks": 1,
+   "reference": "sister of the man with whom Oswald drove to work -- Buell Wesley Frazier.",
+   "hypothesis": "sister of the man with whom Oswald drove to work, Buell Wesley Frazier,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ004-0163.wav",
+   "duration_s": 6.66,
+   "n_chunks": 1,
+   "reference": "and of which fewer still would believe that the original is to be found in this enlightened and happy country.\"",
+   "hypothesis": "and of which fewer still would believe that the original is to be found in this enlightened and happy country.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ041-0064.wav",
+   "duration_s": 5.71,
+   "n_chunks": 1,
+   "reference": "Daniel Powers, another marine who was stationed with Oswald for part of his marine career,",
+   "hypothesis": "Daniel Powers, another Marine who was stationed with Oswald for part of his Marine career,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ002-0283.wav",
+   "duration_s": 7.31,
+   "n_chunks": 1,
+   "reference": "and denied admission to the \"charity wards,\" which partook of all the benefits of bequests and donations to poor debtors.",
+   "hypothesis": "and denied admission to the charity wards which partook of all the benefits of bequests and donations to poor debtors.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ027-0128.wav",
+   "duration_s": 9.11,
+   "n_chunks": 1,
+   "reference": "and even in that case should have maintained his ideal very inefficiently, inasmuch as only two limbs, instead of four, are represented?",
+   "hypothesis": "and even in that case should have maintained his ideal very ineffectively, inasmuch as only two limbs instead of four are represented.",
+   "wer": 0.045454545454545456
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ021-0129.wav",
+   "duration_s": 4.29,
+   "n_chunks": 1,
+   "reference": "The employer who turns away from impartial agencies of peace,",
+   "hypothesis": "the employer, who turns away from impartial agencies of peace",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0275.wav",
+   "duration_s": 3.82,
+   "n_chunks": 1,
+   "reference": "but it was proved that the pistol was not loaded with ball,",
+   "hypothesis": "but it was proved that the pistol was not loaded with ball.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ009-0080.wav",
+   "duration_s": 5.3,
+   "n_chunks": 1,
+   "reference": "The text, without another word, is enough to raise the wildest passions of the audience",
+   "hypothesis": "The text, without another word, is enough to raise the wildest passions of the audience.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ050-0207.wav",
+   "duration_s": 4.89,
+   "n_chunks": 1,
+   "reference": "Although Chief Rowley does not complain about the pay scale for Secret Service agents,",
+   "hypothesis": "although Chief Rowley does not complain about the pay scale for secret service agents",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ007-0042.wav",
+   "duration_s": 4.44,
+   "n_chunks": 1,
+   "reference": "so that men in the most awful situation, daily expecting to be hanged,",
+   "hypothesis": "so that men in the most awful situation daily expecting to be hanged",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ017-0110.wav",
+   "duration_s": 8.41,
+   "n_chunks": 1,
+   "reference": "He said nothing, but began to feel uneasy when he found that Cook's betting-book was missing, and that Palmer put it forward",
+   "hypothesis": "He said nothing, but began to feel uneasy when he found that cook's betting-book was missing, and that Palmer put it forward",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0065.wav",
+   "duration_s": 7.28,
+   "n_chunks": 1,
+   "reference": "There he devoted himself to the circulation of forged notes. He was also anxious to do business in watches,",
+   "hypothesis": "There he devoted himself to the circulation of forged notes. He was also anxious to do business in watches,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0049.wav",
+   "duration_s": 7.98,
+   "n_chunks": 1,
+   "reference": "Their perpetrators were charged with high treason, but met with merciful clemency as irresponsible beings.",
+   "hypothesis": "their perpetrators were charged with high treason, but met with merciful clemency, as irresponsible beings.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ015-0133.wav",
+   "duration_s": 5.93,
+   "n_chunks": 1,
+   "reference": "Even when the bubble burst Redpath, who had lived at the rate of twenty thousand a year,",
+   "hypothesis": "even when the bubble burst. Redpath, who had lived at the rate of twenty thousand a year,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0012.wav",
+   "duration_s": 9.09,
+   "n_chunks": 1,
+   "reference": "she realizes that she is bound on the long journey across the desert. Hour after hour she bears you over the hard monotonous plain.",
+   "hypothesis": "she realizes that she is bound on the long journey across the desert. Over hour after hour, she bears you over the hard, monotonous plain",
+   "wer": 0.041666666666666664
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0186.wav",
+   "duration_s": 5.0,
+   "n_chunks": 1,
+   "reference": "Behind the skirting board several of his lordship's rings were discovered;",
+   "hypothesis": "behind the skirting-board several of his lordship's rings were discovered.",
+   "wer": 0.18181818181818182
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0075.wav",
+   "duration_s": 6.06,
+   "n_chunks": 1,
+   "reference": "He saw certain rooms fill up, and yet took no steps to open others that were locked up and empty.",
+   "hypothesis": "He saw certain rooms fill up and yet took no steps to open others that were locked up and empty.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ012-0143.wav",
+   "duration_s": 8.01,
+   "n_chunks": 1,
+   "reference": "\"Money Moses\" had received the stolen gold-dust from Moss' father-in-law, Davis, or Isaacs, who was never arrested,",
+   "hypothesis": "Money Moses had received the stolen gold dust from Mosses' father-in-law, Davis, or Isaacs, who was never arrested.",
+   "wer": 0.17647058823529413
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ013-0171.wav",
+   "duration_s": 5.87,
+   "n_chunks": 1,
+   "reference": "moreover, the instruments, poker and chisel, by which they had no doubt been effected,",
+   "hypothesis": "moreover, the instruments poker and chisel, by which they had no doubt been effected,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ005-0140.wav",
+   "duration_s": 8.52,
+   "n_chunks": 1,
+   "reference": "At the New Prison, Clerkenwell, which had become the principal reception jail of Middlesex, and so took all the untried,",
+   "hypothesis": "at the New prison Clerkenwell, which had become the principal reception- jail of Middle mediaeval, and so took all the untried,",
+   "wer": 0.1
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ006-0253.wav",
+   "duration_s": 5.25,
+   "n_chunks": 1,
+   "reference": "the signal for the commencement of obscene talk, revelry, and violence.",
+   "hypothesis": "the signal for the commencement of obscene talk, revelry, and violence.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0107.wav",
+   "duration_s": 9.98,
+   "n_chunks": 1,
+   "reference": "They saw a man coming south on Patton with a revolver held high in his right hand. According to Callaway, the man crossed to the west side of Patton.",
+   "hypothesis": "They saw a man coming south on Patton with a revolver held high in his right hand. According to Callaway, the man crossed to the west side of Patton.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ028-0085.wav",
+   "duration_s": 4.37,
+   "n_chunks": 1,
+   "reference": "The eyes are suggestive of the Semitic; the nose is of the Greek type;",
+   "hypothesis": "The eyes are suggestive of the semitic, the noses of the Greek type.",
+   "wer": 0.14285714285714285
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ016-0198.wav",
+   "duration_s": 8.99,
+   "n_chunks": 1,
+   "reference": "I cannot find that Calcraft was sworn in when appointed, or any exact information when the old forbidding ceremony ceased to be practiced.",
+   "hypothesis": "I cannot find that Calcraft was sworn in when appointed or any exact information when the old forbidding ceremony ceased to be practiced.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ035-0166.wav",
+   "duration_s": 4.5,
+   "n_chunks": 1,
+   "reference": "While it was difficult to determine exactly when the police sealed off the building,",
+   "hypothesis": "While it was difficult to determine exactly when the police sealed off the building,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ037-0120.wav",
+   "duration_s": 6.82,
+   "n_chunks": 1,
+   "reference": "Guinyard said, quote, I told them that was him right there. I pointed him out right there, end quote.",
+   "hypothesis": "guinyard said, quote, I told them that was him right there. I pointed him out right there, end quote.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ036-0207.wav",
+   "duration_s": 2.97,
+   "n_chunks": 1,
+   "reference": "The suspect was described as a, quote,",
+   "hypothesis": "The suspect was described as a, quote,",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ010-0219.wav",
+   "duration_s": 7.07,
+   "n_chunks": 1,
+   "reference": "While one stood over the fire with the papers, another stood with lighted torch to fire the house.",
+   "hypothesis": "while one stood over the fire with the papers, another stood with lighted torch to fire the house.",
+   "wer": 0.0
+  },
+  {
+   "audio_id": "$LJSPEECH_ROOT/wavs/LJ029-0053.wav",
+   "duration_s": 5.86,
+   "n_chunks": 1,
+   "reference": "which advise it of potential threats immediately before the visit of the President to their community.",
+   "hypothesis": "which advise it of potential threats immediately before the visit of the President to their community.",
+   "wer": 0.0
+  }
+ ]
+}

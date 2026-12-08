@@ -1,0 +1,6 @@
+# Weights are distributed separately (see checkpoints/README.md), not through git.
+checkpoints/*.safetensors
+checkpoints/*.pt
+results/
+__pycache__/
+*.pyc

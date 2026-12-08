@@ -1,0 +1,56 @@
+{
+  "mmau_mini": {
+    "n": 1000,
+    "sound": 67.86786786786787,
+    "speech": 42.04204204204204,
+    "music": 67.66467065868264,
+    "average": 59.2,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmau_test": {
+    "n": 9000,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmar": {
+    "mix-music-speech": 36.58536585365854,
+    "mix-sound-music": 27.272727272727273,
+    "mix-sound-music-speech": 41.666666666666664,
+    "mix-sound-speech": 30.73394495412844,
+    "music": 30.097087378640776,
+    "sound": 30.303030303030305,
+    "speech": 35.374149659863946,
+    "average": 32.6,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmsu": {
+    "Perception/Paralinguistics": 32.277227722772274,
+    "Perception/Phonology": 31.97860962566845,
+    "Perception/Semantics": 30.078740157480315,
+    "Perception/average": 31.627906976744185,
+    "Reasoning/Paralinguistics": 35.223880597014926,
+    "Reasoning/Phonology": 54.45240532241556,
+    "Reasoning/Semantics": 53.51985559566787,
+    "Reasoning/average": 51.36363636363637,
+    "overall": 41.18,
+    "unresolved_answers": 92,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "trea": {
+    "count": 24.0,
+    "duration": 26.0,
+    "order": 33.5,
+    "unresolved_answers": 0,
+    "errors": 0,
+    "protocol": "generate"
+  },
+  "mmau_pro": {
+    "n": 5305,
+    "note": "scored by the official evaluator (run_benchmarks.sh)",
+    "errors": 0,
+    "protocol": "generate"
+  }
+}
