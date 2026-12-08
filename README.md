@@ -15,7 +15,7 @@ SPARK-AQA training data will be released after the paper is accepted.
 | `spark/models/` | Model definition (JASPER encoder wrapper, projector, decoder, generation) |
 | `eval/` | Evaluation code: benchmarks (`eval_benchmarks.py`), ASR (`eval_asr.py`), scripts, the official MMAU matcher and MMAU-Pro evaluator (`third_party/`) |
 | `data/` | Benchmark metadata and ASR manifests (audio paths use `$MMAU_ROOT` and similar variables, see below) |
-| `checkpoints/` | Weights (downloaded separately, see `checkpoints/README.md`) and `SHA256SUMS` |
+| `checkpoints/` | Weights (downloaded separately from OneDrive, link under Checkpoints below) and `SHA256SUMS` |
 | `logs/` | Logs and per-item predictions of the evaluation runs of exactly these checkpoints |
 | `infer.py`, `examples/` | Ask the model about one audio file; example clips with the models' answers |
 
@@ -24,6 +24,9 @@ SPARK-AQA training data will be released after the paper is accepted.
 All released models use SmolLM2-360M as the decoder (hidden size 960) and the same
 frozen JASPER encoder (97.3M parameters). The decoder, projector and the 12 JASPER
 layer-mixing weights are stored per model; the frozen JASPER backbone is stored once.
+
+**Download:** [OneDrive](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=m3N6yE) (no sign-in needed; files in the subfolder
+`spark/spark1_checkpoints/`). Licence: CC BY-NC 4.0.
 
 | File | Model | Paper rows |
 |---|---|---|
@@ -63,7 +66,8 @@ evaluator (below).
 pip install -r requirements.txt
 ```
 
-Download the weights into `checkpoints/` (see `checkpoints/README.md`) and check them:
+Download the weights from [OneDrive](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=m3N6yE) (subfolder
+`spark/spark1_checkpoints/`) into `checkpoints/` and check them:
 
 ```bash
 cd checkpoints && sha256sum -c SHA256SUMS && cd ..
