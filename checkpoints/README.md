@@ -11,6 +11,9 @@ The weights are too large for git and are distributed separately.
 | `spark-360m-s1deep-stage1.safetensors` | 1.66 GB | stage 1 (ASR only), S1-deep |
 | `spark-360m-s1deep-stage2.safetensors` | 1.66 GB | stage 2 from S1-deep |
 
+The weights are released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+(attribution, non-commercial use only).
+
 All files are float32 safetensors. Check downloads with `sha256sum -c SHA256SUMS`.
 
 The SPARK files hold every weight except the frozen JASPER backbone, which is read

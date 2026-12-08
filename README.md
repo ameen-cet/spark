@@ -137,8 +137,14 @@ its outputs; the evaluator itself is unmodified.
 
 ## Licence
 
-<!-- TODO: choose a licence for the code and for the weights before publishing. -->
+- **Code**: MIT (see [`LICENSE`](LICENSE)). The files in `eval/third_party/` are the official
+  benchmark evaluators and keep their original licences.
+- **Weights** (`checkpoints/*.safetensors`): [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+  (attribution, non-commercial use only).
+- The benchmark audio is not included; the manifests in `data/` follow the licences of
+  the benchmarks they come from. The example clips are listed with their licences in
+  [`examples/README.md`](examples/README.md).
 
 ## Citation
 
-<!-- TODO: add after the review period. -->
+The paper is under review. The citation will be added after the review period.
