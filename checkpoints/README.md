@@ -2,7 +2,9 @@
 
 The weights are too large for git and are distributed separately.
 
-<!-- TODO: add the download link (Hugging Face Hub, or GitHub release assets; each file is under 2 GB). -->
+**Download:** [OneDrive](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=m3N6yE)
+(no sign-in needed). The files are in the subfolder `spark/spark1_checkpoints/`;
+download them into this `checkpoints/` folder.
 
 | File | Size | Contents |
 |---|---|---|
